@@ -4,6 +4,19 @@
   "snapshots": [
     {
       "application": "Jack Directory",
+      "version": "2.2.0",
+      "sourceDirectory": "resident-directory/2.2.0/",
+      "sourceTag": "resident-directory-2.2.0-2026-11-26",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/resident-directory-2.2.0-2026-11-26/resident-directory/2.2.0",
+      "publicHtmlUrl": "https://residents.lodestoneclinicalsystems.com/",
+      "htmlSha256": "8619d5e82dc06b6ab7b1aa47c96702765c3025963ad583d7a73782fbe8383b56",
+      "publicDownloadUrl": "https://residents.lodestoneclinicalsystems.com/Resident_Directory_RELEASE.zip",
+      "downloadSha256": "28b49e451414da9c4081905bf6a7b03a6aa1252b9142baab4a7adf7a0643c04e",
+      "sourceArchiveSha256": "fdf72bb2cb2bbf6e5bcfbd4b285d5df3c001ea17854683ef98ed9b54339a75b8",
+      "workerSha256": "a8cbe8e6612ed99c75062390b39b3b3f57ced873091ca0105c4883410c1381ce"
+    },
+    {
+      "application": "Jack Directory",
       "version": "2.1.2",
       "sourceDirectory": "resident-directory/2.1.2/",
       "publicHtmlUrl": "https://residents.lodestoneclinicalsystems.com/",
