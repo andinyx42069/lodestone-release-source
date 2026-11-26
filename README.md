@@ -61,3 +61,7 @@ The helper verifies the original manifests and extracts only matching source com
 Historical build labels identify their own source versions. They are not substitutes for the current matching snapshot above. Existing application downloads remain separate from these source archives.
 
 `SOURCE-MANIFEST.json` records file hashes and the corresponding public release URLs and hashes. Read each application's included build instructions and component notices. Original delivery-wrapper scripts use their original checksum-pinned public inputs; keep the matching input bytes when reproducing historical delivery.
+
+## Current HTTP delivery
+
+The immutable `source-hosting-2026-11-26` tag also contains the exact delivery Worker modules in each current snapshot’s `hosting/` directory. These source-offer updates preserve the app HTML and offline download bytes. The Falls public and private modules retain their existing access/indexing differences.
