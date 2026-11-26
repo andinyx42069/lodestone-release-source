@@ -2,6 +2,6 @@
 
 The JavaScript files here are the exact Cloudflare Worker ES modules used for this source-hosting release. They export a fetch handler and embed the matching released HTML and public component bytes. Deploy the appropriate module using the existing Worker hosting configuration; the app source and build instructions remain in the parent snapshot. Source-route changes do not change the application HTML or offline app download.
 
-The immutable source-hosting release tag is `source-hosting-2026-11-26`. Historical source redirects use the immutable initial repository commit. Source redirects discard incoming query strings. Offline Jack Directory downloads continue to bundle their matching source ZIP.
+The immutable Falls source-hosting release tag is `source-hosting-2026-11-26-r2`. Jack Directory retains its matching `source-hosting-2026-11-26` tag. Historical source redirects use the immutable initial repository commit. Source redirects discard incoming query strings. Offline Jack Directory downloads continue to bundle their matching source ZIP.
 
 `index.js` is public delivery for Jack Directory 2.1.2. Its `/source.zip` URL redirects to this matching source snapshot; the internal source bytes remain available to its offline download assembly.

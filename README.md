@@ -64,4 +64,4 @@ Historical build labels identify their own source versions. They are not substit
 
 ## Current HTTP delivery
 
-The immutable `source-hosting-2026-11-26` tag also contains the exact delivery Worker modules in each current snapshot’s `hosting/` directory. These source-offer updates preserve the app HTML and offline download bytes. The Falls public and private modules retain their existing access/indexing differences.
+The immutable `source-hosting-2026-11-26-r2` tag contains the exact current Falls delivery Worker modules, and Jack Directory retains its matching `source-hosting-2026-11-26` tag. These modules are in each current snapshot’s `hosting/` directory. Source-offer updates preserve the app HTML and offline download bytes. The Falls public and private modules retain their existing access/indexing differences. Both current Falls Source aliases point to its full current source tree. Older fingerprint aliases retain their matching historical archives.

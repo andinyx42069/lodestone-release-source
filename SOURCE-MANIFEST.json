@@ -1106,18 +1106,18 @@
     },
     {
       "path": "falls/9c1ac98c7088/hosting/dev-index.js",
-      "bytes": 7907622,
-      "sha256": "2f702c771a418663f3d1418832f0709a0fd179718fffe96a245c777198bc5508"
+      "bytes": 7907566,
+      "sha256": "91f379a741335896288d3780ab76cf4bf0784f93aa0322e6fc15baed7b40eeae"
     },
     {
       "path": "falls/9c1ac98c7088/hosting/live-index.js",
-      "bytes": 7907534,
-      "sha256": "1f1689d6e8c352cbf1b259c2c8ab4dc91ea8aeee226977bacb0151e975a872d3"
+      "bytes": 7907478,
+      "sha256": "43822e833cb8b8792ac19cefa432ae7bc17a0cf9f8319ddeda0aa37f9b6c5062"
     },
     {
       "path": "falls/9c1ac98c7088/hosting/README.md",
-      "bytes": 964,
-      "sha256": "d2d282a6a1c4578e1e82392985bb748b174f811180c6306175073c0820dbb21a"
+      "bytes": 1046,
+      "sha256": "64ededf190b7a29de9a03cb1c519a3116420f00a8497232b786066e5da02c1b7"
     },
     {
       "path": "falls/9c1ac98c7088/restore-historical-inputs.py",
@@ -1216,8 +1216,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3849,
-      "sha256": "9e5ebb2df1c4ba806a82a5a548e60b9edecb2062861fb823a71cc76fde6e12fc"
+      "bytes": 4093,
+      "sha256": "cc62beec3971494104e141500073c0662e80ede9fb4681eb81c85332a65adbce"
     },
     {
       "path": "resident-directory/2.1.2/.gitignore",
@@ -1246,8 +1246,8 @@
     },
     {
       "path": "resident-directory/2.1.2/hosting/README.md",
-      "bytes": 936,
-      "sha256": "71cdfd2d13b66560895481586da02ca0a0f14106bb00e1937fea138f072a8124"
+      "bytes": 1018,
+      "sha256": "978bc5833e0025ab1d09188ad9019c981514f4c5c62548650f9ef2eb5140c039"
     },
     {
       "path": "resident-directory/2.1.2/LICENSE",
@@ -1656,6 +1656,6 @@
     }
   ],
   "manifestSelfExcluded": true,
-  "sourceHostingTag": "source-hosting-2026-11-26",
+  "sourceHostingTag": "source-hosting-2026-11-26-r2",
   "historicalSourceCommit": "a65235816c7a6a097a5d219711934ab4084fa7c4"
 }
