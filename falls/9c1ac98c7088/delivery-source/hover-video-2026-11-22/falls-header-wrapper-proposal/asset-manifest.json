@@ -1,0 +1,434 @@
+{
+  "status": "LOCAL_WORKER_BUILD",
+  "projectId": "appgprj_6afa5b6116cc81918f7348b24a7d9a96",
+  "preservesPublicDomain": "https://falls.lodestoneclinicalsystems.com",
+  "deliveryFormat": "Worker ESM dist/server/index.js",
+  "workerBytes": 7906295,
+  "workerGzipBytes": 2966909,
+  "workerGzipLimitBytes": 10485760,
+  "workerGzipBelow10MiB": true,
+  "workerSha256": "77776059839b13e8213434188bde65872ebe319adbaafc0b22bbc11339bbd828",
+  "releaseSha256": "dd577d25f79bba245c5d662ba1c44e6078909f3151f6873e69eb50b25e6a32b1",
+  "releaseBytes": 7507011,
+  "singleHtmlLiteral": true,
+  "sourceArchiveEmbedded": false,
+  "releaseZipEmbedded": false,
+  "fixedPublicZipTargets": [
+    "https://lodestoneclinicalsystems.com/source/falls/v5/falls-corresponding-source.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/9b6fb2d19005/falls-source-9b6fb2d19005.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/2359101c82cc/falls-source-2359101c82cc.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/afea8b750d1f/falls-source-afea8b750d1f.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/594cbfc5b7b5/falls-source-594cbfc5b7b5.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/340aeff5eee2/falls-source-340aeff5eee2.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/6ac4e85f71fe/falls-source-6ac4e85f71fe.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/5eb95027cb86/falls-source-5eb95027cb86.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/e69b43b5dfd6/falls-source-e69b43b5dfd6.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/55bf6d2fd06c/falls-source-55bf6d2fd06c.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/66855cb48f29/falls-source-66855cb48f29.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/0c5b12342d6d/falls-source-0c5b12342d6d.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/50617f615c70/falls-source-50617f615c70.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/fd976b291b4c/falls-source-fd976b291b4c.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/4f6bc4e891e4/falls-source-4f6bc4e891e4.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/51016aa3602e/falls-source-51016aa3602e.zip",
+    "https://lodestoneclinicalsystems.com/downloads/falls/9c1ac98c7088/Lodestone_Falls_RELEASE.zip",
+    "https://lodestoneclinicalsystems.com/source/falls/9c1ac98c7088/falls-source-9c1ac98c7088.zip"
+  ],
+  "assets": [
+    {
+      "path": "/favicon-day.ico",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\favicon-day.ico",
+      "bytes": 6782,
+      "sha256": "53f400fe5f841114a6fee124f9f0038eb7405ff520a537864bd2a08690cc058f",
+      "mime": "image/x-icon",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/favicon-night.ico",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\favicon-night.ico",
+      "bytes": 6128,
+      "sha256": "cf76f088b28ec1abc5427521703d9d16eea961ef164081c1debf1034e5898036",
+      "mime": "image/x-icon",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/LICENSE",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\LICENSE",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/LICENSE.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\LICENSE.txt",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/THIRD-PARTY-NOTICES.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\THIRD-PARTY-NOTICES.txt",
+      "bytes": 96188,
+      "sha256": "a71215f968e235bd31dac62c2ca73a73c3b293c5664320036d079424a0b1a610",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/build-info.json",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\build-info.json",
+      "bytes": 4245,
+      "sha256": "103e74fc349bd7a5b20e9ab4620dee6faead7d12329bb3107a0528a54d5449b2",
+      "mime": "application/json; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/BROTLI-MIT.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\BROTLI-MIT.txt",
+      "bytes": 1083,
+      "sha256": "2a57418d6b10947fe0dfbec3a600269e2745136c125cbf15b256e5ae18af23cb",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/COREJS-MIT.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\COREJS-MIT.txt",
+      "bytes": 1134,
+      "sha256": "b87653fff2d44426ab5cd4723cee3b1364dc8d35a0acdf098c54689543123bf8",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/CORMORANT-GARAMOND-OFL.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\CORMORANT-GARAMOND-OFL.txt",
+      "bytes": 4387,
+      "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/IBM-PLEX-MONO-OFL.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\IBM-PLEX-MONO-OFL.txt",
+      "bytes": 4456,
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/IBM-PLEX-SANS-OFL.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\IBM-PLEX-SANS-OFL.txt",
+      "bytes": 4456,
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/IM-FELL-ENGLISH-OFL.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\IM-FELL-ENGLISH-OFL.txt",
+      "bytes": 4452,
+      "sha256": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/JPGJS-APACHE-NOTICE.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\JPGJS-APACHE-NOTICE.txt",
+      "bytes": 10931,
+      "sha256": "9d1e23a11ae86471d6d769537ab3cdf73fe0ef40e3d94fb3816b786fe1850ef8",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/LORA-OFL.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\LORA-OFL.txt",
+      "bytes": 4423,
+      "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/PDFJS-JBIG2-APACHE.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\PDFJS-JBIG2-APACHE.txt",
+      "bytes": 10923,
+      "sha256": "13e939400c5d14047da14288d6d4c2da0d77aef1d38528a09ac6ededc7c4506c",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/PDFJS-LICENSE.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\PDFJS-LICENSE.txt",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/PDFJS-OPENJPEG-BSD.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\PDFJS-OPENJPEG-BSD.txt",
+      "bytes": 1401,
+      "sha256": "c0be201c8abdf544e2a903cf385b1e42518b2c5399b8dc1248f331f4f08ed1ca",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/PDFJS-QCMS-MIT.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\PDFJS-QCMS-MIT.txt",
+      "bytes": 11384,
+      "sha256": "a1e1dfce8114e5cc6b61e055b3a315449dd274e86ef14f011d9ad0e957a9aa3f",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/SHEETJS-LICENSE.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\SHEETJS-LICENSE.txt",
+      "bytes": 11355,
+      "sha256": "4d2a38ac35cda06a555c84074a819d413339cd3691b822cae50f8f322fe01f64",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/SPECTRAL-OFL.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\SPECTRAL-OFL.txt",
+      "bytes": 4392,
+      "sha256": "501d6ceca8e552630fe3aa9442b9a818565680a1a2f79f3fb8c13d6f309a9e98",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/TINOS-OFL.txt",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\TINOS-OFL.txt",
+      "bytes": 4383,
+      "sha256": "cb3382d4643e8b02c12e322c220a3c76a5020d667e4fd4e7c75e744cca6caa6b",
+      "mime": "text/plain; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/vendor/integrity.json",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\vendor\\integrity.json",
+      "bytes": 393,
+      "sha256": "a017e8475978aca9d81ca63c43010a0e377e8bd1ba546cd899ccfcbe15d324ce",
+      "mime": "application/json; charset=utf-8",
+      "handling": "embedded exact bytes"
+    },
+    {
+      "path": "/source/falls-corresponding-source.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-corresponding-source.zip",
+      "bytes": 16202455,
+      "sha256": "741a3af991614e463c0dcafd2b65402d69507a6ae5771cfc93b47ec8fbcf82df",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/v5/falls-corresponding-source.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-9b6fb2d19005.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-9b6fb2d19005.zip",
+      "bytes": 16206555,
+      "sha256": "e397896e94115ff516c25107fca60cf931ae3c4d82ccf3eddc5b2713619ca13e",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/9b6fb2d19005/falls-source-9b6fb2d19005.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-2359101c82cc.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-2359101c82cc.zip",
+      "bytes": 16207515,
+      "sha256": "5610963a3c94fa265f5dcf9d067d0318dcd08e0caa7ddfea46fb172f1e655b35",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/2359101c82cc/falls-source-2359101c82cc.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-afea8b750d1f.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-afea8b750d1f.zip",
+      "bytes": 16207636,
+      "sha256": "67dc08f1334617299e3a4e1e80533ad408a91deb75386e331e3e0172f088c7ae",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/afea8b750d1f/falls-source-afea8b750d1f.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-594cbfc5b7b5.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-594cbfc5b7b5.zip",
+      "bytes": 16216744,
+      "sha256": "e273ca0e6a37e9f5b8ad6a0e13db2deadc898faf9bf234ef0cd1461bf178b476",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/594cbfc5b7b5/falls-source-594cbfc5b7b5.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-340aeff5eee2.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-340aeff5eee2.zip",
+      "bytes": 16219850,
+      "sha256": "644f992a37f67fdb43454e5704ada6ba1a02b8e2bc4e8a60a5152744247faf11",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/340aeff5eee2/falls-source-340aeff5eee2.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-6ac4e85f71fe.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-6ac4e85f71fe.zip",
+      "bytes": 16224355,
+      "sha256": "fb32b93c9bddebad51a6ec0a4e25e88e01381a4bf80591f4bda3fb3e709d6604",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/6ac4e85f71fe/falls-source-6ac4e85f71fe.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-5eb95027cb86.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-5eb95027cb86.zip",
+      "bytes": 16224731,
+      "sha256": "ce7f06b52f2ee35be453051c10ec30b81a7df35f8ebd1837afae2d377934f2b5",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/5eb95027cb86/falls-source-5eb95027cb86.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-e69b43b5dfd6.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-e69b43b5dfd6.zip",
+      "bytes": 16247057,
+      "sha256": "7b8961e458b6b61bc8b12010f4c5a422a33490714f4e7436d2a12c5d8b565388",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/e69b43b5dfd6/falls-source-e69b43b5dfd6.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-55bf6d2fd06c.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-55bf6d2fd06c.zip",
+      "bytes": 16259586,
+      "sha256": "7f035da6f2ab23b44f5c31a4166667203699b6a2b48477c91d2cbcc900157497",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/55bf6d2fd06c/falls-source-55bf6d2fd06c.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-66855cb48f29.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-66855cb48f29.zip",
+      "bytes": 16271344,
+      "sha256": "b92226dde4d0af8d9cc7bff912fb521fbee9272921895cf6c892e65be7fe8d70",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/66855cb48f29/falls-source-66855cb48f29.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-0c5b12342d6d.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-0c5b12342d6d.zip",
+      "bytes": 16277506,
+      "sha256": "2be1cc32ccfd44a728a963e1665a70f1a6b45bc25f12cd693f3dba20cee4721b",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/0c5b12342d6d/falls-source-0c5b12342d6d.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-50617f615c70.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-50617f615c70.zip",
+      "bytes": 16281667,
+      "sha256": "c5b64121dde4a061c342090fede36010485f047ea5156c4ea2641d3b6463913d",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/50617f615c70/falls-source-50617f615c70.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-fd976b291b4c.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-fd976b291b4c.zip",
+      "bytes": 16281852,
+      "sha256": "9d7b2fedfaa60f425e711c4e076643bd6bc7f39c82544d253bc5f5505378c201",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/fd976b291b4c/falls-source-fd976b291b4c.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-4f6bc4e891e4.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-4f6bc4e891e4.zip",
+      "bytes": 16297777,
+      "sha256": "a8a515dd83601fb830094f71c0365cdeb6d3731a332e86515a0bd4e4c998a37a",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/4f6bc4e891e4/falls-source-4f6bc4e891e4.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-51016aa3602e.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-51016aa3602e.zip",
+      "bytes": 16299701,
+      "sha256": "c4e696428d552a9249ab91a34c4a6916114985379905e6e64f755c1dcd6c66f9",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/51016aa3602e/falls-source-51016aa3602e.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/Lodestone_Falls_RELEASE.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\Lodestone_Falls_RELEASE.zip",
+      "bytes": 2856889,
+      "sha256": "4509cfa4dcb9b332267ddc30290a0f56b43b1c90493cd056550ff6e27baa72a0",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/downloads/falls/9c1ac98c7088/Lodestone_Falls_RELEASE.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/source/falls-source-9c1ac98c7088.zip",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\source\\falls-source-9c1ac98c7088.zip",
+      "bytes": 16299724,
+      "sha256": "fb67f7d3336dedf7954cfd88847e6ef55d3a2c8ba5d94bb0ea55de4576475733",
+      "mime": "application/zip",
+      "handling": "fixed redirect, not embedded",
+      "target": "https://lodestoneclinicalsystems.com/source/falls/9c1ac98c7088/falls-source-9c1ac98c7088.zip",
+      "immutableTarget": true
+    },
+    {
+      "path": "/",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\index.html",
+      "bytes": 7507011,
+      "sha256": "dd577d25f79bba245c5d662ba1c44e6078909f3151f6873e69eb50b25e6a32b1",
+      "mime": "text/html; charset=utf-8",
+      "handling": "shared single embedded RELEASE body"
+    },
+    {
+      "path": "/index.html",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\index.html",
+      "bytes": 7507011,
+      "sha256": "dd577d25f79bba245c5d662ba1c44e6078909f3151f6873e69eb50b25e6a32b1",
+      "mime": "text/html; charset=utf-8",
+      "handling": "shared single embedded RELEASE body"
+    },
+    {
+      "path": "/app.html",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\app.html",
+      "bytes": 7507011,
+      "sha256": "dd577d25f79bba245c5d662ba1c44e6078909f3151f6873e69eb50b25e6a32b1",
+      "mime": "text/html; charset=utf-8",
+      "handling": "shared single embedded RELEASE body"
+    },
+    {
+      "path": "/Lodestone_Falls_RELEASE.html",
+      "candidateFile": "hover-video-2026-11-22\\candidate-falls\\Lodestone_Falls_RELEASE.html",
+      "bytes": 7507011,
+      "sha256": "dd577d25f79bba245c5d662ba1c44e6078909f3151f6873e69eb50b25e6a32b1",
+      "mime": "text/html; charset=utf-8",
+      "handling": "shared single embedded RELEASE body"
+    }
+  ],
+  "responseCsp": "default-src 'none'; script-src 'sha256-ikA+hT6c70+fAFEnCHlfpJP9qt8AKsERMXxhRuaLseo=' 'sha256-mBkO6wRq10vzAhZ4awK1Mxsxh3j8p+IdT+d8+55B3Zg=' 'sha256-OpIIOINWZE60OtohXjsbnMTro791F6P/rsUWeRe8gcI=' 'sha256-mFKWEzI9ElY6U0cAhHKkU6IsS6jZZKgO8oOsBkwAlds=' blob:; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; worker-src blob:; connect-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+  "dnsChanges": 0,
+  "hostingChanges": 0,
+  "deliveryProperties": [
+    "Exact RELEASE bytes and declared security headers.",
+    "Fixed ZIP redirects to immutable public software targets.",
+    "No request-body parsing, data storage or upstream requests."
+  ]
+}

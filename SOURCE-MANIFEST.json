@@ -1,0 +1,1634 @@
+{
+  "formatVersion": 1,
+  "repository": "https://github.com/andinyx42069/lodestone-release-source",
+  "snapshots": [
+    {
+      "application": "Jack Directory",
+      "version": "2.1.2",
+      "sourceDirectory": "resident-directory/2.1.2/",
+      "publicHtmlUrl": "https://residents.lodestoneclinicalsystems.com/",
+      "htmlSha256": "4514f4005b34d897928bc746b4e30d77ca02c1645b3fb5fd368b4ed0b87eaf1d",
+      "publicDownloadUrl": "https://residents.lodestoneclinicalsystems.com/Resident_Directory_RELEASE.zip",
+      "downloadSha256": "f241d92f467c1bf7317252870073f2ef652a4e91362924eb49e46f092dfc786e",
+      "sourceArchiveSha256": "065a766c139653d74f99a9c897ba56d2c3b3f0480044bbd18088f63a5a616a74"
+    },
+    {
+      "application": "Falls Management System",
+      "snapshot": "9c1ac98c7088",
+      "sourceDirectory": "falls/9c1ac98c7088/",
+      "publicHtmlUrl": "https://falls.lodestoneclinicalsystems.com/",
+      "htmlSha256": "dd577d25f79bba245c5d662ba1c44e6078909f3151f6873e69eb50b25e6a32b1",
+      "masterSha256": "21b5d334868ad5a83a7981b3d9ec5c724665d6fcef242b39b4680aaac1a7a011",
+      "publicDownloadUrl": "https://lodestoneclinicalsystems.com/downloads/falls/9c1ac98c7088/Lodestone_Falls_RELEASE.zip",
+      "downloadSha256": "4509cfa4dcb9b332267ddc30290a0f56b43b1c90493cd056550ff6e27baa72a0"
+    }
+  ],
+  "historicalSourceAssets": [
+    {
+      "snapshot": "0c5b12342d6d",
+      "repositoryPath": "historical/falls/0c5b12342d6d/falls-complete-source.zip",
+      "bytes": 16393513,
+      "sha256": "82f4ca882ad229215787ce70be2c4ad3d0ef66585d2ebf514bad34bf81927431",
+      "releaseSha256": "f795752b8ef01dc115629d607c823408d427b148948b3f1beaa49eedb866f033",
+      "masterSha256": "47fe3be96040d7a237e60813556c810c6f865f89ccf7e21bc51227f9a8003c27",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/0c5b12342d6d/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "2359101c82cc",
+      "repositoryPath": "historical/falls/2359101c82cc/falls-complete-source.zip",
+      "bytes": 16233402,
+      "sha256": "ce98f7cafaedc46fc35c7e168bd34e8ba844093cc6b63523e4b4c76e84a87d11",
+      "releaseSha256": "d89ef177fcf980912de4c0c624f816e2788d609d8dae82793b1f4b71933d3779",
+      "masterSha256": "2a1b57e7cf006fbd10fc5b300b11f7acfa88d20b717baee9fa5c5e0751ba9ac8",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/2359101c82cc/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "340aeff5eee2",
+      "repositoryPath": "historical/falls/340aeff5eee2/falls-complete-source.zip",
+      "bytes": 16334902,
+      "sha256": "6d3f8b98ab805ed1de15edba02f63164d18e421db8fb47a961786573fe908254",
+      "releaseSha256": "ce699e57c693f1369dbfc6220ba05c0413485b02f6bdd626310c376c0c86f591",
+      "masterSha256": "5a6358c127e19e5dc19669c40169ce87d3399f1c63c3ed24a85e9c1ac56c7650",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/340aeff5eee2/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "4f6bc4e891e4",
+      "repositoryPath": "historical/falls/4f6bc4e891e4/falls-complete-source.zip",
+      "bytes": 16414189,
+      "sha256": "c73c6bea15064ea9042b29fa465576c63fa4030607418a6e4a1fd87ab958561b",
+      "releaseSha256": "807819d48b9584b69cd834ce5813e49b40baa0c50ef580d133474f2848133d0f",
+      "masterSha256": "a72a97d39e6023464fe9c368a3bd7828f37c47595e159345abab0a125913cfe1",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/4f6bc4e891e4/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "50617f615c70",
+      "repositoryPath": "historical/falls/50617f615c70/falls-complete-source.zip",
+      "bytes": 16397468,
+      "sha256": "ee678806e9b47965e9818ed76ae24f9a77b726819bdef5923ea8b5575e130314",
+      "releaseSha256": "183f330e7148960995d8f1416d64113e72534e2cd4477ee00c5923d1afb020a3",
+      "masterSha256": "fc4e25f6e7a932cb35a05423d75bd7c55ef29251ff896855dcfcf75401fcddb7",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/50617f615c70/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "51016aa3602e",
+      "repositoryPath": "historical/falls/51016aa3602e/falls-complete-source.zip",
+      "bytes": 16415893,
+      "sha256": "76b80a8cff360e0c05a3b6a2193ac6e3e2da2d49f26328c5000fe605eab474ff",
+      "releaseSha256": "cc980e90a164eedf9201086c297c47ee595fd91009aa77e266509ceb7e3dccde",
+      "masterSha256": "c183d7a5bd0b76cdc675775f110a5aebdaca07ad1560e54cf2bb8c858d0e3fc5",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/51016aa3602e/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "55bf6d2fd06c",
+      "repositoryPath": "historical/falls/55bf6d2fd06c/falls-complete-source.zip",
+      "bytes": 16375404,
+      "sha256": "5ebb6b748db4d262a3ed9fabc00a192258193a1d8a1d175fcfa29ce541582a7d",
+      "releaseSha256": "d78a96071ed2d945704cebf418a73b6c3d319ae0128737aaf941896186041d84",
+      "masterSha256": "1ef6462c06af0f41f1601072a1e67458277aa0349daf467e21083e9fc1d2309c",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/55bf6d2fd06c/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "594cbfc5b7b5",
+      "repositoryPath": "historical/falls/594cbfc5b7b5/falls-complete-source.zip",
+      "bytes": 16243082,
+      "sha256": "3de8e328d0fc7bb8111389234292abcc45d8129fd42cd39787ccd47ad3fc4870",
+      "releaseSha256": "84af0061b71807331d25d337c408512d9885b60549c876229c357edefc917b92",
+      "masterSha256": "e67eda03edc017ed914eeb8335b14df4ab47c8c8aad3fa97167c34c27cb24829",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/594cbfc5b7b5/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "5eb95027cb86",
+      "repositoryPath": "historical/falls/5eb95027cb86/falls-complete-source.zip",
+      "bytes": 16340233,
+      "sha256": "af4d70d159c512b1032c0f26eefd81c3f9ee257f21f2bba49fbb73836d23d7a5",
+      "releaseSha256": "6d4c8f0de26eba2334c0d47ad0406859827c7678bef1f8f2f632dc0c79af3346",
+      "masterSha256": "940a32320f099a85d254bb15c3e49319f3b5fa17785466fcd831b056253ce779",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/5eb95027cb86/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "66855cb48f29",
+      "repositoryPath": "historical/falls/66855cb48f29/falls-complete-source.zip",
+      "bytes": 16387701,
+      "sha256": "546a58440f4624780e9155e1a8f68a45b0ccea0a5e8775454158fda31105cc56",
+      "releaseSha256": "5a3b46c95e18718eeb9aeb0ac6c1501f629254ce2fc20968f4114e8fea092290",
+      "masterSha256": "cb185da543d8a8dd4b9138faa60932ec7a217440873bf7f6df1eeb63f402cfe3",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/66855cb48f29/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "6ac4e85f71fe",
+      "repositoryPath": "historical/falls/6ac4e85f71fe/falls-complete-source.zip",
+      "bytes": 16339445,
+      "sha256": "c5943e0da167ebf677e44d7703c1d399e7ab0508b6201c7ae18972317901d438",
+      "releaseSha256": "dab4b1f545a589ee6dbe8898da8097fde4c4ea0a4b608833dec225dec75e93d6",
+      "masterSha256": "bfc691470b993120f59a392cf83ebc9cb6b85c0e743d8307156146e8a054b652",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/6ac4e85f71fe/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "9b6fb2d19005",
+      "repositoryPath": "historical/falls/9b6fb2d19005/falls-complete-source.zip",
+      "bytes": 16232321,
+      "sha256": "75044d43eea09b1b57b5201f4fdbbd1f72ed57feb8d14960421ebfc8697ce5ec",
+      "releaseSha256": "8e03d4c8a4416ee8a370e6b6c5f8bf1fd659c72bd391989b97d2a10950878789",
+      "masterSha256": "a099b8a26125e6240107c9757dcf3372e08e0a0f817394a410dca5ed7db681f1",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/9b6fb2d19005/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "9c1ac98c7088",
+      "repositoryPath": "historical/falls/9c1ac98c7088/falls-complete-source.zip",
+      "bytes": 16416030,
+      "sha256": "a6991ef3e20cf9efc7547fc88630fe711e2f4e7a742fb9dee2dfedf37e3b943d",
+      "releaseSha256": "dd577d25f79bba245c5d662ba1c44e6078909f3151f6873e69eb50b25e6a32b1",
+      "masterSha256": "21b5d334868ad5a83a7981b3d9ec5c724665d6fcef242b39b4680aaac1a7a011",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/9c1ac98c7088/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "afea8b750d1f",
+      "repositoryPath": "historical/falls/afea8b750d1f/falls-complete-source.zip",
+      "bytes": 16233682,
+      "sha256": "46297a613427b0dfc685510fa2649bab7d28eb02e093cdf32c67619393146dce",
+      "releaseSha256": "cb5db6c80e7339e5393c01e08373639f291377d2b942748909e11ba9024d157f",
+      "masterSha256": "7a9e06ade3e3d80615b958af06faa52992d2b95a2d7cb4f42282622e79c3e893",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/afea8b750d1f/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "e69b43b5dfd6",
+      "repositoryPath": "historical/falls/e69b43b5dfd6/falls-complete-source.zip",
+      "bytes": 16362625,
+      "sha256": "853845352ef5b8eb29e3e5c79865495e1e5b9482cdb9c595c1b86a95e02a27c2",
+      "releaseSha256": "8999cbd775352bdc77e73bdd60ab8ca09086ad16222e91ac600caf97dc929b0f",
+      "masterSha256": "5ac40547b49a8e2943966816beef70108c1aba9be2fcbc62485190ae2c0fd671",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/e69b43b5dfd6/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "fd976b291b4c",
+      "repositoryPath": "historical/falls/fd976b291b4c/falls-complete-source.zip",
+      "bytes": 16397854,
+      "sha256": "44382980888ebb726b7b459ca46c71c654ae82bf9ebbb9399a4ec1862722ad2a",
+      "releaseSha256": "044f9ce5a498429a3dc9bdef86589a9d316521c11c2aad7c28928a733693f98e",
+      "masterSha256": "bd1112faeca5b1f3929318faaab7c15f4bd38fc478254b7465c8b3a1df34dd57",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/fd976b291b4c/falls-complete-source.zip"
+    },
+    {
+      "snapshot": "v5",
+      "repositoryPath": "historical/falls/v5/falls-corresponding-source.zip",
+      "bytes": 16202455,
+      "sha256": "741a3af991614e463c0dcafd2b65402d69507a6ae5771cfc93b47ec8fbcf82df",
+      "releaseSha256": "0d079c6e0e5db14f8ac6e210f4cc9d6eb59ec993645be538838d254f7105aea1",
+      "masterSha256": "24ca4fcc704d93a2f11fb0474b80949a5c3fe3a5b7814404488b933e5243bacd",
+      "originalPublicUrl": "https://lodestoneclinicalsystems.com/source/falls/v5/falls-corresponding-source.zip"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "bytes": 8
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/assets/favicon/favicon-day.ico",
+      "sha256": "53f400fe5f841114a6fee124f9f0038eb7405ff520a537864bd2a08690cc058f",
+      "bytes": 6782
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/assets/favicon/favicon-night.ico",
+      "sha256": "cf76f088b28ec1abc5427521703d9d16eea961ef164081c1debf1034e5898036",
+      "bytes": 6128
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/BUILD-SOURCE.txt",
+      "sha256": "bbfab98fb717f56f54ba0defb8816c5aa3070a472f7692bc7092aed691e54bf5",
+      "bytes": 1720
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/docs/CLINICAL-DEFAULTS-2026-11-05.md",
+      "sha256": "6faa10d166261e3d0fdf322ac420fd90537deedc93581147f67c231809e542ac",
+      "bytes": 4514
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/docs/CLINICAL-RULES.md",
+      "sha256": "784592e953d71a3db1360b397474d5f2a2259e0d4f300492ed6e5a26416c856a",
+      "bytes": 136840
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/docs/CLINICAL-SOURCES.md",
+      "sha256": "72438f43bbb48b7d42b7ea1918b89c4a995116e9df1d42dff3c52f5181e9cb98",
+      "bytes": 26680
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "bytes": 34523
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/package-lock.json",
+      "sha256": "39311c67e8432058d84c090ca2d9513e5aa6b513282858bd1f84e82620bf5384",
+      "bytes": 1231
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/package.json",
+      "sha256": "ee14882aaa45d67ec8628b7197420ef0ac518cd665261c881523a1299479a607",
+      "bytes": 446
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/scripts/python.cjs",
+      "sha256": "e5bece1985940a563b5a79e6b574392edd92dd357e272eeb1d651fe5b7bde791",
+      "bytes": 879
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/scripts/test.cjs",
+      "sha256": "932cdd6c65da41823561ca89637ac0327c18fff2c9eb28a69f263c514dbbfb6c",
+      "bytes": 3522
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/SOURCE-MANIFEST.json",
+      "sha256": "1bd4a87f998074dfc7b72b36121c36ca4ab8e7a054159f02b5dbf2f93ff7ba5c",
+      "bytes": 22509
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/src/Falls_Master.html",
+      "sha256": "21b5d334868ad5a83a7981b3d9ec5c724665d6fcef242b39b4680aaac1a7a011",
+      "bytes": 7506848
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/accuracy/accuracy.cjs",
+      "sha256": "441d558ab50c0f81983d9bc0a812ce5e30509de23b71d22e643233f82e40f58d",
+      "bytes": 51692
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/accuracy/dataset.cjs",
+      "sha256": "07b2ea4f00e11da21ee2a887ad05c9746d1f12db9b3ba6322b0935b36d6343f5",
+      "bytes": 20854
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/accuracy/expected.cjs",
+      "sha256": "67b16ef2f9e9314e733df469059ac747a8852e188e286b3bddc65487e6a542e4",
+      "bytes": 33230
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/accuracy/README.md",
+      "sha256": "bfb7492ed8ff08b5443d629ee05a41d5bf0bfdc4de18c96381607083ac075c91",
+      "bytes": 16527
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/activity-log.cjs",
+      "sha256": "3945e758135444f9f7924d02cd3deb57b93f0049c93fcbda400610388a588a30",
+      "bytes": 6957
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/analytics-scope.cjs",
+      "sha256": "1cf979b061d38afd4683737adac2571bf5d3696a678cf1737392b1da00c804c3",
+      "bytes": 9183
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/approved-all-fixes-resident-flags.cjs",
+      "sha256": "2da512a7e7e5c9bc9e28b1313fd6c1356ddf166d82ea26ad625e3ca8cfcdd155",
+      "bytes": 11354
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/approved-all-fixes-workflow.cjs",
+      "sha256": "a465f0f70988fa8e478b84ffc234f04021abc3d2d6d6dca5bf4cceaef0f526a7",
+      "bytes": 4961
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/batch-count.cjs",
+      "sha256": "daf780cbcdfbcf09ac4f00cb9f47b1f57421da101de88be7b9d67d67d4ed5888",
+      "bytes": 6510
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/browser-settings.cjs",
+      "sha256": "40129a9f9a9cd814469c14e34a1fc0ee0c1c97e89c4c989cf3dcff6554735ca7",
+      "bytes": 8677
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/build-pipeline.cjs",
+      "sha256": "62ab1b89a34b32d061621304c8c2ac30e4a67433ef1a0786937ed207c9e04acf",
+      "bytes": 4321
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/build-source.cjs",
+      "sha256": "70f434ba14b38205b2a58f6dc4bdbafe5abefc09456a3d0f0a33b679d322fdf6",
+      "bytes": 1234
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/calendar-qapi.cjs",
+      "sha256": "29b26ef097fc28efd91a5db2be4a2665b3745dc1232459dc3ff27d567e9b2603",
+      "bytes": 7573
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/category-defaults.cjs",
+      "sha256": "1563f5210515becf82940a6db0fc97405c4635b4eb8fc2e460b582d60022a4b8",
+      "bytes": 2090
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/clinical-defaults.cjs",
+      "sha256": "2351468c80c8073298d79b9ae477f79abee120283976f552a14d92e069d44866",
+      "bytes": 11859
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/clinical-release.cjs",
+      "sha256": "f8ea31dcbeab082cad2afe565d276a3cd6e9c8ee247a67d318e6bebd847a1fb4",
+      "bytes": 10440
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/clinical-review.cjs",
+      "sha256": "402fcb6abeba2a9e2d450008fb9b82102c739a4fd0fee4d93c5fb6c8d455a4ca",
+      "bytes": 5733
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/compact-followup.cjs",
+      "sha256": "1a32d241f5c87879e1427393de94462e8dce918327241158fb1bc044d4e51124",
+      "bytes": 20416
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/completion-settings.cjs",
+      "sha256": "799f5092615bfc191659c79b9bef3ab7e92f0329b1432169eb0e0e4a4cc16af0",
+      "bytes": 14834
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/dashboard-refinements.cjs",
+      "sha256": "8c388fe7183223857685af9dc3a2c1bf3f86fe42f0675740699602ef7fe2df33",
+      "bytes": 7420
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/documentation-comparisons.cjs",
+      "sha256": "73874a66dbc143c06477d3b441fa5a2cfef2a7988b0ca05534408c4c40db6cc0",
+      "bytes": 8728
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/drop-saving.cjs",
+      "sha256": "78c10856e9f32d5ffdd2d7fbb5840869995649202f3b1eba6a2ac1fc942ceaef",
+      "bytes": 8763
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/facility-clock.cjs",
+      "sha256": "304ce712ddf5e18322c317d10811b35c80c1dd4750bebba85f556bebb92de9db",
+      "bytes": 3501
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/facility-verification.cjs",
+      "sha256": "79e78b8ea31eff6d4bdda9873af652f248510e7e670acb071c32ada2c6499e39",
+      "bytes": 3905
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/fall-type-correction.cjs",
+      "sha256": "1a645fb17e2348fca2c3f6bbcdb2781f4b41a4535eec25c0b6fce2bb0dabd7cd",
+      "bytes": 5335
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/favicon.cjs",
+      "sha256": "dc16ce88eab979a4d581a1cec2e6b566730263f56ea0f3dcaa3601e148881253",
+      "bytes": 1714
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/file-location-reminder.cjs",
+      "sha256": "84b8fdbc29200f64f43081a9afe1b857a79cbd8a669db3a442009bfe7d4102f0",
+      "bytes": 8764
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/five-fixes-regression.cjs",
+      "sha256": "6e3278a2a095e632770cb163880cfebcd3e3008d277ad7c60448a587f0f12f2b",
+      "bytes": 13168
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/fixture-categories.cjs",
+      "sha256": "c944282918c95ab0da13e671b1d5c0a9959d4c3635d36117a01288e381dc3f61",
+      "bytes": 601
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/fixture-facility-confirmation.cjs",
+      "sha256": "3ec129cb06e486ccf1be26230b3f85544a59fd3817e13aaf68c46029d92833b2",
+      "bytes": 712
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/fixtures/design/Lodestone-Commons-synthetic.json",
+      "sha256": "45ca9a68741b261c57af85dba4ab189bb970dcfb49faa11df6fa5774ab75a7a2",
+      "bytes": 27972
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/fixtures/design/sample-intervention-splits.json",
+      "sha256": "7c005450c8144d5f97d6f2b34ea929f3433d2cfe32abfbe0279d13f90b3ffb7a",
+      "bytes": 10607
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/fixtures/parser-baseline.html",
+      "sha256": "bbd2215a63be4bd81b0ef57044c51af305abdd6089c7ef73c67dd3045af89b85",
+      "bytes": 4987862
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/followup-intervention-plan.cjs",
+      "sha256": "f73ea0d3ab765c12ec4ee39694649ccad84f3af59f1b7148952721b929a19de6",
+      "bytes": 11500
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/followup-items.cjs",
+      "sha256": "b29ee6b33f522375b8a4dc235619dfb620fd351f3830cd74372fa0313d87d8f4",
+      "bytes": 9717
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/followup-model.cjs",
+      "sha256": "8d23135deb136808c93d711d2d8a567af98ac8cd6ec46fceb47e8bfb47da1bf7",
+      "bytes": 6434
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/followup-redesign.cjs",
+      "sha256": "279d6fb7a77ecab5617b284060c45948837b3af3d17700330816a18c2cacf08b",
+      "bytes": 10054
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/forward-compatibility.cjs",
+      "sha256": "7b3c31f6f526849fa66a106dfcc025b523a81caa218d0932e2f0487c9bc2da20",
+      "bytes": 7175
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/history-practice.cjs",
+      "sha256": "638e021cd3cae7f8fd0e6e5c395671adaac3dab1bbd1924cb23f6152f12d7b68",
+      "bytes": 13224
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/history-schedule.cjs",
+      "sha256": "b246d93f3dad6fc336052c4d19ae0b51bb25d42bd8ff54fc8383fdfd24f6dd49",
+      "bytes": 3788
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/import-reconciliation.cjs",
+      "sha256": "ce0afa4e6f93ceb44d7d2eb3fd187697c0d5151377e2383998ec5e103e23bc81",
+      "bytes": 6064
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/import-workflow.cjs",
+      "sha256": "916da073598e03850fe087995cc9ca3798befd3e174bbf60cd9e68efb4ff7fce",
+      "bytes": 12954
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/incident-review.cjs",
+      "sha256": "e60e8661bc64990a69e625dc17feac63716aeb232ee21042596e6a22299960e4",
+      "bytes": 4147
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/initial-save-prompt.cjs",
+      "sha256": "ca9b53b8530fae258d4e71b48173f156a0463797109b562b687ee9ccda0a3e1d",
+      "bytes": 369
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/initial-save.cjs",
+      "sha256": "0a4f5236a7f67432d6a9298024f531af4ac43f4a7c7155d9997d86e5df501106",
+      "bytes": 9668
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/intervention-review-v2.cjs",
+      "sha256": "71de67a5750e04e826906bc847bf0101f9ace125968511161607e476cffc5628",
+      "bytes": 42191
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/local-native-handles.cjs",
+      "sha256": "f76f21c971306a73e0db4fac24def2714d9d688083d18c77319b818ca6631d00",
+      "bytes": 12299
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/log-polish.cjs",
+      "sha256": "129e8865ffc43c84ec41b472bcbc79452727e62ee6b3925db344e65965e7f1f1",
+      "bytes": 2785
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/major-injury-controls.cjs",
+      "sha256": "dee1c40df7f9d78bc9d9ac68cde4015c9cc7795aaf3d8e97629b9703c69284d8",
+      "bytes": 7224
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/major-injury-model.cjs",
+      "sha256": "696d28841d59616504c25868fd5be6dd1429b12aa3f9595627b3c07511b52adb",
+      "bytes": 1712
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/name-building.cjs",
+      "sha256": "ed13e0b9f418ace41076631f913ddf42e4cb98713105e91fa0f1a04902d7a38c",
+      "bytes": 13195
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/neuro.cjs",
+      "sha256": "a34fbfcbeb50aeb9f857a11b5e013f7ed9a0c2dc58a18f1176039b406dce9233",
+      "bytes": 5065
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/nurse-bug-fixes.cjs",
+      "sha256": "12b864c95b1dd72bec8ec267c0b9723536ab4e3dd87badd2a6ff0cb4d38d3a81",
+      "bytes": 8462
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/nurse-workflow.cjs",
+      "sha256": "5857d7f9ae73b7f558afc36537d3842e5a3a9b73cf04c37238dd42cda154df36",
+      "bytes": 7064
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/open-incident-tabs.cjs",
+      "sha256": "33f96fc5bbfdbbf4d1e7067c11e8e538b6217987317795860e4b73c9ad0b33cd",
+      "bytes": 16866
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/open-page.cjs",
+      "sha256": "69a4c6d22524ba02bbd63ef1de8ee5ffc0d37b805b99cb09a6989f5777a29930",
+      "bytes": 738
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/parser.cjs",
+      "sha256": "64b5274296b93aad09bfc109a4881792e9e5a212b1852a91a3486df1101d60bf",
+      "bytes": 8754
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/persistence.cjs",
+      "sha256": "6da65a164586308071a00593c78a9259b4d4f8a8072fc060191c4b51bf245d93",
+      "bytes": 11557
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/rca-every-fall.cjs",
+      "sha256": "289f46a4f05217e9d1b32e2c20749b31d5369cca66fe2e5e9458319f4cf92a29",
+      "bytes": 19298
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/rca-start-date.cjs",
+      "sha256": "eed23e61f5476c3dff2fba6502d6b30bcc3d42ca65047714bb3bf618d642d49a",
+      "bytes": 8767
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/remember-file.cjs",
+      "sha256": "333fd672ce1d94b712862ac935072d3814035d8bf3fa918d7ebc60d66db5f003",
+      "bytes": 11708
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/remove-guard.cjs",
+      "sha256": "9e63f71ec760dcde0f5f0b352d74c3fbe2b552749b5e8ed084abf37ae4957b09",
+      "bytes": 2654
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/report-check-visibility.cjs",
+      "sha256": "1c7e33f6426f91e4107488f8532e17f40f61dd80d90fd2aee29f7814254f295a",
+      "bytes": 3676
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/report-date-footer.cjs",
+      "sha256": "8c67bfe253528f311c0938469133cfc5e04daad552c3ff069aa94bf93ab13f17",
+      "bytes": 6449
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/resident-history-filters.cjs",
+      "sha256": "d6fb88127389f2bd3e01281ffa97acf1cf2d3261f767f8d8cf3ce096c5ce6d6f",
+      "bytes": 11571
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/resident-history-refinements.cjs",
+      "sha256": "258be5fd09204094bb792db36217cb91403b5994de212da73ae8931063232572",
+      "bytes": 19905
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/resident-interventions.cjs",
+      "sha256": "6da466df9a138d654e5834138ac4542bdc51b1ca997d115e80c6d0ea1f99a204",
+      "bytes": 28231
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/residents-range-units.cjs",
+      "sha256": "9ebe2ce7885c9261bee78687abeae883a1f6d1e90caf842d3d87a28787bbe9b2",
+      "bytes": 5300
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/review-fixes.cjs",
+      "sha256": "196b792f8708d43a173925f4824d2651904396fa3128c553a71dfa88275af798",
+      "bytes": 14709
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/root-cause-ui.cjs",
+      "sha256": "0a5af04bb017c719555ff04e067f5c12c2bbb7e6d481c6d50946c70591e78b03",
+      "bytes": 10736
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/row-keyboard.cjs",
+      "sha256": "3779b3634ab6e7c1f655a17be469f3b0ff57f44e02af73f31bd3a7a495bfd7d8",
+      "bytes": 3223
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/same-minute-import.cjs",
+      "sha256": "567c2a8aa6173f628b0e1467209ad764e490f530da78da537ecc77b2bc6c62ca",
+      "bytes": 4525
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/sample-data.cjs",
+      "sha256": "09844a80e7a77532b1f1f1310823691e4787f2af3dd023f250941eedeabf7f8f",
+      "bytes": 29650
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/save-feedback.cjs",
+      "sha256": "44b9a7d671bf164dbb8a75629e581bf4592637716f5457ed6c2a309cb9877138",
+      "bytes": 7568
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/save-notice-recovery.cjs",
+      "sha256": "8309a6a249a4631473e6270f4ba4a018383a585b0fd040a34d6926d078be8710",
+      "bytes": 18407
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/save-settings.cjs",
+      "sha256": "8e61a29676711c58928512b6385a7f070cc0d066e526bcff7d08a1396f94a3dd",
+      "bytes": 575
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/saved-controls.cjs",
+      "sha256": "df905fe9b22959e0fa8830b3c5337707d0058e9422fecaa43290a15159e40aab",
+      "bytes": 731
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/security.cjs",
+      "sha256": "28e131fbae005c9611ccb9c7c4361ea57d45018406c8da632eceb4c41bf68a0b",
+      "bytes": 8330
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/served-release.cjs",
+      "sha256": "27ac6f39f6b921c053c8e13128949b430f78390531f0fafd8c89601ce59653c4",
+      "bytes": 1744
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/settings-save.cjs",
+      "sha256": "1e4cb68704a48c7b0de79a2947af0e2ccea6a9bfae51ca2e0c22684c4c80ae79",
+      "bytes": 6469
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/staged-import.cjs",
+      "sha256": "7ba1220d4d4bb60f0e0182e8b42a2a44ec7e59c97ecd82ffb756eb5619ea4690",
+      "bytes": 9544
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/storage-security.cjs",
+      "sha256": "bc7962d090b726a13296694c444280b02500e71d562f8b287b1ac54d0b0203c2",
+      "bytes": 8634
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/synthetic-report.cjs",
+      "sha256": "49c000038551e7210dc2c9ffa7fe488f7bca53c6e55eaddbbb6e4a2b4f9cfacd",
+      "bytes": 2644
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/synthetic-volume.cjs",
+      "sha256": "89125414f9f1377eecac9736dc25eb02eec637489e5836d53680d9aabb66f6ae",
+      "bytes": 1677
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/temp-resource-cleanup.cjs",
+      "sha256": "ec0f226c10e48cbddb6735df356e239d8cf8707829f533c73907e1e7fc1e2c70",
+      "bytes": 12309
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/two-builds-browser.cjs",
+      "sha256": "497bbf7e926e03b9abc430a32a1693af7beb983f2a480ff38d0b627c3c8a7ee7",
+      "bytes": 8222
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-circumstances-ontime.cjs",
+      "sha256": "ab5f4d5a7e0ab1881f57b7f5d4960dd73eb4cfe645eeb9d2fc00f5db097b8716",
+      "bytes": 13691
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-fixes-69-77.cjs",
+      "sha256": "fbd188107f37023d1127782a6d66df1c36f1b1382bad6bfc3836e3a4eb17419d",
+      "bytes": 17812
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-followup-repeat.cjs",
+      "sha256": "637702bd3b95b5ad010a42f1bfd643c79bbfb8e796218b90b5e7fd3d028c2a6b",
+      "bytes": 17226
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-78.cjs",
+      "sha256": "b9c9571944af94da9297ab6e6da6e3d2a2836d131fac05f3782c72043e5fbeab",
+      "bytes": 17480
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-79.cjs",
+      "sha256": "b9f1a6567d04f2ef17fe5b8c31750abde6f5edd44155377e3049f29d23633a7f",
+      "bytes": 6109
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-79a.cjs",
+      "sha256": "fd7a878b61f44e2a6d4746129da8083d4e9c04cd1e70260aa45b41c2dc89ef35",
+      "bytes": 5993
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-80.cjs",
+      "sha256": "95eb0ae7b3b4653d2a7bf1948ffeb9332d72fd6871d6eb47479b6597d0f9b2c1",
+      "bytes": 29570
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-81.cjs",
+      "sha256": "d38a414f2c62a85dff95bdddfbf2854fb5eeb69e29e909db9a4cc72502a90bd7",
+      "bytes": 6965
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-82.cjs",
+      "sha256": "d9264f537bdd7b651584f0c841ed920f3b2d596f3a89188cdb1a6c31f77cc02e",
+      "bytes": 11132
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-83.cjs",
+      "sha256": "fef0da1326aaa1a70c911243dae92704a674b97a28ad65bdd0ca10eca87aaaef",
+      "bytes": 13173
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-84.cjs",
+      "sha256": "aab2ebbcc0d6227e909e8dbe7b0ab082bb842954eef5643a55202a874e6162eb",
+      "bytes": 16725
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-85-baseline.cjs",
+      "sha256": "f76d3d619c7a4bde830562b3f0e2c84879cef8aa00f630e93482942481f26aa3",
+      "bytes": 2476
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-85.cjs",
+      "sha256": "c78be9e3ad8ff7e41f41d70e85c78364d34be25c6b992350d6ba0fb040f70cc4",
+      "bytes": 13488
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-86.cjs",
+      "sha256": "0981de77fe575f4fa2d748e7589dfe35dd2672f58aca4e7add7ed7934a2bfc6d",
+      "bytes": 8077
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-86a.cjs",
+      "sha256": "72bb7de2b54a1bacd2fad39d07e0f941ad842e76c228d8e94b04d5dca7f1a1d8",
+      "bytes": 5793
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-87.cjs",
+      "sha256": "25b3414163c9ce1d881393d263941c2790915a6cdd666b713edf5d870b9d7c9f",
+      "bytes": 7491
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-88.cjs",
+      "sha256": "d1fb149fcf08c0d79b45fffc3198737d04628b7a8b9814bd2ab219c0249351bd",
+      "bytes": 28515
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-item-90.cjs",
+      "sha256": "4905f6a63039a633108a16e62aebaa196fc5cbe2fd1d5eb0087533e0cb8db618",
+      "bytes": 19820
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-items-41-48.cjs",
+      "sha256": "a94e1599524b2d481a465dfa8776d4b0ace52635dd15c39f0d5ff16bac9ead26",
+      "bytes": 13817
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-items-49-53.cjs",
+      "sha256": "dc5bc01309f1ec0cb67cf4c83ea569300e0bac747c436c71dd9fe98941105606",
+      "bytes": 8723
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-items-54-56.cjs",
+      "sha256": "720845a89d25c4c26106366de313d3450f8b52ad3ec58e355063bc0cfaa1da52",
+      "bytes": 6479
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-items-59-60.cjs",
+      "sha256": "d0054a66627a4ffa73e9af5b4a63b56ae015b0d85d661933cb0d22e0fb32e5ac",
+      "bytes": 696
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-items-61-68.cjs",
+      "sha256": "c44973cef1843cebc4861a1c10dbdda48b76ad7a0878928f48554cd9fdf7b8dd",
+      "bytes": 10706
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-items-69-74.cjs",
+      "sha256": "a59b9ede10c633e7333d2d227360516a653ec395ddf704a4daf6ae36dc8a5e5d",
+      "bytes": 10355
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-items-75-77.cjs",
+      "sha256": "32d7968ea0029009ba04192ea597ec92b6e78fef056b1af04dab809d976398b7",
+      "bytes": 12985
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-items-91-94.cjs",
+      "sha256": "b9fd968ef9bae538046283ca88b7efb45a85a59a5bcd3fb0f7eddfa7765c49e6",
+      "bytes": 16393
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/v1-release.cjs",
+      "sha256": "e4868757815faaf732cdbbe4b37f585b1801c760c6c2d51675459cbbbb5494dd",
+      "bytes": 15713
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/verification-deadlines.cjs",
+      "sha256": "439f019455e0dd8e691714db31d1d2d5eaf6681f6b26d95873351b7f908ce69e",
+      "bytes": 6660
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/verification-names.cjs",
+      "sha256": "502095029ec8d73ab9883ff573f078a4229fc09370826dc5e3685216ec82cc41",
+      "bytes": 14312
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/test/wording-review.cjs",
+      "sha256": "545c9ac34ab316f5755807fc27daaccc8bd7db37c8f490775e5adfc7f6944b3a",
+      "bytes": 6810
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/THIRD-PARTY-NOTICES.txt",
+      "sha256": "a71215f968e235bd31dac62c2ca73a73c3b293c5664320036d079424a0b1a610",
+      "bytes": 96188
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/tools/build.py",
+      "sha256": "32944d0bd887c20588de89097398bbcb7ebd7fa7768bf91367e59b18ee68ee87",
+      "bytes": 10123
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/tools/dev_overlay.py",
+      "sha256": "adbdadad7a716d9f6cc73085d546b48961a7b487ea55ba9117f9eaf8e71b8459",
+      "bytes": 20237
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/tools/package-source.py",
+      "sha256": "78b7211b077f9389182b1bb2db60746a6b63da4e6b51c3262a584e18b929bfe0",
+      "bytes": 4423
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/upstream/core-js-3.50.0-source.tar.gz",
+      "sha256": "3731d200fc9fc633f7280f87468128eeefcb3764ee86abcfe48c54cf49410806",
+      "bytes": 1301334
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/upstream/pdfjs-6.4.299-preferred-source.tar.gz",
+      "sha256": "b46270cfa2fb60429c0dc12396984a882ccb7e7df24486faa421474c992bbd83",
+      "bytes": 7575348
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/upstream/upstream-source-manifest.json",
+      "sha256": "905f6f13a2cfdf9dc6e6a88adb7d6fb320802e933c5812d23e4917876bf60573",
+      "bytes": 1612
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/upstream/xlsx-0.20.3.tgz",
+      "sha256": "8dc73fc3b00203e72d176e85b50938627c7b086e607c682e8d3c22c02bb99fe8",
+      "bytes": 2409319
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/BROTLI-MIT.txt",
+      "sha256": "2a57418d6b10947fe0dfbec3a600269e2745136c125cbf15b256e5ae18af23cb",
+      "bytes": 1083
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/COREJS-MIT.txt",
+      "sha256": "b87653fff2d44426ab5cd4723cee3b1364dc8d35a0acdf098c54689543123bf8",
+      "bytes": 1134
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/CORMORANT-GARAMOND-OFL.txt",
+      "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956",
+      "bytes": 4387
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/IBM-PLEX-MONO-OFL.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "bytes": 4456
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/IBM-PLEX-SANS-OFL.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "bytes": 4456
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/IM-FELL-ENGLISH-OFL.txt",
+      "sha256": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773",
+      "bytes": 4452
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/integrity.json",
+      "sha256": "a017e8475978aca9d81ca63c43010a0e377e8bd1ba546cd899ccfcbe15d324ce",
+      "bytes": 393
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/JPGJS-APACHE-NOTICE.txt",
+      "sha256": "9d1e23a11ae86471d6d769537ab3cdf73fe0ef40e3d94fb3816b786fe1850ef8",
+      "bytes": 10931
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/LORA-OFL.txt",
+      "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+      "bytes": 4423
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/PDFJS-JBIG2-APACHE.txt",
+      "sha256": "13e939400c5d14047da14288d6d4c2da0d77aef1d38528a09ac6ededc7c4506c",
+      "bytes": 10923
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/PDFJS-LICENSE.txt",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "bytes": 10174
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/PDFJS-OPENJPEG-BSD.txt",
+      "sha256": "c0be201c8abdf544e2a903cf385b1e42518b2c5399b8dc1248f331f4f08ed1ca",
+      "bytes": 1401
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/PDFJS-QCMS-MIT.txt",
+      "sha256": "a1e1dfce8114e5cc6b61e055b3a315449dd274e86ef14f011d9ad0e957a9aa3f",
+      "bytes": 11384
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/SHEETJS-LICENSE.txt",
+      "sha256": "4d2a38ac35cda06a555c84074a819d413339cd3691b822cae50f8f322fe01f64",
+      "bytes": 11355
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/SPECTRAL-OFL.txt",
+      "sha256": "501d6ceca8e552630fe3aa9442b9a818565680a1a2f79f3fb8c13d6f309a9e98",
+      "bytes": 4392
+    },
+    {
+      "path": "falls/9c1ac98c7088/application-source/vendor/TINOS-OFL.txt",
+      "sha256": "cb3382d4643e8b02c12e322c220a3c76a5020d667e4fd4e7c75e744cca6caa6b",
+      "bytes": 4383
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/build-info.json",
+      "sha256": "103e74fc349bd7a5b20e9ab4620dee6faead7d12329bb3107a0528a54d5449b2",
+      "bytes": 4245
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/favicon-day.ico",
+      "sha256": "53f400fe5f841114a6fee124f9f0038eb7405ff520a537864bd2a08690cc058f",
+      "bytes": 6782
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/favicon-night.ico",
+      "sha256": "cf76f088b28ec1abc5427521703d9d16eea961ef164081c1debf1034e5898036",
+      "bytes": 6128
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "bytes": 34523
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/LICENSE.txt",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "bytes": 34523
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/THIRD-PARTY-NOTICES.txt",
+      "sha256": "a71215f968e235bd31dac62c2ca73a73c3b293c5664320036d079424a0b1a610",
+      "bytes": 96188
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/BROTLI-MIT.txt",
+      "sha256": "2a57418d6b10947fe0dfbec3a600269e2745136c125cbf15b256e5ae18af23cb",
+      "bytes": 1083
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/COREJS-MIT.txt",
+      "sha256": "b87653fff2d44426ab5cd4723cee3b1364dc8d35a0acdf098c54689543123bf8",
+      "bytes": 1134
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/CORMORANT-GARAMOND-OFL.txt",
+      "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956",
+      "bytes": 4387
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/IBM-PLEX-MONO-OFL.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "bytes": 4456
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/IBM-PLEX-SANS-OFL.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "bytes": 4456
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/IM-FELL-ENGLISH-OFL.txt",
+      "sha256": "2a3ca501fc4d5efcad9798531e3e06962b1e20c60e464f6cbd6c17630112c773",
+      "bytes": 4452
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/integrity.json",
+      "sha256": "a017e8475978aca9d81ca63c43010a0e377e8bd1ba546cd899ccfcbe15d324ce",
+      "bytes": 393
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/JPGJS-APACHE-NOTICE.txt",
+      "sha256": "9d1e23a11ae86471d6d769537ab3cdf73fe0ef40e3d94fb3816b786fe1850ef8",
+      "bytes": 10931
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/LORA-OFL.txt",
+      "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+      "bytes": 4423
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/PDFJS-JBIG2-APACHE.txt",
+      "sha256": "13e939400c5d14047da14288d6d4c2da0d77aef1d38528a09ac6ededc7c4506c",
+      "bytes": 10923
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/PDFJS-LICENSE.txt",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "bytes": 10174
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/PDFJS-OPENJPEG-BSD.txt",
+      "sha256": "c0be201c8abdf544e2a903cf385b1e42518b2c5399b8dc1248f331f4f08ed1ca",
+      "bytes": 1401
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/PDFJS-QCMS-MIT.txt",
+      "sha256": "a1e1dfce8114e5cc6b61e055b3a315449dd274e86ef14f011d9ad0e957a9aa3f",
+      "bytes": 11384
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/SHEETJS-LICENSE.txt",
+      "sha256": "4d2a38ac35cda06a555c84074a819d413339cd3691b822cae50f8f322fe01f64",
+      "bytes": 11355
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/SPECTRAL-OFL.txt",
+      "sha256": "501d6ceca8e552630fe3aa9442b9a818565680a1a2f79f3fb8c13d6f309a9e98",
+      "bytes": 4392
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/candidate-falls/vendor/TINOS-OFL.txt",
+      "sha256": "cb3382d4643e8b02c12e322c220a3c76a5020d667e4fd4e7c75e744cca6caa6b",
+      "bytes": 4383
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/falls-header-wrapper-proposal/asset-manifest.json",
+      "sha256": "09cf742e495048cb5acc92223a2b5f6a69f44c7f125daefce3793601b9644c32",
+      "bytes": 21418
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/falls-header-wrapper-proposal/build-proposal.py",
+      "sha256": "82fed0ee0e1da7a3cd8c0442b09f5ca9fbdf44a5befb736dc66aa587827e176e",
+      "bytes": 9588
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/hover-video-2026-11-22/falls-header-wrapper-proposal/test-proposal.cjs",
+      "sha256": "3c4e8b314219a5902a1b8a95c56359e205ae56d98d7efaf84108a26214bc8fcc",
+      "bytes": 6182
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "bytes": 34523
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/mps/.sites-checkout/.openai/hosting.json",
+      "sha256": "196e8c9fc2901f8a85fec693741bbd147f5f8c0c7acac81ad48837950ff8e0d6",
+      "bytes": 59
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/NOTICE.txt",
+      "sha256": "3972a25f863320eb23e705c311d42eab1085e38345934a6c505a10f05a4b1693",
+      "bytes": 516
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/prepare-inputs.py",
+      "sha256": "89e173e655aaebd20dfb0dcd1489b51ccbf27ca201d67a2530f48f3d19cda9a0",
+      "bytes": 2997
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/README.txt",
+      "sha256": "e20537fde9aa97bc8eb3b2625397ad59640f9d8c14755b8da1d758afe4d84498",
+      "bytes": 2577
+    },
+    {
+      "path": "falls/9c1ac98c7088/delivery-source/SOURCE-MANIFEST.json",
+      "sha256": "e004f1554c2c56022225b33b04ebf349fe8600ade3d1ad9d2388b9cf28e29550",
+      "bytes": 10939
+    },
+    {
+      "path": "falls/9c1ac98c7088/restore-historical-inputs.py",
+      "sha256": "2e556e333c7be1b5b2a287c957604d83ef8489c1f929fb2aaa477e88c8a80326",
+      "bytes": 4726
+    },
+    {
+      "path": "historical/falls/0c5b12342d6d/falls-complete-source.zip",
+      "sha256": "82f4ca882ad229215787ce70be2c4ad3d0ef66585d2ebf514bad34bf81927431",
+      "bytes": 16393513
+    },
+    {
+      "path": "historical/falls/2359101c82cc/falls-complete-source.zip",
+      "sha256": "ce98f7cafaedc46fc35c7e168bd34e8ba844093cc6b63523e4b4c76e84a87d11",
+      "bytes": 16233402
+    },
+    {
+      "path": "historical/falls/340aeff5eee2/falls-complete-source.zip",
+      "sha256": "6d3f8b98ab805ed1de15edba02f63164d18e421db8fb47a961786573fe908254",
+      "bytes": 16334902
+    },
+    {
+      "path": "historical/falls/4f6bc4e891e4/falls-complete-source.zip",
+      "sha256": "c73c6bea15064ea9042b29fa465576c63fa4030607418a6e4a1fd87ab958561b",
+      "bytes": 16414189
+    },
+    {
+      "path": "historical/falls/50617f615c70/falls-complete-source.zip",
+      "sha256": "ee678806e9b47965e9818ed76ae24f9a77b726819bdef5923ea8b5575e130314",
+      "bytes": 16397468
+    },
+    {
+      "path": "historical/falls/51016aa3602e/falls-complete-source.zip",
+      "sha256": "76b80a8cff360e0c05a3b6a2193ac6e3e2da2d49f26328c5000fe605eab474ff",
+      "bytes": 16415893
+    },
+    {
+      "path": "historical/falls/55bf6d2fd06c/falls-complete-source.zip",
+      "sha256": "5ebb6b748db4d262a3ed9fabc00a192258193a1d8a1d175fcfa29ce541582a7d",
+      "bytes": 16375404
+    },
+    {
+      "path": "historical/falls/594cbfc5b7b5/falls-complete-source.zip",
+      "sha256": "3de8e328d0fc7bb8111389234292abcc45d8129fd42cd39787ccd47ad3fc4870",
+      "bytes": 16243082
+    },
+    {
+      "path": "historical/falls/5eb95027cb86/falls-complete-source.zip",
+      "sha256": "af4d70d159c512b1032c0f26eefd81c3f9ee257f21f2bba49fbb73836d23d7a5",
+      "bytes": 16340233
+    },
+    {
+      "path": "historical/falls/66855cb48f29/falls-complete-source.zip",
+      "sha256": "546a58440f4624780e9155e1a8f68a45b0ccea0a5e8775454158fda31105cc56",
+      "bytes": 16387701
+    },
+    {
+      "path": "historical/falls/6ac4e85f71fe/falls-complete-source.zip",
+      "sha256": "c5943e0da167ebf677e44d7703c1d399e7ab0508b6201c7ae18972317901d438",
+      "bytes": 16339445
+    },
+    {
+      "path": "historical/falls/9b6fb2d19005/falls-complete-source.zip",
+      "sha256": "75044d43eea09b1b57b5201f4fdbbd1f72ed57feb8d14960421ebfc8697ce5ec",
+      "bytes": 16232321
+    },
+    {
+      "path": "historical/falls/9c1ac98c7088/falls-complete-source.zip",
+      "sha256": "a6991ef3e20cf9efc7547fc88630fe711e2f4e7a742fb9dee2dfedf37e3b943d",
+      "bytes": 16416030
+    },
+    {
+      "path": "historical/falls/afea8b750d1f/falls-complete-source.zip",
+      "sha256": "46297a613427b0dfc685510fa2649bab7d28eb02e093cdf32c67619393146dce",
+      "bytes": 16233682
+    },
+    {
+      "path": "historical/falls/e69b43b5dfd6/falls-complete-source.zip",
+      "sha256": "853845352ef5b8eb29e3e5c79865495e1e5b9482cdb9c595c1b86a95e02a27c2",
+      "bytes": 16362625
+    },
+    {
+      "path": "historical/falls/fd976b291b4c/falls-complete-source.zip",
+      "sha256": "44382980888ebb726b7b459ca46c71c654ae82bf9ebbb9399a4ec1862722ad2a",
+      "bytes": 16397854
+    },
+    {
+      "path": "historical/falls/v5/falls-corresponding-source.zip",
+      "sha256": "741a3af991614e463c0dcafd2b65402d69507a6ae5771cfc93b47ec8fbcf82df",
+      "bytes": 16202455
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "bytes": 34523
+    },
+    {
+      "path": "README.md",
+      "sha256": "2df9f6961399b5b6f4f0583adb2b95279fde15b029b0d82e1edbb5270c5cb8a7",
+      "bytes": 3512
+    },
+    {
+      "path": "resident-directory/2.1.2/.gitignore",
+      "sha256": "96c6551871368db970182513261a959639b7daf9825759eaee01d424e13dcd2e",
+      "bytes": 34
+    },
+    {
+      "path": "resident-directory/2.1.2/docs/COUNTY-DATA.md",
+      "sha256": "1e79d00e4036e6a7994907651cd8c1f002bfff8ea3f3ee1567be5e7ad8bb7a1f",
+      "bytes": 8135
+    },
+    {
+      "path": "resident-directory/2.1.2/docs/SECURITY-REVIEW.md",
+      "sha256": "59434690ce75fe7f80594d87b6ed9945540e4350b302cce3b65d34e8f3a60efd",
+      "bytes": 11086
+    },
+    {
+      "path": "resident-directory/2.1.2/docs/WEBSITE-SECURITY-COPY.txt",
+      "sha256": "f270227c872b3c0a91ab2a71689819a7e823b3f1d0a366ff4e1dbb0f5ecd27bd",
+      "bytes": 8517
+    },
+    {
+      "path": "resident-directory/2.1.2/LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "bytes": 34523
+    },
+    {
+      "path": "resident-directory/2.1.2/LODESTONE-STYLE.md",
+      "sha256": "8d3778a2c13829dc18aa195145b35dc58f09c4b7255267d6ea59429ff0cd7ab2",
+      "bytes": 37822
+    },
+    {
+      "path": "resident-directory/2.1.2/package.json",
+      "sha256": "a40eebbd311dae177f3325d9f270e39a1f98ef9658b6b3f8defaf481d57b169d",
+      "bytes": 651
+    },
+    {
+      "path": "resident-directory/2.1.2/README.md",
+      "sha256": "d14895c178e682d94aeb15e542409947bf17b8ac0e6536340b31ea98740c54ea",
+      "bytes": 5746
+    },
+    {
+      "path": "resident-directory/2.1.2/scripts/build.cjs",
+      "sha256": "4bc77e145823de7ced3f11a7f216b44ef632c683a3d7cbcb17a37000e2edb218",
+      "bytes": 6447
+    },
+    {
+      "path": "resident-directory/2.1.2/scripts/import-hud-county.py",
+      "sha256": "cc7819d69fc15c0270dd0f9e15b8758e4f3107858dd60fd7e7834b73ac2dc6a0",
+      "bytes": 9609
+    },
+    {
+      "path": "resident-directory/2.1.2/scripts/sample.cjs",
+      "sha256": "a43c9c462afaab2e5d9f3abed1bc1d4e9387b1361efe5e61666c9596e33a520d",
+      "bytes": 4016
+    },
+    {
+      "path": "resident-directory/2.1.2/src/app.js",
+      "sha256": "6461d3293e486f9d0ea13b73100ac2f8ca3898d92d4b3c7f056431c945cb1475",
+      "bytes": 65569
+    },
+    {
+      "path": "resident-directory/2.1.2/src/building.js",
+      "sha256": "bedbfb7c9ea39da49bda5b42897b6e39a23c8968d6f7def6320e53bce55f7ead",
+      "bytes": 2768
+    },
+    {
+      "path": "resident-directory/2.1.2/src/census.js",
+      "sha256": "a0a0c4775d46ff4640382d3b760df0982e2b5e866d173d8c200da2f8542ed481",
+      "bytes": 6287
+    },
+    {
+      "path": "resident-directory/2.1.2/src/contact-workflows.js",
+      "sha256": "e21f314ca3b6750b733017b591ec78a530ca57e626ac4ce13571fa22cfea7fa0",
+      "bytes": 1853
+    },
+    {
+      "path": "resident-directory/2.1.2/src/county.js",
+      "sha256": "057d0f539da0e855af9439927a8a433d5a6a45b20aad6f9eff32fb97b90e886d",
+      "bytes": 9531
+    },
+    {
+      "path": "resident-directory/2.1.2/src/directory-tools.js",
+      "sha256": "29c49f598df6d91474968ef17043dcaa38e0f8a1df09f4bdd7314243735c91b2",
+      "bytes": 2741
+    },
+    {
+      "path": "resident-directory/2.1.2/src/index.html",
+      "sha256": "c922c5bc6551a9620e5d2a072225174163d18d26db76f2d718234741272d7917",
+      "bytes": 1414
+    },
+    {
+      "path": "resident-directory/2.1.2/src/io.js",
+      "sha256": "ce58b2014a3deee1e40415aee38bc22d94ea120fd3a26c548be37b8707ed6bba",
+      "bytes": 8434
+    },
+    {
+      "path": "resident-directory/2.1.2/src/parser.js",
+      "sha256": "b4954a3bf68c88f0656eaea56d289fc3747d7894cf7781ae0b9ae468647ac70c",
+      "bytes": 18378
+    },
+    {
+      "path": "resident-directory/2.1.2/src/security-info.js",
+      "sha256": "527132c0b9a279ee5eb6912863a4a9d0cb420cf67215bfc747be16ce99542c49",
+      "bytes": 13626
+    },
+    {
+      "path": "resident-directory/2.1.2/src/security.js",
+      "sha256": "c004325ad59f6b665f378824b08aa3e84d0ed04cab7c7fb287672b33abfce58e",
+      "bytes": 3755
+    },
+    {
+      "path": "resident-directory/2.1.2/src/styles.css",
+      "sha256": "9f40cc75891c31cbe33d2437f4daee43ad416d3f68f4a243a6314c085c65a289",
+      "bytes": 43727
+    },
+    {
+      "path": "resident-directory/2.1.2/test/address.test.cjs",
+      "sha256": "24b8383a3a15d0047e378fdcafd5af12e4c40b0d5b7f17bfadc8254d7dd51397",
+      "bytes": 11051
+    },
+    {
+      "path": "resident-directory/2.1.2/test/build-security.test.cjs",
+      "sha256": "359445d8b0da234f9b6c028d2f5edf940dd7ee2ab1cb9a3471255e815f818e6d",
+      "bytes": 6373
+    },
+    {
+      "path": "resident-directory/2.1.2/test/building.test.cjs",
+      "sha256": "573d5988493869b091766c82d5d80bf4aba3379469ee6bf14cb5de443d0376b0",
+      "bytes": 6960
+    },
+    {
+      "path": "resident-directory/2.1.2/test/census.test.cjs",
+      "sha256": "5d52490e22a30cb096f096e31088aa6a8f3d35bc6afbf73c3f2dc69019c85985",
+      "bytes": 9194
+    },
+    {
+      "path": "resident-directory/2.1.2/test/contact-workflows.test.cjs",
+      "sha256": "6d8931098d107625646c893c4fb9b028b0445146b3a85e93ea0ecc0299123e93",
+      "bytes": 5844
+    },
+    {
+      "path": "resident-directory/2.1.2/test/county.test.cjs",
+      "sha256": "9ef26a455e7b8a6b92bb92ab59fa328112af9f1ae981119e4281311aa287ced8",
+      "bytes": 20459
+    },
+    {
+      "path": "resident-directory/2.1.2/test/directory-tools.test.cjs",
+      "sha256": "e857d8c03ac5f61729f7afc40389acb30180038cacbd59314c92e12b8ef16103",
+      "bytes": 4740
+    },
+    {
+      "path": "resident-directory/2.1.2/test/fixtures/Lodestone-Commons-Admission-Record.pdf",
+      "sha256": "dccf6573135a5932862303a4930fcc4e2ac9f419a8a469bf11adf40c2c6165a9",
+      "bytes": 10728
+    },
+    {
+      "path": "resident-directory/2.1.2/test/fixtures/resident-directory-edge-fixtures.pages.json",
+      "sha256": "982445f5993cd469ce7ce6d2f98c7448549eab9d3100681f3eb90f3382ce3d17",
+      "bytes": 69316
+    },
+    {
+      "path": "resident-directory/2.1.2/test/fixtures/resident-directory-edge-fixtures.pdf",
+      "sha256": "be1cc443d7258eea12fab0bfe3342f3737e443bdb7f5b7549967eb7317ad7ffe",
+      "bytes": 16933
+    },
+    {
+      "path": "resident-directory/2.1.2/test/fixtures/resident-directory-edge-fixtures.provenance.json",
+      "sha256": "86808860eb60a7825eca94e24c5b35a739b1cc472b5b06952d18faa90b54c402",
+      "bytes": 865
+    },
+    {
+      "path": "resident-directory/2.1.2/test/fixtures/resident-directory-reimport-fixture.pages.json",
+      "sha256": "a94f938c6ca817afbd71826ebea3b1ef994c10c7d8b2d8a163c2db43aa2c4542",
+      "bytes": 19537
+    },
+    {
+      "path": "resident-directory/2.1.2/test/fixtures/resident-directory-reimport-fixture.pdf",
+      "sha256": "c7e425880a975e3ed897e7a16d025bfb2ef5d1f45566c46ecea72f27a0587b7e",
+      "bytes": 4925
+    },
+    {
+      "path": "resident-directory/2.1.2/test/io-security.test.cjs",
+      "sha256": "6eb48c48ff4fafc5b0ad415ff4dc40a1b8e3e9100014b987ececd7a7cd0009cf",
+      "bytes": 12531
+    },
+    {
+      "path": "resident-directory/2.1.2/test/parser.test.cjs",
+      "sha256": "cde2b18584db8ff05a647c5e1316f9e09ea25efc2583f305c0a9a57d2196414f",
+      "bytes": 19457
+    },
+    {
+      "path": "resident-directory/2.1.2/test/security-info.test.cjs",
+      "sha256": "3eeb03e96a838d9c83021980571a5909ee815ab69b7b68b3ac4b8e8c4c98c80f",
+      "bytes": 4510
+    },
+    {
+      "path": "resident-directory/2.1.2/test/security.test.cjs",
+      "sha256": "aba0fcecf767b6138b5f46df64aae955cc754100946298317affc425caab74e0",
+      "bytes": 5240
+    },
+    {
+      "path": "resident-directory/2.1.2/test/session-security.test.cjs",
+      "sha256": "a23811abc98abc9c53582c74d3dd1d7c67b1ec1e5d9ee8fb79c4a1cc9b7f07ff",
+      "bytes": 21803
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/COREJS-MIT.txt",
+      "sha256": "b87653fff2d44426ab5cd4723cee3b1364dc8d35a0acdf098c54689543123bf8",
+      "bytes": 1134
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/Cormorant-Garamond-italic-400.woff2",
+      "sha256": "e48e58027030df56869b795ca6f19b7012158275f7ad7cde1900b4a0b68d02e2",
+      "bytes": 23660
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/Cormorant-Garamond-normal-400.woff2",
+      "sha256": "8048ac209bec741e1c29cd0cfac5aac1c0c2ba8c3ddbd4a58fa9bd92ef5c63c2",
+      "bytes": 22876
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/Cormorant-Garamond-normal-500.woff2",
+      "sha256": "8197bf53615ddc8c423f444c7f0eec63b7fa0ba093fcfbec60dfdd28429b0fc8",
+      "bytes": 23312
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/Cormorant-Garamond-normal-600.woff2",
+      "sha256": "ae062b6d5ae308e7edf61b28b07b9984bbb6e961b1f34d9b2c2f4389c33f21ea",
+      "bytes": 23396
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/Cormorant-Garamond-normal-700.woff2",
+      "sha256": "21a0fc1c5c22708cf4aa0c147fd32982e25bf9e21efec0ca31a4495ba41753eb",
+      "bytes": 22340
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/CORMORANT-GARAMOND-OFL.txt",
+      "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956",
+      "bytes": 4387
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/county-catalog-additions.json",
+      "sha256": "47472d9e192b5d438c4b826a9eba6caee12800624e087c6ec3acc87b171a03cd",
+      "bytes": 1757
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/county-name-catalog.json",
+      "sha256": "0de06a01163f8008455865d2b9066c8c2dc9f86f56119e23b980facdb9b9fd59",
+      "bytes": 175400
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/font-manifest.json",
+      "sha256": "d0f48310d5aa6cdb074d456bd75823fff817dba0126d40287275efb2c7183417",
+      "bytes": 2822
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/banner.svg",
+      "sha256": "3efa23b9a2d0beeb3adf48db73e1cfb31d7c6bf1df62571c7f32cd9b755ab969",
+      "bytes": 448316
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/collage-01.webp",
+      "sha256": "82f4aa9c4e8774644d24de3bd0df7dfac7f2a96a800af337862eeea0d86e9fd8",
+      "bytes": 42100
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/collage-02.webp",
+      "sha256": "07f6d42130e716727526f400475fa45a5d0ebd3d4c5fd65df95d051f6a093694",
+      "bytes": 41872
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/collage-03.webp",
+      "sha256": "cb75f7ad066b72deab12ba4ab7ebe485e48aaa0af04d6555138f47aef7e338e3",
+      "bytes": 105640
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/collage-04.webp",
+      "sha256": "f2679ae0e9cabe6f6defeeb8eb6461c2573ae057e39868dad5e759f3483e38b4",
+      "bytes": 12306
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/collage-05.webp",
+      "sha256": "4dbaa0eeb76bf219ca7960c69764a5a4c0a041d3a548b386d10dc0b4f0f72435",
+      "bytes": 5456
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/collage-06.webp",
+      "sha256": "7d696c4dfd77d31f9866a5d25bbddf12f5574e8630846bbc5e38a6e5bb5f44dd",
+      "bytes": 5038
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/collage-07.webp",
+      "sha256": "41ca8b4e3bb9d614c64c4cdee530ea0f70927e73dd31e1fa7a867c82ab28dd40",
+      "bytes": 13478
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/collage-08.webp",
+      "sha256": "70e140e34203a06606d392fbf2a6838eb70c284543c68fa8ab9d1a8ec6dfd19d",
+      "bytes": 22764
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/collage-09.webp",
+      "sha256": "aa7f3d082bf7bb13d5f4f78ba31f52e30099d05b806aebb2ccd2bfdec1ab3464",
+      "bytes": 52896
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/collage-10.webp",
+      "sha256": "4dbaa0eeb76bf219ca7960c69764a5a4c0a041d3a548b386d10dc0b4f0f72435",
+      "bytes": 5456
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/collage-11.webp",
+      "sha256": "7d696c4dfd77d31f9866a5d25bbddf12f5574e8630846bbc5e38a6e5bb5f44dd",
+      "bytes": 5038
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/collage-12.webp",
+      "sha256": "70e140e34203a06606d392fbf2a6838eb70c284543c68fa8ab9d1a8ec6dfd19d",
+      "bytes": 22764
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/manifest.json",
+      "sha256": "17a3852e521f59f32648d54b6a872320d801566e8bb40f0df9c4a76ac2a01844",
+      "bytes": 5108
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/NOTICE.md",
+      "sha256": "f306353459e04eaacf75e7c804eb98f978227866d244e26b74fb21607664fce3",
+      "bytes": 1078
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/orbit-front.svg",
+      "sha256": "aed8e588951e130d2005cd53814428d8b6761d63206c3d42439cb07b87608828",
+      "bytes": 379
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/strip-art.jpg",
+      "sha256": "ef5d934670765ee43aa095a01b2cdadc3aa9c06c1e7d0bbd5db908c376be7014",
+      "bytes": 50899
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/frame/strip-ground.jpg",
+      "sha256": "1dda98117c4cf4c3efc9de00f69ed09ea3ff07eec03db97d85d2e7d2b6be008c",
+      "bytes": 12209
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/IBM-Plex-Sans-normal-400.woff2",
+      "sha256": "3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e",
+      "bytes": 22588
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/IBM-Plex-Sans-normal-500.woff2",
+      "sha256": "0717336fb31fcdcde4b8deb3675bb4a0f7f6d484864afcd6751ac29975962203",
+      "bytes": 24184
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/IBM-Plex-Sans-normal-600.woff2",
+      "sha256": "8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f",
+      "bytes": 24252
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/IBM-PLEX-SANS-OFL.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "bytes": 4456
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/integrity.json",
+      "sha256": "27c789d1565fd01c4c138e24c8e82b95df746577dd7202526f013551857c16e1",
+      "bytes": 1447
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/JPGJS-APACHE-NOTICE.txt",
+      "sha256": "9d1e23a11ae86471d6d769537ab3cdf73fe0ef40e3d94fb3816b786fe1850ef8",
+      "bytes": 10931
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/pdf.mjs",
+      "sha256": "522ad2c83bc8a0010e7f0cc60d0892b77c8d2bf2c9702dc12288311d94270f42",
+      "bytes": 537769
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/pdf.worker.mjs",
+      "sha256": "b4c8353ded0d88d2e2009574a29eb4e0c3ff7e942ecdf51ef5f71566a9667f31",
+      "bytes": 1327591
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/PDFJS-JBIG2-APACHE.txt",
+      "sha256": "1527088b818bfb68bd1d82e58fde57b34e7a551f80c2f8785ec8a8d6932579f2",
+      "bytes": 13649
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/PDFJS-LICENSE.txt",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "bytes": 10174
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/PDFJS-OPENJPEG-BSD.txt",
+      "sha256": "8e4312ee4032779394d5ef8e75ececa48aad4801cc204400b3897fc0e5975732",
+      "bytes": 3635
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/PDFJS-QCMS-MIT.txt",
+      "sha256": "686bdd4ab2ac281eb3c5aef4825b3ab10f0524b96de4473ed99fc0fc2d31aff6",
+      "bytes": 2451
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/Tinos-normal-400.woff2",
+      "sha256": "18505b57c8a016326da164a1e9a14e8d1c5081ae78e9fe7b57bb66a330ea4ef9",
+      "bytes": 17848
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/Tinos-normal-700.woff2",
+      "sha256": "4132bff0c1156d037289c3372cab59f16e4b0967b71d6cd219ce67619d02de73",
+      "bytes": 18900
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/TINOS-OFL.txt",
+      "sha256": "cb3382d4643e8b02c12e322c220a3c76a5020d667e4fd4e7c75e744cca6caa6b",
+      "bytes": 4383
+    },
+    {
+      "path": "resident-directory/2.1.2/vendor/zip-county.json",
+      "sha256": "b38993f81e17e85cd5ae4f3914cedafdbd2f8a14776a3708a99df076153007f0",
+      "bytes": 4104940
+    }
+  ],
+  "manifestSelfExcluded": true
+}

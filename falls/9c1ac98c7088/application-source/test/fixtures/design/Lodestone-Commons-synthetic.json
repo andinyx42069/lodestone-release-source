@@ -1,0 +1,1330 @@
+{
+  "building": "community",
+  "schemaVersion": "0.8.0",
+  "falls": [
+    {
+      "recordId": "rec0",
+      "resident": "Jack 1",
+      "residentId": "test-resident-1",
+      "dateTime": "2026-10-25T03:49:00",
+      "dateRaw": "10/25/26",
+      "timeRaw": "3:49AM",
+      "typeCode": "witnessed_fall",
+      "section": "Witnessed Fall",
+      "unit": "Unit A",
+      "roomCode": "Room 1",
+      "location": "Jack room",
+      "incidentNumber": "480",
+      "reportStatus": "open",
+      "injuryNoted": [
+        "No injury"
+      ],
+      "sentToHosp": false,
+      "narrative": {
+        "desc": "Jack found sitting on floor next to bed. Stated she was trying to get to the bathroom.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "Assisted back to bed with 2 assist. Vitals stable.",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_review",
+          "key": "neuro_review",
+          "label": "Neuros needed?",
+          "slot": null,
+          "due": "2026-10-25T15:49:00.000Z",
+          "status": "open",
+          "review": true,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null,
+          "neuroFlowVersion": 2,
+          "neuroUploadRequired": true,
+          "neuroDue": "2026-10-28T03:49:00.000Z"
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-25T03:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-25T03:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-25T03:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-25T03:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "roomRaw": null
+    },
+    {
+      "recordId": "rec1",
+      "resident": "Jack 2",
+      "residentId": "test-resident-2",
+      "dateTime": "2026-10-24T19:15:00",
+      "dateRaw": "10/24/26",
+      "timeRaw": "7:15PM",
+      "typeCode": "witnessed_fall",
+      "section": "Witnessed Fall",
+      "unit": "Unit B",
+      "roomCode": "Room 2",
+      "location": "Hallway",
+      "incidentNumber": "481",
+      "reportStatus": "closed",
+      "injuryNoted": [
+        "not_documented"
+      ],
+      "sentToHosp": false,
+      "narrative": {
+        "desc": "Jack found sitting on floor next to bed. Stated she was trying to get to the bathroom.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "Assisted back to bed with 2 assist. Vitals stable.",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_sheet",
+          "key": "neuro_sheet",
+          "label": "Neuro checks completed per protocol",
+          "slot": null,
+          "due": "2026-10-24T19:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-24T19:15:00",
+          "status": "confirmed",
+          "review": false,
+          "confirmedBy": "Test User",
+          "confirmedAt": "2026-10-24T20:00:00.000Z",
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-24T19:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-24T19:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-24T19:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "dq": [
+        "DQ1_select_one"
+      ],
+      "roomRaw": null
+    },
+    {
+      "recordId": "rec2",
+      "resident": "Jack 3",
+      "residentId": "test-resident-3",
+      "dateTime": "2026-10-23T01:15:00",
+      "dateRaw": "10/23/26",
+      "timeRaw": "1:15AM",
+      "typeCode": "unwitnessed_fall",
+      "section": "Unwitnessed Fall",
+      "unit": "Unit A",
+      "roomCode": "Room 3",
+      "location": "Hallway",
+      "incidentNumber": "482",
+      "reportStatus": "closed",
+      "injuryNoted": [
+        "Fracture"
+      ],
+      "sentToHosp": true,
+      "narrative": {
+        "desc": "Jack found sitting on floor next to bed. Stated she was trying to get to the bathroom.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "Assisted back to bed with 2 assist. Vitals stable.",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_sheet",
+          "key": "neuro_sheet",
+          "label": "Neuro checks completed per protocol",
+          "slot": null,
+          "due": "2026-10-23T01:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-23T01:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-23T01:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-23T01:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-23T01:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "severity": "major",
+      "roomRaw": null
+    },
+    {
+      "recordId": "rec3",
+      "resident": "Jack 4",
+      "residentId": "test-resident-4",
+      "dateTime": "2026-10-22T03:00:00",
+      "dateRaw": "10/22/26",
+      "timeRaw": "3:00AM",
+      "typeCode": "unwitnessed_fall",
+      "section": "Unwitnessed Fall",
+      "unit": "Unit B",
+      "roomCode": "Room 4",
+      "location": "Hallway",
+      "incidentNumber": "483",
+      "reportStatus": "open",
+      "injuryNoted": [
+        "Bruise"
+      ],
+      "sentToHosp": false,
+      "narrative": {
+        "desc": "Jack found on floor beside bed with a small bump to the forehead. Stated she was reaching for her water.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_sheet",
+          "key": "neuro_sheet",
+          "label": "Neuro checks completed per protocol",
+          "slot": null,
+          "due": "2026-10-22T03:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-22T03:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-22T03:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-22T03:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-22T03:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "dq": [
+        "DQ4_no_action"
+      ],
+      "roomRaw": null
+    },
+    {
+      "recordId": "rec4",
+      "resident": "Jack 5",
+      "residentId": "test-resident-5",
+      "dateTime": "2026-10-21T22:49:00",
+      "dateRaw": "10/21/26",
+      "timeRaw": "10:49PM",
+      "typeCode": "unwitnessed_fall",
+      "section": "Unwitnessed Fall",
+      "unit": "Unit A",
+      "roomCode": "Room 5",
+      "location": "Jack room",
+      "incidentNumber": "484",
+      "reportStatus": "closed",
+      "injuryNoted": [
+        "Skin tear"
+      ],
+      "sentToHosp": true,
+      "narrative": {
+        "desc": "Jack found sitting on floor next to bed. Stated she was trying to get to the bathroom.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "Assisted back to bed with 2 assist. Vitals stable.",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_sheet",
+          "key": "neuro_sheet",
+          "label": "Neuro checks completed per protocol",
+          "slot": null,
+          "due": "2026-10-21T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-21T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-21T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-21T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-21T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "roomRaw": null
+    },
+    {
+      "recordId": "rec5",
+      "resident": "Jack 1",
+      "residentId": "test-resident-1",
+      "dateTime": "2026-10-20T21:00:00",
+      "dateRaw": "10/20/26",
+      "timeRaw": "9:00PM",
+      "typeCode": "witnessed_fall",
+      "section": "Witnessed Fall",
+      "unit": "Unit B",
+      "roomCode": "Room 6",
+      "location": "Hallway",
+      "incidentNumber": "485",
+      "reportStatus": "closed",
+      "injuryNoted": [
+        "No injury"
+      ],
+      "sentToHosp": false,
+      "narrative": {
+        "desc": "Jack found sitting on floor next to bed. Stated she was trying to get to the bathroom.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "Assisted back to bed with 2 assist. Vitals stable.",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_sheet",
+          "key": "neuro_sheet",
+          "label": "Neuro checks completed per protocol",
+          "slot": null,
+          "due": "2026-10-20T21:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-20T21:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-20T21:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-20T21:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-20T21:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "dq": [],
+      "roomRaw": null
+    },
+    {
+      "recordId": "rec6",
+      "resident": "Jack 2",
+      "residentId": "test-resident-2",
+      "dateTime": "2026-10-19T03:49:00",
+      "dateRaw": "10/19/26",
+      "timeRaw": "3:49AM",
+      "typeCode": "unwitnessed_fall",
+      "section": "Unwitnessed Fall",
+      "unit": "Unit A",
+      "roomCode": "Room 7",
+      "location": "Hallway",
+      "incidentNumber": "486",
+      "reportStatus": "open",
+      "injuryNoted": [
+        "No injury"
+      ],
+      "sentToHosp": false,
+      "narrative": {
+        "desc": "Jack found sitting on floor next to bed. Stated she was trying to get to the bathroom.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "Assisted back to bed with 2 assist. Vitals stable.",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_sheet",
+          "key": "neuro_sheet",
+          "label": "Neuro checks completed per protocol",
+          "slot": null,
+          "due": "2026-10-19T03:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-19T03:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-19T03:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-19T03:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-19T03:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "roomRaw": null
+    },
+    {
+      "recordId": "rec7",
+      "resident": "Jack 3",
+      "residentId": "test-resident-3",
+      "dateTime": "2026-10-18T01:49:00",
+      "dateRaw": "10/18/26",
+      "timeRaw": "1:49AM",
+      "typeCode": "witnessed_fall",
+      "section": "Witnessed Fall",
+      "unit": "Unit B",
+      "roomCode": "Room 8",
+      "location": "Bathroom",
+      "incidentNumber": "487",
+      "reportStatus": "closed",
+      "injuryNoted": [
+        "No injury"
+      ],
+      "sentToHosp": false,
+      "narrative": {
+        "desc": "Jack found sitting on floor next to bed. Stated she was trying to get to the bathroom.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "Assisted back to bed with 2 assist. Vitals stable.",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_sheet",
+          "key": "neuro_sheet",
+          "label": "Neuro checks completed per protocol",
+          "slot": null,
+          "due": "2026-10-18T01:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-18T01:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-18T01:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-18T01:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-18T01:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "roomRaw": null
+    },
+    {
+      "recordId": "rec8",
+      "resident": "Jack 4",
+      "residentId": "test-resident-4",
+      "dateTime": "2026-10-17T22:49:00",
+      "dateRaw": "10/17/26",
+      "timeRaw": "10:49PM",
+      "typeCode": "witnessed_fall",
+      "section": "Witnessed Fall",
+      "unit": "Unit A",
+      "roomCode": "Room 9",
+      "location": "Jack room",
+      "incidentNumber": "488",
+      "reportStatus": "closed",
+      "injuryNoted": [
+        "No injury"
+      ],
+      "sentToHosp": false,
+      "narrative": {
+        "desc": "Jack found sitting on floor next to bed. Stated she was trying to get to the bathroom.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "Assisted back to bed with 2 assist. Vitals stable.",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_sheet",
+          "key": "neuro_sheet",
+          "label": "Neuro checks completed per protocol",
+          "slot": null,
+          "due": "2026-10-17T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-17T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-17T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-17T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-17T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "roomRaw": null
+    },
+    {
+      "recordId": "rec9",
+      "resident": "Jack 5",
+      "residentId": "test-resident-5",
+      "dateTime": "2026-10-16T22:00:00",
+      "dateRaw": "10/16/26",
+      "timeRaw": "10:00PM",
+      "typeCode": "unwitnessed_fall",
+      "section": "Unwitnessed Fall",
+      "unit": "Unit B",
+      "roomCode": "Room 10",
+      "location": "Jack room",
+      "incidentNumber": "489",
+      "reportStatus": "open",
+      "injuryNoted": [
+        "No injury"
+      ],
+      "sentToHosp": false,
+      "narrative": {
+        "desc": "Jack found sitting on floor next to bed. Stated she was trying to get to the bathroom.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "Assisted back to bed with 2 assist. Vitals stable.",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_sheet",
+          "key": "neuro_sheet",
+          "label": "Neuro checks completed per protocol",
+          "slot": null,
+          "due": "2026-10-16T22:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-16T22:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-16T22:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-16T22:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-16T22:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "roomRaw": null
+    },
+    {
+      "recordId": "rec10",
+      "resident": "Jack 1",
+      "residentId": "test-resident-1",
+      "dateTime": "2026-10-15T19:49:00",
+      "dateRaw": "10/15/26",
+      "timeRaw": "7:49PM",
+      "typeCode": "unwitnessed_fall",
+      "section": "Unwitnessed Fall",
+      "unit": "Unit A",
+      "roomCode": "Room 11",
+      "location": "Hallway",
+      "incidentNumber": "490",
+      "reportStatus": "closed",
+      "injuryNoted": [
+        "No injury"
+      ],
+      "sentToHosp": false,
+      "narrative": {
+        "desc": "Jack found sitting on floor next to bed. Stated she was trying to get to the bathroom.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "Assisted back to bed with 2 assist. Vitals stable.",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_sheet",
+          "key": "neuro_sheet",
+          "label": "Neuro checks completed per protocol",
+          "slot": null,
+          "due": "2026-10-15T19:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-15T19:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-15T19:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-15T19:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-15T19:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "roomRaw": null
+    },
+    {
+      "recordId": "rec11",
+      "resident": "Jack 2",
+      "residentId": "test-resident-2",
+      "dateTime": "2026-10-14T22:15:00",
+      "dateRaw": "10/14/26",
+      "timeRaw": "10:15PM",
+      "typeCode": "unwitnessed_fall",
+      "section": "Unwitnessed Fall",
+      "unit": "Unit B",
+      "roomCode": "Room 12",
+      "location": "Hallway",
+      "incidentNumber": "491",
+      "reportStatus": "closed",
+      "injuryNoted": [
+        "No injury"
+      ],
+      "sentToHosp": false,
+      "narrative": {
+        "desc": "Jack found sitting on floor next to bed. Stated she was trying to get to the bathroom.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "Assisted back to bed with 2 assist. Vitals stable.",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_sheet",
+          "key": "neuro_sheet",
+          "label": "Neuro checks completed per protocol",
+          "slot": null,
+          "due": "2026-10-14T22:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-14T22:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-14T22:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-14T22:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-14T22:15:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "roomRaw": null
+    },
+    {
+      "recordId": "rec12",
+      "resident": "Jack 3",
+      "residentId": "test-resident-3",
+      "dateTime": "2026-10-13T22:49:00",
+      "dateRaw": "10/13/26",
+      "timeRaw": "10:49PM",
+      "typeCode": "unwitnessed_fall",
+      "section": "Unwitnessed Fall",
+      "unit": "Unit A",
+      "roomCode": "Room 13",
+      "location": "Bathroom",
+      "incidentNumber": "492",
+      "reportStatus": "open",
+      "injuryNoted": [
+        "No injury"
+      ],
+      "sentToHosp": false,
+      "narrative": {
+        "desc": "Jack found sitting on floor next to bed. Stated she was trying to get to the bathroom.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "Assisted back to bed with 2 assist. Vitals stable.",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_sheet",
+          "key": "neuro_sheet",
+          "label": "Neuro checks completed per protocol",
+          "slot": null,
+          "due": "2026-10-13T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-13T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-13T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-13T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-13T22:49:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "roomRaw": null
+    },
+    {
+      "recordId": "rec13",
+      "resident": "Jack 4",
+      "residentId": "test-resident-4",
+      "dateTime": "2026-10-12T09:00:00",
+      "dateRaw": "10/12/26",
+      "timeRaw": "9:00AM",
+      "typeCode": "witnessed_fall",
+      "section": "Witnessed Fall",
+      "unit": "Unit B",
+      "roomCode": "Room 14",
+      "location": "Bathroom",
+      "incidentNumber": "493",
+      "reportStatus": "closed",
+      "injuryNoted": [
+        "No injury"
+      ],
+      "sentToHosp": false,
+      "narrative": {
+        "desc": "Jack found sitting on floor next to bed. Stated she was trying to get to the bathroom.",
+        "notes": "Neuro checks initiated. MD and daughter notified.",
+        "action": "Assisted back to bed with 2 assist. Vitals stable.",
+        "env": "Poor lighting",
+        "phys": "Gait imbalance",
+        "sit": "Ambulating without assist"
+      },
+      "tasks": [
+        {
+          "taskId": "neuro_sheet",
+          "key": "neuro_sheet",
+          "label": "Neuro checks completed per protocol",
+          "slot": null,
+          "due": "2026-10-12T09:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "md_notified",
+          "key": "md_notified",
+          "label": "Physician/practitioner notified",
+          "slot": null,
+          "due": "2026-10-12T09:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "family_notified",
+          "key": "family_notified",
+          "label": "Family/representative notified",
+          "slot": null,
+          "due": "2026-10-12T09:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "careplan",
+          "key": "careplan",
+          "label": "Care plan updated",
+          "slot": null,
+          "due": "2026-10-12T09:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        },
+        {
+          "taskId": "report_closed",
+          "key": "report_closed",
+          "label": "Incident report closed and signed",
+          "slot": null,
+          "due": "2026-10-12T09:00:00",
+          "status": "open",
+          "review": false,
+          "confirmedBy": null,
+          "confirmedAt": null,
+          "prefill": null
+        }
+      ],
+      "context": false,
+      "addedAt": "2026-10-26T12:00:00Z",
+      "roomRaw": null
+    }
+  ],
+  "audit": [],
+  "excelData": {},
+  "tracking": "on",
+  "liveSince": "2026-10-01T00:00:00.000Z",
+  "local": {
+    "label": "Lodestone Commons",
+    "at": "2026-10-28T12:00:00Z",
+    "by": "Test User"
+  },
+  "reportCoverage": [
+    {
+      "s": 1775961691074,
+      "e": 1793328091074,
+      "at": "2026-10-28T12:00:00Z",
+      "source": "incident-detail-pdf",
+      "runDate": "10/28/2026"
+    }
+  ],
+  "followupSettings": {
+    "version": 1,
+    "defaults": [],
+    "taskNames": {},
+    "rcaLocation": "tool",
+    "neuroUploadRequired": true
+  }
+}

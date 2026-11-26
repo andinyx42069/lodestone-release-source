@@ -1,0 +1,39 @@
+{
+  "checkedOn": "2026-11-16",
+  "pdfjs": {
+    "tag": "v6.4.299",
+    "commit": "d0991a0d53f3bb3a7307e3b83f279c1d117aafb3",
+    "officialFullArchive": {
+      "file": "pdfjs-6.4.299-source.tar.gz",
+      "sha256": "a28f2f3e54979d2b1af417943dbdcc1ea2dcde1dc57da57db3b874f5f600922e",
+      "size": 104825721
+    },
+    "preferredSourceArchive": {
+      "file": "pdfjs-6.4.299-preferred-source.tar.gz",
+      "sha256": "b46270cfa2fb60429c0dc12396984a882ccb7e7df24486faa421474c992bbd83",
+      "size": 7575348
+    },
+    "exclusions": "Upstream bulk test PDF fixtures, hosted CI metadata and agent/tool configuration; application library source, build scripts, package lock, external decoders/fonts/licenses, localization and web source preserved.",
+    "includedFiles": 1271,
+    "excludedFiles": 1487,
+    "excludedBytes": 124647323
+  },
+  "sheetjs": {
+    "version": "0.20.3",
+    "officialPackage": "xlsx-0.20.3.tgz",
+    "sha256": "8dc73fc3b00203e72d176e85b50938627c7b086e607c682e8d3c22c02bb99fe8",
+    "preferredSourceFiles": [
+      "package/xlsx.js",
+      "package/xlsx.mjs",
+      "package/dist/cpexcel.full.mjs",
+      "package/LICENSE",
+      "package/package.json"
+    ],
+    "note": "Official versioned package includes full readable unminified source. Git archive endpoint redirected to sign-in HTML and is not a valid source archive; exclude sheetjs-0.20.3-source.tar.gz from delivery."
+  },
+  "corejs": {
+    "version": "3.50.0",
+    "file": "core-js-3.50.0-source.tar.gz",
+    "sha256": "3731d200fc9fc633f7280f87468128eeefcb3764ee86abcfe48c54cf49410806"
+  }
+}
