@@ -4,7 +4,19 @@ Source snapshots for released Lodestone applications, with their existing AGPLv3
 
 Samples included with the applications are fictional demonstration and test data.
 
-## Jack Directory 2.2.0
+## Jack Directory 2.2.1
+
+Source: `resident-directory/2.2.1/`, tagged `resident-directory-2.2.1-2026-11-26`.
+
+With Node.js 22 or later run `node scripts/build.cjs` from that directory.
+Run `python hosting/build-worker.py` to reproduce the matching hosted Worker and offline release.
+The builds require no dependency installation or network access.
+
+Expected HTML SHA256: `b2407f56722192ed44c7df71260042bf78a09cb060db05128eab8e5f17505080`.
+
+The sample residents and contacts are fictional; CR uses the public Kingsbridge Library address.
+
+## Earlier Jack Directory 2.2.0
 
 Source: `resident-directory/2.2.0/`, tagged `resident-directory-2.2.0-2026-11-26`.
 
