@@ -7,7 +7,7 @@ python tools/build.py
 python tools/build.py --check
 ```
 
-See `BUILD-SOURCE.txt` for HTTP-delivery instructions, `SOURCE-MANIFEST.json` for file fingerprints and `DEPENDENCY-SOURCE-LINKS.json` for exact preferred third-party source references and checksums. Those unchanged references point to the preserved clean Git commit. All bundled component licenses, notices and authorship remain included. Application and delivery code use AGPL-3.0-or-later.
+See `BUILD-SOURCE.txt` for HTTP-delivery instructions, `SOURCE-MANIFEST.json` for file fingerprints and `DEPENDENCY-SOURCE-LINKS.json` for exact preferred third-party source references and checksums. The three unchanged preferred-source archives are published on main under `falls/third-party-source/` with exact checksums. All bundled component licenses, notices and authorship remain included. Application and delivery code use AGPL-3.0-or-later.
 
 The sample uses numbered Test residents, synthetic TESTRES identifiers, Test User and Lodestone Commons. Retired URL labels in delivery compatibility rules are historical artifact identifiers, not claims about Git commit IDs.
 

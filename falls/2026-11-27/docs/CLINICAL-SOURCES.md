@@ -39,7 +39,7 @@ The following references are carried forward from Claude's October 30 source rev
 | Tailored plans and exercise | [Cochrane care-facility falls interventions review](https://doi.org/10.1002/14651858.CD016064) | August 2025 |
 | Hip protectors for injury prevention | [Cochrane hip-protectors review](https://doi.org/10.1002/14651858.CD001255.pub5) | March 2014 |
 
-The complete approved factor tables, thresholds, hospital instructions and workbook specification arrived in `docs/CLINICAL-RULES.md` and `docs/DOWNLOADS-SPEC.md` at design commit `b207124`. Those files supplied the product decisions.
+The complete approved factor tables, thresholds, hospital instructions and workbook specification arrived in `docs/CLINICAL-RULES.md` and `docs/DOWNLOADS-SPEC.md`. Those files supplied the product decisions.
 
 Additional primary-source checks by Codex on 2026-10-30: 42 CFR 483.15(c)(2)-(4), (d) (documentation, written notice, transfer information, bed-hold notice), and CMS Transmittal 225 F604, PDF pp. 18 and 21 (position-change alarms). The 24-hour app task deadline is a review deadline, not a replacement for notice timing in the regulation or building transfer policy. The Ombudsman task follows the approved wording about a copy of the notice or the building list; regulatory requirements still govern. The app does not authenticate a confirmation or verify the EHR.
 

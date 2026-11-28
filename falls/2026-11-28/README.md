@@ -21,7 +21,7 @@ python hosting/build-private-worker.py --audience private --output private-outpu
 
 Both build modes produce the same customer HTML and offline app download. Public delivery is open without an app account. Private delivery retains noindex and its acceptance alias; owner sign-in is supplied separately by the host. Offline copies do not inherit hosted sign-in.
 
-`DELIVERY-ARTIFACTS.json` binds the public and private Worker fingerprints, common release and offline download. `SOURCE-MANIFEST.json` and `EXPORT-MANIFEST.json` record corresponding-source file fingerprints. `BUILD-SOURCE.txt` contains additional instructions. Exact unchanged preferred third-party source references and checksums are in `DEPENDENCY-SOURCE-LINKS.json`; those archives remain available from the preserved clean Git commit. No network access or preferred-source download is needed to rebuild the app or Worker.
+`DELIVERY-ARTIFACTS.json` binds the public and private Worker fingerprints, common release and offline download. `SOURCE-MANIFEST.json` and `EXPORT-MANIFEST.json` record corresponding-source file fingerprints. `BUILD-SOURCE.txt` contains additional instructions. Exact unchanged preferred third-party source references and checksums are in `DEPENDENCY-SOURCE-LINKS.json`; those archives are available on public main under `falls/third-party-source/` with exact checksums. No network access or preferred-source download is needed to rebuild the app or Worker.
 
 All bundled licenses, copyright notices and authorship remain included. Application and delivery code use AGPL-3.0-or-later. The sample uses numbered Test residents, synthetic TESTRES identifiers, Test User and Lodestone Commons. Retired route labels are artifact identifiers, not Git commit claims.
 

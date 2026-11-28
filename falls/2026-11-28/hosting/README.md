@@ -6,6 +6,6 @@ Run python hosting/build-private-worker.py --audience public --output rebuilt-de
 
 The unchanged tools/build.py builds the editable Master. The delivery builder preserves security directives and assembles an offline app download containing the app HTML, license, third-party notices and source guidance. It serves no source archive. The private copy retains its prototype alias, noindex header and existing owner-only sign-in supplied by the host. Offline copies do not inherit hosted sign-in.
 
-Exact public references and checksums for three unchanged third-party preferred-source distributions are in DEPENDENCY-SOURCE-LINKS.json. These remain accessible from the preserved clean Git commit. Application code, bundled runtime, build scripts, tests and notices are included as plain files.
+Exact public references and checksums for three unchanged third-party preferred-source distributions are in DEPENDENCY-SOURCE-LINKS.json. These are published on public main under `falls/third-party-source/`. Application code, bundled runtime, build scripts, tests and notices are included as plain files.
 
 Application and delivery code: AGPL-3.0-or-later. Third-party notices and authorship remain included.

@@ -46,7 +46,7 @@ guidance=('Falls Management System corresponding source\n\nLicense: AGPL-3.0-or-
  'Expected customer RELEASE SHA256: '+sha(release)+'\n'
  'Public and private acceptance hosts use this same customer RELEASE, not the separate historical testing build.\n\n'
  'This lean archive includes the app, build instructions, bundled runtime, tests and notices.\n'
- 'Three unchanged compressed preferred dependency-source archives are supplied by immutable links and checksums in DEPENDENCY-SOURCE-LINKS.json.\n'
+ 'Three unchanged compressed preferred dependency-source archives are supplied by public main links and exact checksums in DEPENDENCY-SOURCE-LINKS.json.\n'
  'They are not embedded in this archive. They are not required to rebuild the app HTML or its HTTP delivery.\n'
  'Download them to their listed upstream/ paths if you need the unchanged preferred dependency source or want to run tools/package-source.py.\n\n'
  'Rebuild this private HTTP delivery and current offline kit with:\n'

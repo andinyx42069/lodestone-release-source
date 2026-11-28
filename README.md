@@ -9,6 +9,6 @@ Editable corresponding source is published in one folder per app version, with b
 | Resident Directory | 2.5.1 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.1/) |
 | Resident Directory | 2.5.2 | Published on public live and owner-private dev | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.2/) |
 
-The current source folders reproduce both public live and owner-private dev delivery using the documented audience flags. Both public live apps and their owner-private dev copies are published and hosted-verified. Source ZIP files are absent from main. Offline app downloads remain available. Earlier clean source snapshots and the immutable preferred third-party source pin remain reachable.
+The current source folders reproduce both public live and owner-private dev delivery using the documented audience flags. Both public live apps and their owner-private dev copies are published and hosted-verified. Source ZIP files are absent from main. Offline app downloads remain available. Earlier clean source snapshots remain reachable. The exact preferred third-party archives and checksums are published on main under `falls/third-party-source/`.
 
 Examples use numbered Test residents, Test contacts, Test User and Lodestone Commons. Official geography and genuine component copyright credits remain accurate. Application and delivery code uses AGPL-3.0-or-later; bundled components retain their own licenses.

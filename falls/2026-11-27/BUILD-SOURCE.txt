@@ -10,7 +10,7 @@ Expected customer RELEASE SHA256: 5ce3c80c3cf5b37628a8e0ab7856860779cdd35976bf99
 Public and private acceptance hosts use this same customer RELEASE, not the separate historical testing build.
 
 This lean archive includes the app, build instructions, bundled runtime, tests and notices.
-Three unchanged compressed preferred dependency-source archives are supplied by immutable links and checksums in DEPENDENCY-SOURCE-LINKS.json.
+Three unchanged compressed preferred dependency-source archives are supplied by public main links and exact checksums in DEPENDENCY-SOURCE-LINKS.json.
 They are not embedded in this archive. They are not required to rebuild the app HTML or its HTTP delivery.
 Download them to their listed upstream/ paths if you need the unchanged preferred dependency source or want to run tools/package-source.py.
 

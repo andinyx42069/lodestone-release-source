@@ -97,7 +97,7 @@
     }
   },
   "redirects": {
-    "/source/falls-corresponding-source.zip": "https://github.com/andinyx42069/lodestone-release-source/tree/source-hosting-2026-11-26-r2/falls/9c1ac98c7088",
+    "/source/falls-corresponding-source.zip": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-28",
     "/source/falls-source-9b6fb2d19005.zip": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/6b13170a720b9342743b685c2ea89072af6bec14/historical/falls/9b6fb2d19005/falls-complete-source.zip",
     "/source/falls-source-2359101c82cc.zip": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/6b13170a720b9342743b685c2ea89072af6bec14/historical/falls/2359101c82cc/falls-complete-source.zip",
     "/source/falls-source-afea8b750d1f.zip": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/6b13170a720b9342743b685c2ea89072af6bec14/historical/falls/afea8b750d1f/falls-complete-source.zip",
@@ -114,7 +114,7 @@
     "/source/falls-source-4f6bc4e891e4.zip": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/6b13170a720b9342743b685c2ea89072af6bec14/historical/falls/4f6bc4e891e4/falls-complete-source.zip",
     "/source/falls-source-51016aa3602e.zip": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/6b13170a720b9342743b685c2ea89072af6bec14/historical/falls/51016aa3602e/falls-complete-source.zip",
     "/Lodestone_Falls_RELEASE.zip": "https://lodestoneclinicalsystems.com/downloads/falls/9c1ac98c7088/Lodestone_Falls_RELEASE.zip",
-    "/source/falls-source-9c1ac98c7088.zip": "https://github.com/andinyx42069/lodestone-release-source/tree/source-hosting-2026-11-26-r2/falls/9c1ac98c7088"
+    "/source/falls-source-9c1ac98c7088.zip": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-28"
   },
   "headers": {
     "content-security-policy": "default-src 'none'; script-src 'sha256-ikA+hT6c70+fAFEnCHlfpJP9qt8AKsERMXxhRuaLseo=' 'sha256-mBkO6wRq10vzAhZ4awK1Mxsxh3j8p+IdT+d8+55B3Zg=' 'sha256-OpIIOINWZE60OtohXjsbnMTro791F6P/rsUWeRe8gcI=' 'sha256-mFKWEzI9ElY6U0cAhHKkU6IsS6jZZKgO8oOsBkwAlds=' blob:; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; worker-src blob:; connect-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
@@ -130,19 +130,19 @@
       "path": "upstream/pdfjs-6.4.299-preferred-source.tar.gz",
       "bytes": 7575348,
       "sha256": "b46270cfa2fb60429c0dc12396984a882ccb7e7df24486faa421474c992bbd83",
-      "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/6b13170a720b9342743b685c2ea89072af6bec14/falls/9c1ac98c7088/application-source/upstream/pdfjs-6.4.299-preferred-source.tar.gz"
+      "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/main/falls/third-party-source/pdfjs-6.4.299-preferred-source.tar.gz"
     },
     {
       "path": "upstream/xlsx-0.20.3.tgz",
       "bytes": 2409319,
       "sha256": "8dc73fc3b00203e72d176e85b50938627c7b086e607c682e8d3c22c02bb99fe8",
-      "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/6b13170a720b9342743b685c2ea89072af6bec14/falls/9c1ac98c7088/application-source/upstream/xlsx-0.20.3.tgz"
+      "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/main/falls/third-party-source/xlsx-0.20.3.tgz"
     },
     {
       "path": "upstream/core-js-3.50.0-source.tar.gz",
       "bytes": 1301334,
       "sha256": "3731d200fc9fc633f7280f87468128eeefcb3764ee86abcfe48c54cf49410806",
-      "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/6b13170a720b9342743b685c2ea89072af6bec14/falls/9c1ac98c7088/application-source/upstream/core-js-3.50.0-source.tar.gz"
+      "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/main/falls/third-party-source/core-js-3.50.0-source.tar.gz"
     }
   ],
   "publicBaselineCompleteSource": {

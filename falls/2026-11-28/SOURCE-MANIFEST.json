@@ -22,8 +22,8 @@
       "sha256": "5615397ef43b747b650c60e34711cf5508092cacaedfebd0ddfe36d18d0b347c"
     },
     "DEPENDENCY-SOURCE-LINKS.json": {
-      "bytes": 1821,
-      "sha256": "a9587e7cd68f342e0a4280cf9f8195a93bcaf26c390656735e15ae4448696d19"
+      "bytes": 1647,
+      "sha256": "8d826e4514d012d4aea6601705a0bc7aedda47ede6bf16091ce8a3e4160f4282"
     },
     "LICENSE": {
       "bytes": 35184,
@@ -50,20 +50,20 @@
       "sha256": "7e1a9f4e6aaf2b75be863117eea79f2a8a70024deb116d5cad546938e8a8d493"
     },
     "docs/CLINICAL-SOURCES.md": {
-      "bytes": 26840,
-      "sha256": "da35e060a7b34c124b8b16f5cb7c1fdb94a8689011c37928376cc310a1587583"
+      "bytes": 26653,
+      "sha256": "542559840d7a11f9ff3bc18b51790baeff20e5dbbf927a6d1b139a60b2cad19b"
     },
     "hosting/README.md": {
-      "bytes": 1450,
-      "sha256": "9e4c5cd6adedf773ef7250379d4b237a06e45c06fb2a737086007946269d9d39"
+      "bytes": 1459,
+      "sha256": "d91f0a8a0756555bff2d1d25979e95e863fb84e2233928d36daabf152da55326"
     },
     "hosting/build-private-worker.py": {
       "bytes": 12557,
       "sha256": "7cd8d44cbc28b3fdb43bfffde5b3208421ef2fc7b52df5c72087d547419fef90"
     },
     "hosting/delivery-inputs.json": {
-      "bytes": 365538,
-      "sha256": "863412009744eb91d8fe18cc36914b75094ed8ebb28914943e660ec95ba505e9"
+      "bytes": 365364,
+      "sha256": "6c3fb1d70669fe4d19fab53b67aa6f5604c7dffb69bfddebaec073947736a937"
     },
     "package-lock.json": {
       "bytes": 1275,
@@ -84,6 +84,10 @@
     "src/Falls_Master.html": {
       "bytes": 7500640,
       "sha256": "7f1685b08d4ec6013521386253cfda230ca3e19f867ea580ac91db7d775dfd9d"
+    },
+    "test/COMPATIBILITY.md": {
+      "bytes": 1599,
+      "sha256": "0336276e352b781a7d48ce93f54da9874423909e5d580d0ff6b00055f99cdaae"
     },
     "test/accuracy/README.md": {
       "bytes": 16601,
@@ -234,8 +238,8 @@
       "sha256": "034d28e34c6ac11b727a22267efec1de4a4037b4b2aad48e0c3d17b21c0f851b"
     },
     "test/forward-compatibility.cjs": {
-      "bytes": 7228,
-      "sha256": "64c799335cb31140a147edd30c39449b862a6523ebdb95b3de32a363fd1d1963"
+      "bytes": 7974,
+      "sha256": "12edc0cb1a2bc2e2cf40a07ffc073aebc6bb3f6d4c9c514cf9a4addbae6a6da2"
     },
     "test/history-practice.cjs": {
       "bytes": 13328,

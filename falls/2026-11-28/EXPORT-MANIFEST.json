@@ -13,6 +13,10 @@
   "offlineAppZipSha256": "d96ce489fde7f860cbf77152a52903584208f2e916d31e1ab68c7a76576b1853",
   "sourceZipFiles": 0,
   "files": {
+    ".gitattributes": {
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
     "AGENTS.md": {
       "bytes": 631,
       "sha256": "ee3a6343e46668afe9cb0e5c8dc4193afbafac35fa47471cb954ee86ea4a42a3"
@@ -21,9 +25,13 @@
       "bytes": 1330,
       "sha256": "5615397ef43b747b650c60e34711cf5508092cacaedfebd0ddfe36d18d0b347c"
     },
+    "DELIVERY-ARTIFACTS.json": {
+      "bytes": 3028,
+      "sha256": "5f6255a9958c44030ee08ac08bf1c71d6e8d960a3bb24bf4fdbe3728d1daf347"
+    },
     "DEPENDENCY-SOURCE-LINKS.json": {
-      "bytes": 1821,
-      "sha256": "a9587e7cd68f342e0a4280cf9f8195a93bcaf26c390656735e15ae4448696d19"
+      "bytes": 1647,
+      "sha256": "8d826e4514d012d4aea6601705a0bc7aedda47ede6bf16091ce8a3e4160f4282"
     },
     "LICENSE": {
       "bytes": 35184,
@@ -37,9 +45,13 @@
       "bytes": 461,
       "sha256": "dbdd826607e313a3875a00bdfb1e762de33da1e106ec1952b399a42c6a04e07c"
     },
+    "README.md": {
+      "bytes": 1908,
+      "sha256": "32636ef986c6584209f62a2cd0d1ba149f4bb7480f22d0409cdb19b4a75233ad"
+    },
     "SOURCE-MANIFEST.json": {
-      "bytes": 23262,
-      "sha256": "4611afd7fe7d484ecbb7a4cb9207961f6bf9e64c330c4137426fdfc972996be5"
+      "bytes": 23404,
+      "sha256": "31016965265fcc3e94a6250036fc4e2770e358321051d948e8c777538ea0b8da"
     },
     "THIRD-PARTY-NOTICES.txt": {
       "bytes": 96188,
@@ -54,20 +66,20 @@
       "sha256": "7e1a9f4e6aaf2b75be863117eea79f2a8a70024deb116d5cad546938e8a8d493"
     },
     "docs/CLINICAL-SOURCES.md": {
-      "bytes": 26840,
-      "sha256": "da35e060a7b34c124b8b16f5cb7c1fdb94a8689011c37928376cc310a1587583"
+      "bytes": 26653,
+      "sha256": "542559840d7a11f9ff3bc18b51790baeff20e5dbbf927a6d1b139a60b2cad19b"
     },
     "hosting/build-private-worker.py": {
       "bytes": 12557,
       "sha256": "7cd8d44cbc28b3fdb43bfffde5b3208421ef2fc7b52df5c72087d547419fef90"
     },
     "hosting/delivery-inputs.json": {
-      "bytes": 365538,
-      "sha256": "863412009744eb91d8fe18cc36914b75094ed8ebb28914943e660ec95ba505e9"
+      "bytes": 365364,
+      "sha256": "6c3fb1d70669fe4d19fab53b67aa6f5604c7dffb69bfddebaec073947736a937"
     },
     "hosting/README.md": {
-      "bytes": 1450,
-      "sha256": "9e4c5cd6adedf773ef7250379d4b237a06e45c06fb2a737086007946269d9d39"
+      "bytes": 1459,
+      "sha256": "d91f0a8a0756555bff2d1d25979e95e863fb84e2233928d36daabf152da55326"
     },
     "scripts/python.cjs": {
       "bytes": 895,
@@ -137,6 +149,10 @@
       "bytes": 20550,
       "sha256": "46c8b853b31d9a60b47d4b31ab7211e891d8cbb53d1bac43ec05bba464d6de41"
     },
+    "test/COMPATIBILITY.md": {
+      "bytes": 1599,
+      "sha256": "0336276e352b781a7d48ce93f54da9874423909e5d580d0ff6b00055f99cdaae"
+    },
     "test/completion-settings.cjs": {
       "bytes": 14970,
       "sha256": "31f37115a71582ba9231abd45fc975e0ab99908ec09fad2b3e285c0aaa4f9698"
@@ -202,8 +218,8 @@
       "sha256": "034d28e34c6ac11b727a22267efec1de4a4037b4b2aad48e0c3d17b21c0f851b"
     },
     "test/forward-compatibility.cjs": {
-      "bytes": 7228,
-      "sha256": "64c799335cb31140a147edd30c39449b862a6523ebdb95b3de32a363fd1d1963"
+      "bytes": 7974,
+      "sha256": "12edc0cb1a2bc2e2cf40a07ffc073aebc6bb3f6d4c9c514cf9a4addbae6a6da2"
     },
     "test/history-practice.cjs": {
       "bytes": 13328,
@@ -632,18 +648,6 @@
     "assets/favicon/favicon-night.ico": {
       "bytes": 6128,
       "sha256": "cf76f088b28ec1abc5427521703d9d16eea961ef164081c1debf1034e5898036"
-    },
-    ".gitattributes": {
-      "bytes": 8,
-      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
-    },
-    "README.md": {
-      "bytes": 1877,
-      "sha256": "b55cb8d11f97775de9ae7ac29333185d3f1eadb74b3bf553f0052714e4688820"
-    },
-    "DELIVERY-ARTIFACTS.json": {
-      "bytes": 3028,
-      "sha256": "5f6255a9958c44030ee08ac08bf1c71d6e8d960a3bb24bf4fdbe3728d1daf347"
     }
   },
   "supplementalDistributionFiles": [

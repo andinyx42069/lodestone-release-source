@@ -16,12 +16,12 @@
       "sha256": "ee3a6343e46668afe9cb0e5c8dc4193afbafac35fa47471cb954ee86ea4a42a3"
     },
     "BUILD-SOURCE.txt": {
-      "bytes": 1614,
-      "sha256": "b0694a506de6cf4498c7f28b8e0dc27e060700f92a78674714aa0f6f2c12efd7"
+      "bytes": 1622,
+      "sha256": "a1fc031cf7c8ef92961e0048c5b7ea6ed0c964371f83bb397ad13231c52f7809"
     },
     "DEPENDENCY-SOURCE-LINKS.json": {
-      "bytes": 1738,
-      "sha256": "e916b7fe791e9401b2f1fd6bbb2e48ed2f5f75925ae68ee08627a5844f896a0c"
+      "bytes": 1535,
+      "sha256": "5c019604c47e437c1cd4e575ef2544f33d033212d2d88c48b3297161e5030580"
     },
     "LICENSE": {
       "bytes": 35184,
@@ -48,20 +48,20 @@
       "sha256": "7e1a9f4e6aaf2b75be863117eea79f2a8a70024deb116d5cad546938e8a8d493"
     },
     "docs/CLINICAL-SOURCES.md": {
-      "bytes": 26840,
-      "sha256": "da35e060a7b34c124b8b16f5cb7c1fdb94a8689011c37928376cc310a1587583"
+      "bytes": 26653,
+      "sha256": "542559840d7a11f9ff3bc18b51790baeff20e5dbbf927a6d1b139a60b2cad19b"
     },
     "hosting/README.md": {
       "bytes": 1756,
       "sha256": "9d4b1491ba3ffc1f6e2f7a51078be2ac562c009b295705965496a93d6a0b2829"
     },
     "hosting/build-private-worker.py": {
-      "bytes": 12034,
-      "sha256": "cc27475a9ab1cdc6e3de860a23fc846831a12e4164f6c35c67ba2ff58a3d94c2"
+      "bytes": 12042,
+      "sha256": "8908f161dca3553cf71fd5ff34d830b9ce2c09d734c24a9275305e1db6bfb797"
     },
     "hosting/delivery-inputs.json": {
-      "bytes": 366096,
-      "sha256": "75835b0592edb1a0e66b550bcf3dea959103b1ea04fd3babf5ab86b4802398dc"
+      "bytes": 365870,
+      "sha256": "c8ebb0b552a3c0bdff1fff2d1cb6e1f94da637932ef08168298592a74d9b1bf4"
     },
     "package-lock.json": {
       "bytes": 1275,
@@ -82,6 +82,10 @@
     "src/Falls_Master.html": {
       "bytes": 7516048,
       "sha256": "65c02e5f6fdc7514fd7f93c3f6269b6df4aee610f5e9e9f65dc7f2e0af0763cf"
+    },
+    "test/COMPATIBILITY.md": {
+      "bytes": 1599,
+      "sha256": "0336276e352b781a7d48ce93f54da9874423909e5d580d0ff6b00055f99cdaae"
     },
     "test/accuracy/README.md": {
       "bytes": 16601,
@@ -232,8 +236,8 @@
       "sha256": "034d28e34c6ac11b727a22267efec1de4a4037b4b2aad48e0c3d17b21c0f851b"
     },
     "test/forward-compatibility.cjs": {
-      "bytes": 7228,
-      "sha256": "64c799335cb31140a147edd30c39449b862a6523ebdb95b3de32a363fd1d1963"
+      "bytes": 7974,
+      "sha256": "12edc0cb1a2bc2e2cf40a07ffc073aebc6bb3f6d4c9c514cf9a4addbae6a6da2"
     },
     "test/history-practice.cjs": {
       "bytes": 13328,
