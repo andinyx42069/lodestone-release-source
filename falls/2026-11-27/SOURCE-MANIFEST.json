@@ -60,8 +60,8 @@
       "sha256": "cc27475a9ab1cdc6e3de860a23fc846831a12e4164f6c35c67ba2ff58a3d94c2"
     },
     "hosting/delivery-inputs.json": {
-      "bytes": 364636,
-      "sha256": "72d1a5297838fee8c4a7d8879b94c20b9553eef9df1bd24d710818fca97c0e5f"
+      "bytes": 366096,
+      "sha256": "75835b0592edb1a0e66b550bcf3dea959103b1ea04fd3babf5ab86b4802398dc"
     },
     "package-lock.json": {
       "bytes": 1275,

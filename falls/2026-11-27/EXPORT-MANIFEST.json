@@ -32,7 +32,7 @@
     },
     "SOURCE-MANIFEST.json": {
       "bytes": 23143,
-      "sha256": "54a8799863258cce5cbb1e6ad56580a6f9a97995c6c4dc4665e8e94d5f9cdfc9"
+      "sha256": "1c586b04d07cd3bc9f35e77e8f81ad0178f2b208de3110c57a6f6ca90796c0b1"
     },
     "THIRD-PARTY-NOTICES.txt": {
       "bytes": 96188,
@@ -55,8 +55,8 @@
       "sha256": "cc27475a9ab1cdc6e3de860a23fc846831a12e4164f6c35c67ba2ff58a3d94c2"
     },
     "hosting/delivery-inputs.json": {
-      "bytes": 364636,
-      "sha256": "72d1a5297838fee8c4a7d8879b94c20b9553eef9df1bd24d710818fca97c0e5f"
+      "bytes": 366096,
+      "sha256": "75835b0592edb1a0e66b550bcf3dea959103b1ea04fd3babf5ab86b4802398dc"
     },
     "hosting/README.md": {
       "bytes": 1756,
