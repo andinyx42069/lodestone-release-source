@@ -8,8 +8,8 @@
   // One resident-free source for the on-screen details and Print for IT.
   const content={
   "application": "Resident Directory",
-  "reviewDate": "2026-11-26",
-  "reviewDateLabel": "November 26, 2026",
+  "reviewDate": "2026-11-28",
+  "reviewDateLabel": "November 28, 2026",
   "countySourceDate": "2026-11-23",
   "countySourceDateLabel": "Nov 23, 2026",
   "title": "Security",
@@ -61,7 +61,7 @@
       "id": "connections",
       "question": "Connections and offline use",
       "answer": "Load the website online. Census lookups need a connection.",
-      "detail": "Loading this development copy makes ordinary requests to its hosting provider and sign-in service. Its code, fonts, artwork, PDF engine, fictional sample and ZIP-county data are built in. The app includes no analytics or advertising tracker and makes no report or EHR request. A downloaded copy can read PDFs and county data offline; the Census lookup needs a connection. Hosted sign-in does not protect a downloaded copy."
+      "detail": "Loading the app makes ordinary requests to its hosting provider. Its code, fonts, artwork, PDF engine, fictional sample and ZIP-county data are built in. The app includes no analytics or advertising tracker and makes no report or EHR request. A downloaded copy can read PDFs and county data offline; the Census lookup needs a connection."
     },
     {
       "id": "save-location",
@@ -73,7 +73,7 @@
       "id": "authenticity",
       "question": "Is this the real app?",
       "answer": "Use the Resident Directory web address published by Lodestone.",
-      "detail": "Open Resident Directory from the web address published by Lodestone. It runs in a browser tab and needs no installation. This development copy and its hosted downloads require the owner’s sign-in; the public live app opens without an app account. If you receive an unexpected download or a request to allow changes to your device, check with your IT team first."
+      "detail": "Open Resident Directory from the web address published by Lodestone. It runs in a browser tab and needs no installation or app account. If you receive an unexpected download or a request to allow changes to your device, check with your IT team first."
     },
     {
       "id": "county",
@@ -103,7 +103,7 @@
       "id": "checks",
       "question": "Security checks and their limits",
       "answer": "Tested locally. Not an independent audit.",
-      "detail": "Local development checks last run November 26, 2026. They cover PDF replacement, county filtering, export confirmation, hostile text and spreadsheet values, input limits, script and network restrictions, browser storage and resident-free printing. Hosted access and exact files are checked separately in release evidence. Census cases use public or fictional addresses only. These are not a penetration test, a hosting audit, HIPAA certification or proof that no vulnerability exists."
+      "detail": "Local development checks last run November 28, 2026. They cover PDF replacement, county filtering, export confirmation, hostile text and spreadsheet values, input limits, script and network restrictions, browser storage and resident-free printing. Hosted access and exact files are checked separately in release evidence. Census cases use public or fictional addresses only. These are not a penetration test, a hosting audit, HIPAA certification or proof that no vulnerability exists."
     },
     {
       "id": "organization-support",

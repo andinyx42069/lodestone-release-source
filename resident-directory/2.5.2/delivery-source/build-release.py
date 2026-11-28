@@ -9,13 +9,14 @@ def extended(value):
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--app-root', type=Path, required=True)
 parser.add_argument('--output', type=Path, required=True)
-parser.add_argument('--audience', choices=('private', 'public'), default='private')
+parser.add_argument('--audience', choices=('private', 'public'), default='public')
 args = parser.parse_args()
 APP, OUT = extended(args.app_root.resolve()), extended(args.output.resolve())
 sha = lambda data: hashlib.sha256(data).hexdigest()
 release = (APP / 'dist/Resident_Directory_RELEASE.html').read_bytes()
 build = json.loads((APP / 'dist/build-info.json').read_text(encoding='utf8'))
 assert sha(release) == build['releaseSha256']
+assert build.get('audience') == args.audience, 'Build the app with the same --audience before delivery packaging.'
 assert release == (APP / 'dist/index.html').read_bytes()
 version = build['version']
 assert re.fullmatch(r'\d+\.\d+\.\d+', version)

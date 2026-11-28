@@ -1,44 +1,43 @@
 # Resident Directory 2.5.2 source
 
-Corresponding application and HTTP delivery source for Resident Directory 2.5.2.
-This is the owner-private dev release. The live app remains 2.5.1 until promotion.
+One corresponding-source folder supports the public app and its owner-private
+dev copy. Both use numbered Test examples and the sample building Lodestone Commons.
 
-Source for this version:
-https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.2/
+Source: https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.2/
 
-## Build
-
-Use Node.js 22 or later and Python 3.10 or later. From this version folder:
+Use Node.js 22 or later and Python 3.10 or later. No installation or network is
+required to build. From this version folder, build the public app and delivery:
 
 ```sh
-node scripts/build.cjs
-python delivery-source/build-release.py --app-root . --output output --audience private
+node scripts/build.cjs --audience public
+python delivery-source/build-release.py --app-root . --output output-public --audience public
 ```
 
-No dependency installation or network access is required. The first command
-creates the standalone app in `dist/`. The second creates the HTTP Worker at
-`output/index.js`, the offline app at `output/Resident_Directory_RELEASE.zip`,
-and `output/package-record.json` with checksums.
+For the private dev copy, use matching private flags:
 
-Source and About open the version folder on GitHub. Old same-host source ZIP
-URLs redirect there. The offline ZIP contains the app HTML, license and fictional
-sample; it contains no source ZIPs. The dev host retains owner-only access and
-noindex. An offline copy does not inherit that sign-in gate.
-The application modules, styles and HTML template are in `src/`. The deterministic
-builder and sample generator are in `scripts/`; tests and invented fixtures are
-in `test/`. `delivery-source/` contains the delivery builder, its instructions
-and an identifier-free deployment template. Hosted Site identity and credentials
-are excluded. Keep each deployment's existing audience and access controls.
+```sh
+node scripts/build.cjs --audience private
+python delivery-source/build-release.py --app-root . --output output-private --audience private
+```
 
-## Samples and licenses
+The app builder defaults to public and writes the app HTML and build-info.json in
+dist/. The delivery builder requires the same audience, writes index.js,
+Resident_Directory_RELEASE.zip and package-record.json, and checks the app hash.
+Public opens without an app account. Private dev retains owner sign-in and
+noindex through its existing hosting; an offline copy does not inherit sign-in.
+Only the two access disclosures differ between audience HTML builds, apart from
+the public review date. Source menu and About open this GitHub folder in a new
+tab. Old source ZIP URLs redirect here. The offline ZIP contains the app HTML,
+license and fictional sample. No source ZIPs are served or bundled.
 
-Examples use numbered `Test, Resident 01` and `Test Contact 01` labels, `Test User`,
-and the exact sample building `Lodestone Commons`. They contain no patient data.
-Official county and postal-city reference labels remain geographic data.
+Editable application code is in src/, deterministic builders in scripts/,
+invented fixtures and tests in test/, reference/runtime/assets and notices in
+vendor/, and HTTP/offline delivery source in delivery-source/. The source
+security-info.private.js supplies the private disclosures; security-info.js
+supplies the public disclosures. Official geographic labels remain accurate.
+Site identity, credentials and production resident information are excluded.
 
-Application and delivery source are AGPL-3.0-or-later; see `LICENSE`.
-Bundled components keep their notices in `vendor/`. Copied artwork provenance
-and exact asset hashes are in `vendor/frame/`; font hashes and licenses are in
-`vendor/font-manifest.json` and the matching vendor notices. These are content
-digests, not Git commit IDs. Lodestone names and logos remain trademarks.
-PDF.js 6.5.438 preferred source: https://github.com/mozilla/pdf.js/tree/v6.5.438.
+Application and delivery source are AGPL-3.0-or-later; see LICENSE. Components
+retain their vendor notices and original attribution. Artwork and font hashes
+identify content, not Git commits. Lodestone names and logos remain trademarks.
+PDF.js preferred source: https://github.com/mozilla/pdf.js/tree/v6.5.438.

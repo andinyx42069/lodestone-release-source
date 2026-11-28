@@ -1,10 +1,17 @@
 {
   "application": "Falls Management System",
   "version": "2026-11-28",
-  "audienceSource": "dev",
+  "audiences": [
+    "public",
+    "owner-private"
+  ],
+  "sourceFolder": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-28",
   "releaseSha256": "9c649aff5b00f6b027ad02d2e8061d5b2ce6f4441bb122fc3d387bd650f5977e",
   "masterSha256": "7f1685b08d4ec6013521386253cfda230ca3e19f867ea580ac91db7d775dfd9d",
-  "sourceFolder": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-28",
+  "publicWorkerSha256": "57882bd94005a27a06c1aeb5831356240f3da91aecdc1cf2563d4c3e0363a3d0",
+  "privateWorkerSha256": "a4990dd2413dc05cac8a864593ecc449e54ef8c44c78a9a5904f750a69eb6835",
+  "offlineAppZipSha256": "d96ce489fde7f860cbf77152a52903584208f2e916d31e1ab68c7a76576b1853",
+  "sourceZipFiles": 0,
   "files": {
     "AGENTS.md": {
       "bytes": 631,
@@ -32,7 +39,7 @@
     },
     "SOURCE-MANIFEST.json": {
       "bytes": 23262,
-      "sha256": "c07b9b578509e14f9328e767f38b0bdc86c64093580576a4d65c0cb9e0c1670b"
+      "sha256": "4611afd7fe7d484ecbb7a4cb9207961f6bf9e64c330c4137426fdfc972996be5"
     },
     "THIRD-PARTY-NOTICES.txt": {
       "bytes": 96188,
@@ -51,16 +58,16 @@
       "sha256": "da35e060a7b34c124b8b16f5cb7c1fdb94a8689011c37928376cc310a1587583"
     },
     "hosting/build-private-worker.py": {
-      "bytes": 11891,
-      "sha256": "99b1ad0596ea0102ed35bceb60e68142406290da1c606753c1f039f959c6971c"
+      "bytes": 12557,
+      "sha256": "7cd8d44cbc28b3fdb43bfffde5b3208421ef2fc7b52df5c72087d547419fef90"
     },
     "hosting/delivery-inputs.json": {
       "bytes": 365538,
       "sha256": "863412009744eb91d8fe18cc36914b75094ed8ebb28914943e660ec95ba505e9"
     },
     "hosting/README.md": {
-      "bytes": 1462,
-      "sha256": "a577b67cbaf3ba5a3627418f08637e4beaf4b233d449e8d5f65d3e5265265890"
+      "bytes": 1450,
+      "sha256": "9e4c5cd6adedf773ef7250379d4b237a06e45c06fb2a737086007946269d9d39"
     },
     "scripts/python.cjs": {
       "bytes": 895,
@@ -631,16 +638,18 @@
       "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
     },
     "README.md": {
-      "bytes": 1033,
-      "sha256": "c9fe5b335671a2f58316ff72ebd0ce17494dcfe5af8ed89d902aeb9ba8f87b9d"
+      "bytes": 1877,
+      "sha256": "b55cb8d11f97775de9ae7ac29333185d3f1eadb74b3bf553f0052714e4688820"
+    },
+    "DELIVERY-ARTIFACTS.json": {
+      "bytes": 3028,
+      "sha256": "5f6255a9958c44030ee08ac08bf1c71d6e8d960a3bb24bf4fdbe3728d1daf347"
     }
   },
-  "sourceZipFiles": 0,
-  "forbiddenWordHits": 0,
-  "obsoleteGitCommitHits": 0,
   "supplementalDistributionFiles": [
     ".gitattributes",
-    "README.md"
+    "README.md",
+    "DELIVERY-ARTIFACTS.json"
   ],
-  "externalPreferredSourceProof": "DEPENDENCY-SOURCE-LINKS.json"
+  "preferredSourceReferences": "DEPENDENCY-SOURCE-LINKS.json"
 }

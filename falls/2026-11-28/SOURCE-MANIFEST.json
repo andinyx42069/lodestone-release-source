@@ -54,12 +54,12 @@
       "sha256": "da35e060a7b34c124b8b16f5cb7c1fdb94a8689011c37928376cc310a1587583"
     },
     "hosting/README.md": {
-      "bytes": 1462,
-      "sha256": "a577b67cbaf3ba5a3627418f08637e4beaf4b233d449e8d5f65d3e5265265890"
+      "bytes": 1450,
+      "sha256": "9e4c5cd6adedf773ef7250379d4b237a06e45c06fb2a737086007946269d9d39"
     },
     "hosting/build-private-worker.py": {
-      "bytes": 11891,
-      "sha256": "99b1ad0596ea0102ed35bceb60e68142406290da1c606753c1f039f959c6971c"
+      "bytes": 12557,
+      "sha256": "7cd8d44cbc28b3fdb43bfffde5b3208421ef2fc7b52df5c72087d547419fef90"
     },
     "hosting/delivery-inputs.json": {
       "bytes": 365538,

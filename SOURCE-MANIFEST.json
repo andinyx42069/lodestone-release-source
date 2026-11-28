@@ -5,46 +5,56 @@
     {
       "application": "Falls Management System",
       "version": "2026-11-27",
-      "lane": "live",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-11-27/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-27/",
       "plainFiles": 158,
       "sourceTreeSha256": "9d3be28818d98867872e7b442ea1695541b22a317872f4a9891e772de6f798dc",
       "sourceArchivePublished": false,
-      "publicationStatus": "Reference correction prepared; live deployment awaits approval"
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
     },
     {
       "application": "Falls Management System",
       "version": "2026-11-28",
-      "lane": "dev",
+      "lane": "shared",
       "sourceDirectory": "falls/2026-11-28/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-28/",
-      "plainFiles": 158,
-      "sourceTreeSha256": "e405466dfa9d565ad9ef0463a18b9dba8cc8b9b74927548debf1add446e2dcb1",
+      "plainFiles": 159,
+      "sourceTreeSha256": "2419605dc7b415c0837cdbba5118e3de2b8838249e09ae32e814333d1003d149",
       "sourceArchivePublished": false,
-      "publicationStatus": "Published on owner-private dev; live promotion pending"
+      "publicationStatus": "Full promotion authorized; deployment in progress",
+      "audiences": [
+        "public",
+        "owner-private"
+      ]
     },
     {
       "application": "Resident Directory",
       "version": "2.5.1",
-      "lane": "live",
+      "lane": "previous",
       "sourceDirectory": "resident-directory/2.5.1/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.1/",
       "plainFiles": 93,
       "sourceTreeSha256": "6d6013fdb60d9152d6e5692cee3c0f02215d26c0cbb45517c0752d4d0651dd01",
       "sourceArchivePublished": false,
-      "publicationStatus": "Reference correction prepared; live deployment awaits approval"
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
     },
     {
       "application": "Resident Directory",
       "version": "2.5.2",
-      "lane": "dev",
+      "lane": "shared",
       "sourceDirectory": "resident-directory/2.5.2/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.2/",
-      "plainFiles": 93,
-      "sourceTreeSha256": "4947611176118ff85b919b3b3ae86314b891d24d7efe13271006a27a590dfb3a",
+      "plainFiles": 94,
+      "sourceTreeSha256": "5d2ada45a6b84473d5e38ebd0be6db388b71a54e8f02ef4925b0b7b4e685bc60",
       "sourceArchivePublished": false,
-      "publicationStatus": "Published on owner-private dev; live promotion pending"
+      "publicationStatus": "Full promotion authorized; deployment in progress",
+      "audiences": [
+        "public",
+        "owner-private"
+      ]
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",

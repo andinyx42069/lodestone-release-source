@@ -1,0 +1,64 @@
+{
+  "application": "Falls Management System",
+  "version": "2026-11-28",
+  "sourceFolder": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-28",
+  "masterSha256": "7f1685b08d4ec6013521386253cfda230ca3e19f867ea580ac91db7d775dfd9d",
+  "releaseSha256": "9c649aff5b00f6b027ad02d2e8061d5b2ce6f4441bb122fc3d387bd650f5977e",
+  "offlineAppZipSha256": "d96ce489fde7f860cbf77152a52903584208f2e916d31e1ab68c7a76576b1853",
+  "sourceArchiveServed": false,
+  "public": {
+    "workerSha256": "57882bd94005a27a06c1aeb5831356240f3da91aecdc1cf2563d4c3e0363a3d0",
+    "workerGzipBytes": 3000259,
+    "command": [
+      "python",
+      "hosting/build-private-worker.py",
+      "--audience",
+      "public",
+      "--output",
+      "public-output"
+    ],
+    "htmlRoutes": [
+      "/",
+      "/index.html",
+      "/app.html",
+      "/Lodestone_Falls_RELEASE.html"
+    ],
+    "headers": {
+      "content-security-policy": "default-src 'none'; script-src 'sha256-ikA+hT6c70+fAFEnCHlfpJP9qt8AKsERMXxhRuaLseo=' 'sha256-mBkO6wRq10vzAhZ4awK1Mxsxh3j8p+IdT+d8+55B3Zg=' 'sha256-OpIIOINWZE60OtohXjsbnMTro791F6P/rsUWeRe8gcI=' 'sha256-kZIRTHAjAofN+R67P1DZre1re+2RLZOmF+xKCZKTU1o=' blob:; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; worker-src blob:; connect-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+      "strict-transport-security": "max-age=31536000",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "no-referrer",
+      "x-frame-options": "DENY",
+      "cache-control": "no-store, no-transform"
+    }
+  },
+  "private": {
+    "workerSha256": "a4990dd2413dc05cac8a864593ecc449e54ef8c44c78a9a5904f750a69eb6835",
+    "workerGzipBytes": 3000290,
+    "command": [
+      "python",
+      "hosting/build-private-worker.py",
+      "--audience",
+      "private",
+      "--output",
+      "private-output"
+    ],
+    "htmlRoutes": [
+      "/",
+      "/index.html",
+      "/app.html",
+      "/Lodestone_Falls_RELEASE.html",
+      "/prototype.html"
+    ],
+    "headers": {
+      "content-security-policy": "default-src 'none'; script-src 'sha256-ikA+hT6c70+fAFEnCHlfpJP9qt8AKsERMXxhRuaLseo=' 'sha256-mBkO6wRq10vzAhZ4awK1Mxsxh3j8p+IdT+d8+55B3Zg=' 'sha256-OpIIOINWZE60OtohXjsbnMTro791F6P/rsUWeRe8gcI=' 'sha256-kZIRTHAjAofN+R67P1DZre1re+2RLZOmF+xKCZKTU1o=' blob:; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; worker-src blob:; connect-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+      "strict-transport-security": "max-age=31536000",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "no-referrer",
+      "x-frame-options": "DENY",
+      "cache-control": "no-store, no-transform",
+      "x-robots-tag": "noindex, nofollow"
+    }
+  },
+  "scope": "Both audiences build the identical customer HTML and offline app download from this Master. Private owner sign-in is supplied by the host outside this Worker. Source ZIP routes redirect to the versioned GitHub folder."
+}
