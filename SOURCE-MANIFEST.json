@@ -23,7 +23,7 @@
       "plainFiles": 159,
       "sourceTreeSha256": "2419605dc7b415c0837cdbba5118e3de2b8838249e09ae32e814333d1003d149",
       "sourceArchivePublished": false,
-      "publicationStatus": "Full promotion authorized; deployment in progress",
+      "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
         "public",
         "owner-private"
@@ -50,7 +50,7 @@
       "plainFiles": 94,
       "sourceTreeSha256": "5d2ada45a6b84473d5e38ebd0be6db388b71a54e8f02ef4925b0b7b4e685bc60",
       "sourceArchivePublished": false,
-      "publicationStatus": "Full promotion authorized; deployment in progress",
+      "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
         "public",
         "owner-private"
@@ -60,5 +60,6 @@
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
   "license": "AGPL-3.0-or-later; bundled components retain their licenses",
   "immutablePreferredSourceCommit": "6b13170a720b9342743b685c2ea89072af6bec14",
-  "historicalSourceZipFilesOnMain": false
+  "historicalSourceZipFilesOnMain": false,
+  "lastPromotionDate": "2026-11-28"
 }
