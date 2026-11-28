@@ -1,9 +1,0 @@
-Falls response delivery wrapper
-Copyright (c) 2026 Lodestone Clinical Systems.
-Licensed under AGPL-3.0-or-later; see LICENSE.
-
-The embedded Falls application is a separate reproducible public input. Its
-copyright and component notices remain in the application and corresponding
-source. This wrapper adds no third-party runtime dependency. Python and Node.js
-are build/test tools, not bundled runtime components. Lodestone brand names
-and logos remain trademarks; software licensing does not grant trademark rights.

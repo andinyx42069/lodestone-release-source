@@ -1,0 +1,66 @@
+PUBLIC RELEASE REFERENCE: Resident Directory 2.5.1
+Project source: AGPL-3.0-or-later. Full LICENSE and third-party notices retained.
+
+Where your reports go
+Reports are read in this browser. Census sends previous addresses.
+You choose each Admission Record PDF. It is read in this browser and never uploaded to Lodestone. The app does not connect to PointClickCare or create a resident-data account. The Census lookup sends previous addresses over the network only when you click it.
+
+What gets saved
+No saved list. Closing or refreshing starts over.
+Records, the building name, email selections, county choices and Census results stay only in this open tab. Choosing new PDFs replaces the list. Refreshing or closing starts over without an unsaved-changes warning. Undo keeps one prior state in this tab until another change replaces it or the page closes.
+
+Exports and copies
+CSV files and copied emails can contain resident information.
+Export CSV offers Counties, Contacts or Both, then shows the row count, filters and columns. Counties has one row per resident; Contacts and Both have one per contact row. Formula-prefix protection reduces spreadsheet injection; spreadsheet programs can still reinterpret values. Copy selected emails copies checked addresses. Copy all emails checks and copies the filtered list. Both remove duplicate addresses. Copying does not send a message or check a mailbox. CSV files and copied text are not encrypted.
+
+What the browser remembers
+No app-managed browser storage or remembered files.
+Resident Directory does not write records, settings or file links to local storage, session storage, IndexedDB or a cache. It does not register a service worker or reopen a file. A link with sample=1 reloads the built-in fictional sample.
+
+Census lookup
+Sends previous addresses to the U.S. Census Bureau, only when you click.
+Only when you click Look up with Census, the previous street addresses, cities, states and ZIPs listed by that button go to geocoding.geo.census.gov, one at a time. Nothing is sent on import, startup or filtering. Names, resident IDs, facility names, contacts and report files are never sent. The Census Bureau also receives ordinary request details such as your IP address.
+
+Shared computers
+Anyone at the open tab can see its records.
+Use an organization-approved device and browser profile, and lock the screen when you step away. Closing the tab does not delete downloaded CSV files, clipboard contents or other copies. Browser extensions and device security are outside the app's control.
+
+Organization and user responsibilities
+Your organization decides whether addresses may go to Census.
+Your organization decides whether this app and the optional Census lookup are appropriate, and sets device, retention and sharing rules. If addresses may not leave your network, skip Look up with Census. Choose from the available county dropdown only if you already know the correct county.
+
+Connections and offline use
+Load the website online. Census lookups need a connection.
+Loading the app makes ordinary requests to its hosting provider. Its code, fonts, artwork, PDF engine, fictional sample and ZIP-county data are built in. The app includes no analytics or advertising tracker and makes no report or EHR request. A downloaded copy can read PDFs and county data offline; the Census lookup needs a connection.
+
+Where you save matters
+Save CSV files only where your organization approves.
+OneDrive, SharePoint or another sync service may upload CSV files saved in its folders. Local processing does not change sync settings, folder access or your organization's retention rules.
+
+Is this the real app?
+Use the Resident Directory web address published by Lodestone.
+Open Resident Directory from the web address published by Lodestone. It runs in a browser tab and needs no installation or app account. If you receive an unexpected download or a request to allow changes to your device, check with your IT team first.
+
+County data sources
+HUD-USPS ZIP-County crosswalk, Q2 2026, and the Census Geocoder.
+ZIP-to-county shares come from HUD’s residential-address ratios, built into the app: how a ZIP’s addresses split across counties, not resident counts. Connecticut planning regions use the Census ACS26 county-equivalent table. The Census lookup uses the Census Geocoder’s current benchmark and geography vintage, and assigns a county only when it is one of that ZIP’s eligible, state-consistent HUD counties.
+
+Contact roles
+Copied from the report. Not proof of authority or permission.
+Responsible Party keeps the report's flag. It does not establish identity, legal authority, consent or permission to contact someone. Contact gaps show missing imported details; they do not prove PointClickCare lacks a value or that a phone or mailbox works.
+
+Checking the app
+Check the app address and its version.
+The footer shows the version. About, under Licenses and source, provides the readable source and component notices. IT can compare them with the release information for that version. Application source is AGPL-3.0-or-later; components keep their own licenses. A version label is not organizational approval or independent security assurance. Releases are not digitally signed.
+
+For IT and cybersecurity
+Readable source, embedded libraries and technical limits.
+The app refuses to start over an insecure connection, inside a frame or in an opener-connected window. It uses hash-authorized scripts and embedded PDF.js, which extracts text without running PDF actions. PDF reading has file, page and text limits and a 60-second deadline. Census JSONP replies are scripts run in a separate short-lived worker without access to this page or its records. The script policy permits the Census Geocoder origin for that lookup. Census is trusted as a code source there; returned counties are checked before use. These limits do not set a strict cap on browser memory.
+
+Security checks and their limits
+Tested locally. Not an independent audit.
+Local development checks last run November 27, 2026. They cover PDF replacement, county filtering, export confirmation, hostile text and spreadsheet values, input limits, script and network restrictions, browser storage and resident-free printing. Hosted access and exact files are checked separately in release evidence. Census cases use public or fictional addresses only. These are not a penetration test, a hosting audit, HIPAA certification or proof that no vulnerability exists.
+
+Protecting resident information
+Use the fictional sample or redacted details when asking for help.
+Lodestone Commons residents and contacts are fictional. Test, Resident 04 uses the public Kingsbridge Library address so the Census lookup can show a real match. For support, send the version, web address, browser and what happened. Redact screenshots and files first; the app does not redact them for you.

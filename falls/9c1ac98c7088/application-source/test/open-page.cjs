@@ -1,3 +1,0 @@
-async function backToList(p){const back=p.locator('#logbody [data-fall-back]');if(await back.count())await back.click();}
-async function openPage(p,needle){const page=p.locator('#logbody .open-fall-page');if(await page.count()){const text=await page.locator('h1').innerText();if(text.includes(needle)||await page.getAttribute('data-record-id')===needle)return;await backToList(p);}await p.locator('.fms-tabs [data-fms-page=incident-log]').click();if(await page.count()){const text=await page.locator('h1').innerText();if(text.includes(needle)||await page.getAttribute('data-record-id')===needle)return;await backToList(p);}await p.locator('#logbody .lrow').filter({hasText:needle}).first().click();}
-module.exports={backToList,openPage};

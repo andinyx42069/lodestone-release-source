@@ -1,0 +1,22 @@
+Falls Management System corresponding source
+
+License: AGPL-3.0-or-later. Read LICENSE and THIRD-PARTY-NOTICES.txt.
+
+The Licenses menu opens the notices included in this app.
+Its editable application is src/Falls_Master.html. Rebuild offline with:
+  python tools/build.py
+  python tools/build.py --check
+Expected customer RELEASE SHA256: 5ce3c80c3cf5b37628a8e0ab7856860779cdd35976bf997525b539183edcfa99
+Public and private acceptance hosts use this same customer RELEASE, not the separate historical testing build.
+
+This lean archive includes the app, build instructions, bundled runtime, tests and notices.
+Three unchanged compressed preferred dependency-source archives are supplied by immutable links and checksums in DEPENDENCY-SOURCE-LINKS.json.
+They are not embedded in this archive. They are not required to rebuild the app HTML or its HTTP delivery.
+Download them to their listed upstream/ paths if you need the unchanged preferred dependency source or want to run tools/package-source.py.
+
+Rebuild this private HTTP delivery and current offline kit with:
+  python hosting/build-private-worker.py --audience public --output rebuilt-delivery
+Use --audience private for the separate owner-private acceptance host. The legacy builder filename is retained.
+The builder writes index.js, the matching lean source ZIP and current RELEASE ZIP.
+No package installation, report file, credential, storage binding or network call is needed.
+The public app opens without an app account. The separate private acceptance host uses owner sign-in supplied outside this Worker; an offline copy does not inherit that sign-in.
