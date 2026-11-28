@@ -1,5 +1,7 @@
 # Lodestone release source
 
+History cleanup, November 27, 2026: resident and contact examples use obviously fictional numbered Test labels, private identifiers were removed, and historical report captures and media were removed. These edited source snapshots differ from earlier release artifacts. Existing release fingerprints below are historical references, not checksums for the edited examples. This repository cleanup did not deploy either hosted app.
+
 Source snapshots for released Lodestone applications, with their existing AGPLv3 license declarations, build tools and third-party notices. Bundled components retain their own licenses. This repository contains release snapshots, not private working history.
 
 Samples included with the applications are fictional demonstration and test data.

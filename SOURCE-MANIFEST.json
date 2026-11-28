@@ -1696,5 +1696,11 @@
   ],
   "manifestSelfExcluded": true,
   "sourceHostingTag": "source-hosting-2026-11-26-r2",
-  "historicalSourceCommit": "a65235816c7a6a097a5d219711934ab4084fa7c4"
+  "historicalSourceCommit": "a65235816c7a6a097a5d219711934ab4084fa7c4",
+  "historyCleanup": {
+    "date": "2026-11-27",
+    "editedExampleSource": true,
+    "recordedReleaseHashes": "Historical fingerprints from before source-example edits; do not describe them as checksums of the edited snapshots.",
+    "hostedAppsDeployed": false
+  }
 }
