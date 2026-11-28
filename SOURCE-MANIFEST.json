@@ -10,7 +10,8 @@
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-27/",
       "plainFiles": 158,
       "sourceTreeSha256": "9d3be28818d98867872e7b442ea1695541b22a317872f4a9891e772de6f798dc",
-      "sourceArchivePublished": false
+      "sourceArchivePublished": false,
+      "publicationStatus": "Reference correction prepared; live deployment awaits approval"
     },
     {
       "application": "Falls Management System",
@@ -20,7 +21,8 @@
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-28/",
       "plainFiles": 158,
       "sourceTreeSha256": "e405466dfa9d565ad9ef0463a18b9dba8cc8b9b74927548debf1add446e2dcb1",
-      "sourceArchivePublished": false
+      "sourceArchivePublished": false,
+      "publicationStatus": "Published on owner-private dev; live promotion pending"
     },
     {
       "application": "Resident Directory",
@@ -30,7 +32,8 @@
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.1/",
       "plainFiles": 93,
       "sourceTreeSha256": "6d6013fdb60d9152d6e5692cee3c0f02215d26c0cbb45517c0752d4d0651dd01",
-      "sourceArchivePublished": false
+      "sourceArchivePublished": false,
+      "publicationStatus": "Reference correction prepared; live deployment awaits approval"
     },
     {
       "application": "Resident Directory",
@@ -40,7 +43,8 @@
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.2/",
       "plainFiles": 93,
       "sourceTreeSha256": "4947611176118ff85b919b3b3ae86314b891d24d7efe13271006a27a590dfb3a",
-      "sourceArchivePublished": false
+      "sourceArchivePublished": false,
+      "publicationStatus": "Published on owner-private dev; live promotion pending"
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
