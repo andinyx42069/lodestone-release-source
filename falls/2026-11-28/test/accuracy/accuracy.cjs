@@ -202,14 +202,24 @@ async function run(S) {
       }
       // Item 83: the Dashboard card is Flagged residents. Counts: Repeat falls, New admissions (30 days), Need review. Always current:
       // the last 30 days (default) or the last 90 days by its own switch, whatever the Dashboard dates are (item 52). One list, a row per
-      // flagged resident: Flag, Reviewed (review date), What was done, Falls since; residents who need review first, newest fall first.
+      // flagged resident: Flag, Reviewed (review date), Latest fall, Falls since; residents who need review first, newest fall first.
       const flagsOf = s => ['Major injury', 'Repeat fall', 'New admission', 'Repeat circumstances'].filter(f => String(s || '').includes(f)).join(' + ');
       const readFlagged = () => p.evaluate(() => {
         const c = document.querySelector('#repcard'); if (!c) return { text: '', rows: [] };
         const d = c.querySelector('[data-flagged-list]');
         if (d && d.tagName === 'DETAILS') d.open = true; else if (d && d.getAttribute('aria-expanded') === 'false') d.click();
         const n = k => { const e = c.querySelector('[data-count="' + k + '"]'); return e ? Number(e.textContent.replace(/[^\d]/g, '')) : null; };
-        const cell = (r, k) => { const e = r.querySelector('[data-col="' + k + '"]'); if(!e)return null;if(k==='done'){const copy=e.cloneNode(true);copy.querySelectorAll('.fms-hover-text,button,form').forEach(n=>n.remove());const pcc=copy.querySelector('[data-intervention-source=pcc]'),immediate=pcc?pcc.textContent.trim():'';const entries=[...copy.querySelectorAll('[data-intervention-source=app] .intervention-text,[data-intervention-source=planned]')].map(n=>n.textContent.trim());return JSON.stringify({immediate:immediate==='Not provided'?'-':immediate||'-',intervention:entries.sort().join('\n')||'-'});}return e.textContent.replace(/\s+/g, ' ').trim(); };
+        const cell = (r, k) => {
+          if(k!=='done'){const e=r.querySelector('[data-col="'+k+'"]');return e?e.textContent.replace(/\s+/g,' ').trim():null;}
+          // The resident summary links the latest fall; source/app entries belong to its expanded fall row.
+          const host=document.querySelector('#repcard'),selector='tr[data-resident-key="'+CSS.escape(r.dataset.residentKey)+'"]';
+          let row=host.querySelector(selector);const wasOpen=row.getAttribute('aria-expanded')==='true';if(!wasOpen)row.querySelector('td').click();
+          row=host.querySelector(selector);const fall=row.nextElementSibling,copy=fall&&fall.hasAttribute('data-fall-row')?fall.children[3].cloneNode(true):null;
+          if(!wasOpen)row.querySelector('td').click();if(!copy)return null;
+          copy.querySelectorAll('.fms-hover-text,button,form').forEach(n=>n.remove());const pcc=copy.querySelector('[data-intervention-source=pcc]'),immediate=pcc?pcc.textContent.trim():'';
+          const entries=[...copy.querySelectorAll('[data-intervention-source=app] .intervention-text,[data-intervention-source=planned]')].map(n=>n.textContent.trim());
+          return JSON.stringify({immediate:immediate==='Not provided'?'-':immediate||'-',intervention:entries.sort().join('\n')||'-'});
+        };
         return { text: c.innerText, repeat: n('repeat'), admission: n('admission'), need: n('need'),
           rows: [...c.querySelectorAll('tr[data-resident]')].map(r => ({ name: r.getAttribute('data-resident'), flag: cell(r, 'flag'), reviewed: cell(r, 'reviewed'), done: cell(r, 'done'), since: cell(r, 'since') })) };
       });
@@ -225,7 +235,7 @@ async function run(S) {
           check('Flagged ' + label + ' ' + n + ' flag', flagsOf(g.flag), want[n].flags.join(' + '));
           check('Flagged ' + label + ' ' + n + ' reviewed', g.reviewed, rv ? rv.short : '-');
           check('Flagged ' + label + ' ' + n + ' falls since', g.since, rv ? String(rv.since) : '');
-          if (rv && rv.changed) check('Flagged ' + label + ' ' + n + ' latest fall source/app entries', g.done, JSON.stringify(E.latestFallExport(n)));
+          if (rv && rv.changed) check('Flagged ' + label + ' ' + n + ' expanded latest fall source/app entries', g.done, JSON.stringify(E.latestFallExport(n)));
         }
       };
       for (const r of ['30 days', 'All dates']) { await setRange(r); flaggedChecks('at ' + r, '30', await readFlagged()); }
@@ -257,11 +267,21 @@ async function run(S) {
       check('Repeat fallers ' + label + ' no Falls column', tabInfo.cols.includes('Falls'), false);
       contains('Repeat fallers ' + label + ' dates', tabInfo.text, E.ranges[win + ' days'].label.current);
       // Items 43 and 83: one list in #resbody, a row per repeat faller, residents who need review first. Rule met reads the reason and
-      // its hover gives the stretch behind each count. Reviewed, What was done and Falls since as on the Dashboard. Opening a row lists
+      // its hover gives the stretch behind each count. Reviewed, Latest fall and Falls since as on the Dashboard. Opening a row lists
       // the falls in the dates plus earlier falls that count, newest first (item 49's set), and the fall a review covered carries the
       // review date. The separate Reviewed section is gone.
       const tab = await p.evaluate(() => {
-        const cell = (r, k) => { const e = r.querySelector('[data-col="' + k + '"]'); if(!e)return null;if(k==='done'){const copy=e.cloneNode(true);copy.querySelectorAll('.fms-hover-text,button,form').forEach(n=>n.remove());const pcc=copy.querySelector('[data-intervention-source=pcc]'),immediate=pcc?pcc.textContent.trim():'';const entries=[...copy.querySelectorAll('[data-intervention-source=app] .intervention-text,[data-intervention-source=planned]')].map(n=>n.textContent.trim());return JSON.stringify({immediate:immediate==='Not provided'?'-':immediate||'-',intervention:entries.sort().join('\n')||'-'});}return e.textContent.replace(/\s+/g, ' ').trim(); };
+        const cell = (r, k) => {
+          if(k!=='done'){const e=r.querySelector('[data-col="'+k+'"]');return e?e.textContent.replace(/\s+/g,' ').trim():null;}
+          // The resident summary links the latest fall; source/app entries belong to its expanded fall row.
+          const host=document.querySelector('#resbody'),selector='tr[data-resident-key="'+CSS.escape(r.dataset.residentKey)+'"]';
+          let row=host.querySelector(selector);const wasOpen=row.getAttribute('aria-expanded')==='true';if(!wasOpen)row.querySelector('td').click();
+          row=host.querySelector(selector);const fall=row.nextElementSibling,copy=fall&&fall.hasAttribute('data-fall-row')?fall.children[3].cloneNode(true):null;
+          if(!wasOpen)row.querySelector('td').click();if(!copy)return null;
+          copy.querySelectorAll('.fms-hover-text,button,form').forEach(n=>n.remove());const pcc=copy.querySelector('[data-intervention-source=pcc]'),immediate=pcc?pcc.textContent.trim():'';
+          const entries=[...copy.querySelectorAll('[data-intervention-source=app] .intervention-text,[data-intervention-source=planned]')].map(n=>n.textContent.trim());
+          return JSON.stringify({immediate:immediate==='Not provided'?'-':immediate||'-',intervention:entries.sort().join('\n')||'-'});
+        };
         return { line: (document.querySelector('#ressum') || {}).textContent || '', reviewedSection: !!document.querySelector('#repeat-reviewed'),
           rows: [...document.querySelectorAll('#resbody tr[data-resident]')].map(r => {
             const why = r.querySelector('[data-col="rule"]'), plain = why ? why.cloneNode(true) : null; if (plain) plain.querySelectorAll('.fms-hover-text').forEach(x => x.remove());
@@ -278,19 +298,19 @@ async function run(S) {
         check('Repeat ' + label + ' ' + name + ' stretch', (g.stretch || []).join(' | '), c.stretch.join(' | '));
         check('Repeat ' + label + ' ' + name + ' reviewed', g.reviewed, rv ? rv.short : '-');
         check('Repeat ' + label + ' ' + name + ' falls since', g.since, rv ? String(rv.since) : '');
-        if (rv && rv.changed) check('Repeat ' + label + ' ' + name + ' latest fall source/app entries', g.done, JSON.stringify(E.latestFallExport(name)));
+        if (rv && rv.changed) check('Repeat ' + label + ' ' + name + ' expanded latest fall source/app entries', g.done, JSON.stringify(E.latestFallExport(name)));
       }
       if (label !== 'All dates picked, 30-day switch') {
         for (const [name, c] of Object.entries(want)) {
           const row = p.locator('#resbody tr[data-resident="' + name + '"]').first(); if (!(await row.count())) continue;
-          await row.click(); await p.waitForTimeout(150);
+          await row.locator('td').first().click(); await p.waitForTimeout(150);
           const got = await row.evaluate(r => { const out = []; for (let x = r.nextElementSibling; x && !x.hasAttribute('data-resident'); x = x.nextElementSibling) {
             if (!x.hasAttribute('data-fall-row')) continue; const c = k => { const e = x.querySelector('[data-col="' + k + '"]'); return e ? e.textContent.replace(/\s+/g, ' ').trim() : ''; };
             out.push({ day: c('when').split(',')[0].trim(), reviewed: c('reviewed') }); } return out; });
           check('Repeat ' + label + ' ' + name + ' falls when opened', got.map(x => x.day).join(' '), E.residentFallHistory(name).join(' '));
           const rv = E.reviews[name], marked = got.filter(x => x.reviewed).map(x => x.day + ' ' + x.reviewed.split(' ').slice(0, 2).join(' '));
           check('Repeat ' + label + ' ' + name + ' review shown on the fall it covered', marked.join(' | '), rv ? rv.throughDay + ' ' + rv.short : '');
-          await row.click(); await p.waitForTimeout(100);
+          await row.locator('td').first().click(); await p.waitForTimeout(100);
         }
       }
     }

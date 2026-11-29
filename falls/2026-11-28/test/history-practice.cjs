@@ -38,7 +38,7 @@ const origin='http://127.0.0.1:4199',actualNow='2026-11-02T16:00:00Z';
   assert.equal(await p.locator('#fms-file-status').innerText(),'Practice only');assert.equal(await p.locator('#fms-save-settings').count(),0);
   assert(await p.locator('[data-fms-import]').first().isDisabled());assert.equal(await p.evaluate(()=>localStorage.getItem('ft_user')),'Reviewer');
   await nav('dashboard');await p.locator('#repbody [data-flagged-list]').click();assert.match(await p.locator('#repbody').innerText(),/Resident 1/);assert.equal(await p.locator('#patbody .pat-empty').count(),0,'historical patterns use the selected test date too');
-  await p.locator('#repbody [data-flag-go-repeat]').click();await p.locator('#resbody tr[data-resident]').first().click();assert(await p.locator('#resbody tr[data-fall-row]').count()>0);await p.locator('button[data-fms-log-mode=incidents]').click();await p.locator('#logbody>.lrow').first().click();
+  await p.locator('#repbody [data-flag-go-repeat]').click();await p.locator('#resbody tr[data-resident]').first().locator('td').first().click();assert(await p.locator('#resbody tr[data-fall-row]').count()>0);await p.locator('button[data-fms-log-mode=incidents]').click();await p.locator('#logbody>.lrow').first().click();
   const repeated=p.locator('#logbody .fall-drop').first();await repeated.locator('[data-incident-tab=followup]').click();assert(await repeated.locator('[data-act=confirm]').count()>0);await repeated.locator('[data-act=confirm]').first().click();
   assert.match(await repeated.locator('.verified-stamp').first().getAttribute('title'),/Verified by Practice/);
   await open(3);await panel(3).locator('[data-act=neuro_yes]').click();assert(await panel(3).locator('[data-act=confirm][data-task=neuro_sheet]').isVisible());

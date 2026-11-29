@@ -76,7 +76,7 @@ const html=build.html.replace(build.app,instrumented).replace('sha256-'+hash(bui
   ({context,page}=await fresh());await page.locator('#fileinput').setInputFiles(reports());dialog=question(page);await dialog.waitFor();
   await dialog.locator('[data-building-name]').fill('Lodestone Commons Unit B');await dialog.locator('[data-facility-name]').click();await added(page);
   assert.equal((await current(page)).local.label,'Lodestone Commons Unit B');assert.match(await header(page),/^Lodestone Commons Unit B · /);
-  state=await current(page);assert.equal(state.reportFacilityKey,'maplegrove');
+  state=await current(page);assert.equal(state.reportFacilityKey,'lodestonecommons');
   await page.evaluate(()=>{window.__asked=false;new MutationObserver(()=>{if(document.querySelector('dialog[aria-label="Confirm report facility"]'))window.__asked=true;}).observe(document.body,{childList:true});document.querySelector('#fsttext').textContent='';});
   await page.locator('#fileinput').setInputFiles(reports());await added(page);
   assert.equal(await page.evaluate(()=>window.__asked),false,'editing the display name still recognizes the same report facility');

@@ -57,21 +57,10 @@ guidance=('Falls Management System corresponding source\n\nLicense: AGPL-3.0-or-
  'The public app opens without an app account. The separate private acceptance host uses owner sign-in supplied outside this Worker; an offline copy does not inherit that sign-in.\n')
 (APP/'BUILD-SOURCE.txt').write_text(guidance,encoding='utf8',newline='\n')
 source={}
-# Both documented audience builds may share a checkout. Generated delivery
-# folders are outputs, even when they are inside the editable source directory.
-generated_outputs={OUT}
-for candidate in APP.iterdir():
- if not candidate.is_dir():continue
- prior_record=candidate/'package-record.json'
- if not prior_record.is_file():continue
- try:prior=json.loads(prior_record.read_text(encoding='utf8'))
- except (ValueError,OSError):continue
- if prior.get('application')=='Falls Management System' and prior.get('workerSha256') and prior.get('downloadZipSha256'):generated_outputs.add(candidate)
 for file in APP.rglob('*'):
  if not file.is_file():continue
- if any(file.is_relative_to(output) for output in generated_outputs):continue
  name=file.relative_to(APP).as_posix()
- if any(part in ('dist','node_modules','test-results','__pycache__','.git') for part in file.relative_to(APP).parts) or name in external or name=='SOURCE-MANIFEST.json':continue
+ if any(part in ('dist','node_modules','test-results','test-reports','__pycache__','.git') for part in file.relative_to(APP).parts) or name in external or name=='SOURCE-MANIFEST.json':continue
  assert file.suffix.lower()!='.zip','A source ZIP cannot be included in versioned plain source files.'
  source[name]=file.read_bytes()
 source_manifest={'application':'Falls Management System','version':INPUTS['sourceVersion'],'license':'AGPL-3.0-or-later','sourceFolder':SOURCE_URL,'releaseSha256':sha(release),'masterSha256':manifest['master_sha256'],'scope':'Versioned plain corresponding source. Unchanged third-party preferred sources are referenced with exact checksums.','externalPreferredDependencySources':sorted(external),'dependencySourceLinks':'DEPENDENCY-SOURCE-LINKS.json','files':{name:{'bytes':len(data),'sha256':sha(data)} for name,data in sorted(source.items())}}

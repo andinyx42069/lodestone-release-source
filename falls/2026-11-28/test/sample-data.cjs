@@ -142,7 +142,7 @@ fixture.facility=fixture.facility||{};fixture.facility.building={...(fixture.fac
   await host.locator('[data-act=review_fits]').click();assert(await host.locator('[data-falls-review] [data-act=unconfirm]').isVisible(),'demo intervention review is interactive');
   if(preview)await demo.screenshot({path:path.join(preview,'sample-followup.png')});
   await nav(demo,'dashboard');const list=demo.locator('#repbody [data-flagged-list]');if(await list.getAttribute('aria-expanded')!=='true')await list.click();
-  const key='id:TESTRES14',flagged=demo.locator('#repbody tr[data-resident-key="'+key+'"]');if(await flagged.getAttribute('aria-expanded')!=='true')await flagged.click();
+  const key='id:TESTRES14',flagged=demo.locator('#repbody tr[data-resident-key="'+key+'"]');if(await flagged.getAttribute('aria-expanded')!=='true')await flagged.locator('td').first().click();
   await demo.locator('#repbody [data-flag-mark="'+key+'"]').click();assert(await demo.locator('#repbody [data-flag-reopen="'+key+'"]').isVisible(),'demo resident can be marked reviewed');
   await noSampleIo(demo,'edited sample');assert.equal(downloads,0,'demo actions do not trigger downloads');
   assert.deepEqual(await disk(main),originalDisk,'demo leaves prior file bytes and version unchanged');assert.equal(await main.evaluate(()=>__sampleIo.fileWrites),writes,'demo cannot autosave through the original tab');

@@ -106,8 +106,8 @@ async function filterChecks(page) {
   // This first By resident visit must work even when the retained log owner excludes them.
   await nav(page, 'dashboard');
   await page.locator('#repbody [data-flagged-list]').click();
-  await page.locator('#repbody [data-flag-row="id:SYNTHETIC-1"]').click();
-  await page.locator('#repbody [data-flag-open-fall="synthetic-latest"]').click();
+  await page.locator('#repbody [data-flag-row="id:SYNTHETIC-1"]').locator('td').first().click();
+  await page.locator('#repbody [data-fall-row][data-flag-fall="synthetic-latest"] [data-flag-open-fall]').click();
   await page.locator('.fall-title [data-resident-history="id:SYNTHETIC-1"]').click();
   assert.equal(await range(page), '90');
   assert.equal(await ownerLabel(page), before.owner);

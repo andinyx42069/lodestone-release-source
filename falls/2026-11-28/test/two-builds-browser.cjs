@@ -82,7 +82,7 @@ async function ready(p, predicate) {
       await nav('dashboard');
       assert.doesNotMatch(await p.locator('#repbody').innerText(), /No current repeat fallers|No repeat fallers met/);
       await p.locator('#repbody [data-flagged-list]').click();assert.match(await p.locator('#repbody').innerText(), /Resident 1/);
-      await p.locator('#repbody [data-flag-go-repeat]').click();await p.locator('#resbody tr[data-resident]').first().click();assert(await p.locator('#resbody tr[data-fall-row]').count()>0);
+      await p.locator('#repbody [data-flag-go-repeat]').click();await p.locator('#resbody tr[data-resident]').first().locator('td').first().click();assert(await p.locator('#resbody tr[data-fall-row]').count()>0);
       await p.locator('button[data-fms-log-mode=incidents]').click();await p.locator('#logbody>.lrow').first().click();
       const inline=p.locator('#logbody .fall-drop').first();
       assert(await inline.isVisible());await inline.locator('[data-incident-tab=followup]').click();

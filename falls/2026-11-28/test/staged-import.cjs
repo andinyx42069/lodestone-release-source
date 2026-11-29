@@ -4,6 +4,8 @@ const {pathToFileURL}=require('node:url');
 (async()=>{const browser=await chromium.launch();try{
 const cx=await browser.newContext();await cx.setOffline(true);const p=await cx.newPage();p.setDefaultTimeout(12000);const errors=[];p.on('pageerror',e=>errors.push(e.message));p.on('dialog',d=>d.accept('Reviewer'));
 await require('./initial-save-prompt.cjs')(p);
+// Keep the October report fixture inside the default 30-day view on every run.
+await p.clock.setFixedTime(new Date('2026-10-24T16:00:00Z'));
 await p.addInitScript(()=>{const create=URL.createObjectURL;URL.createObjectURL=function(b){if(b.type==='application/json')window.__json=b.text();return create.call(URL,b);};});
 await p.goto(pathToFileURL(build.file).href+'?b=community');
 const put=async files=>p.locator('#fileinput').setInputFiles(files);

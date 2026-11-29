@@ -128,7 +128,7 @@ assert.equal(refinements.fallsWidths[14],21,'Falls Flags width');
 assert.equal(refinements.trendDates.length,5,'July through November month cells are inspected');
 for(const date of refinements.trendDates){assert.equal(date.type,'n','Trend!'+date.address+' remains a numeric Excel date');assert(Number.isFinite(date.value));assert([null,'n'].includes(date.xmlType),'Trend month OOXML remains numeric');assert.equal(date.format,'mmm yyyy','Trend month keeps its month/year date format');assert.equal(date.align,'left','Trend month dates align with Month and Week');assert.equal(XLSXDateDay(date.value),1,'Trend month dates retain the first day of each month');}
 function XLSXDateDay(serial){return new Date(Date.UTC(1899,11,30)+serial*86400000).getUTCDate();}
-assert.equal(refinements.trendWeeks.length,13,'Week header and all twelve week labels are inspected');
+assert.equal(refinements.trendWeeks.length,14,'Week header and all thirteen week labels are inspected');
 for(const week of refinements.trendWeeks)assert.equal(week.align,'left',week.label+' stays left-aligned');
 // Export a short two-flag scenario so unrelated long cells cannot mask a clipped row.
 const flagsFit=await p.evaluate(()=>{

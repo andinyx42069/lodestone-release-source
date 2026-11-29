@@ -47,7 +47,7 @@ const fixture=JSON.parse(fs.readFileSync(path.join(__dirname,'fixtures/design/lo
   await p.waitForFunction(async()=>{const h=await(await navigator.storage.getDirectory()).getFileHandle('lodestone-commons.json');return JSON.parse(await(await h.getFile()).text()).docFlags==='off';});
   const outside=await disk();outside.local.label='Outside edit';
   await p.evaluate(async data=>{const h=await(await navigator.storage.getDirectory()).getFileHandle('lodestone-commons.json'),w=await h.createWritable();await w.write(JSON.stringify(data));await w.close();},outside);
-  await p.locator('[data-set-docflags=on]').click();await p.waitForFunction(()=>document.querySelector('#notices').textContent.includes('changed outside'));
+  await p.locator('[data-set-docflags=on]').click();await p.waitForFunction(()=>Array.from(document.querySelectorAll('#notices .notice')).some(n=>n.textContent.includes("Changes not saved.")&&Array.from(n.querySelectorAll('[title]')).some(e=>e.title.includes("changed outside"))));
   assert.deepEqual(await disk(),outside,'restored file handle keeps outside-change protection');
   await p.evaluate(async data=>{const h=await(await navigator.storage.getDirectory()).getFileHandle('lodestone-commons.json'),w=await h.createWritable();await w.write(JSON.stringify(data));await w.close();},fixture);
 
@@ -87,10 +87,10 @@ const fixture=JSON.parse(fs.readFileSync(path.join(__dirname,'fixtures/design/lo
   await visit();assert.equal(await p.locator('#logbody .lrow').count(),0,'failed metadata update cannot reopen the older file');
   await p.evaluate(async()=>window.__fixtureHandle=await(await navigator.storage.getDirectory()).getFileHandle('lodestone-commons.json'));await choose();
   await p.evaluate(async()=>{const w=await __fixtureHandle.createWritable();await w.write('{invalid');await w.close();});
-  await visit();await p.waitForFunction(()=>document.querySelector('#notices').textContent.includes('Could not open the falls file'));
+  await visit();await p.waitForFunction(()=>Array.from(document.querySelectorAll('#notices .notice')).some(n=>n.textContent.includes("File not opened.")&&Array.from(n.querySelectorAll('[title]')).some(e=>e.title.includes("JSON"))));
   assert.equal(await p.locator('#logbody .lrow').count(),0,'corrupt saved file is never adopted');
   await p.evaluate(async data=>{const h=await(await navigator.storage.getDirectory()).getFileHandle('lodestone-commons.json'),w=await h.createWritable();await w.write(JSON.stringify({...data,building:'other'}));await w.close();},fixture);
-  await visit();await p.waitForFunction(()=>document.querySelector('#notices').textContent.includes('another building'));
+  await visit();await p.waitForFunction(()=>Array.from(document.querySelectorAll('#notices .notice')).some(n=>n.textContent.includes("File not opened.")&&Array.from(n.querySelectorAll('[title]')).some(e=>e.title.includes("another building"))));
   assert.equal(await p.locator('#logbody .lrow').count(),0,'wrong-building link cannot silently adopt data');
   await p.evaluate(async()=>{await(await navigator.storage.getDirectory()).removeEntry('lodestone-commons.json');});
   await visit();await p.waitForFunction(()=>document.querySelector('#fms-remember-panel').textContent.includes('unavailable'));

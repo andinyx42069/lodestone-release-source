@@ -1,7 +1,7 @@
 {
-  "scope": "User-approved fictional sample only; independently pinned against exact prior deployed release",
-  "baselineReleaseSha256": "d78a96071ed2d945704cebf418a73b6c3d319ae0128737aaf941896186041d84",
-  "clinicalCoreSha256": "074757c5055fc4d6d01108e9f3a5966d669a1f7e1132c626fa14d002762cc91e",
+  "scope": "User-approved test sample; exact split text, dates and clinical facts retained through the required numbered Test identities",
+  "baselineReleaseSha256": "078c821c2d3ae76287ec11042d544147dce53d5681dfd1e6facd0f1b1a5df8b2",
+  "clinicalCoreSha256": "099e693367ba35c701cb7587f424ab9141f7115200dc1ed9fc646908787b3f20",
   "entries": [
     {
       "fallIndex": 144,
@@ -10,7 +10,7 @@
       "dateTime": "2026-08-20T15:45:00",
       "reviewHistoryIndex": 0,
       "at": "2026-08-21T13:43:00.116Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Activity room set up with a clear walking path before each event. Staff seat resident before group starts.",
       "parts": [
         "Activity room set up with a clear walking path before each event.",
@@ -25,7 +25,7 @@
       "dateTime": "2026-08-22T05:40:00",
       "reviewHistoryIndex": 0,
       "at": "2026-08-22T15:20:00.124Z",
-      "by": "Tom Garrity",
+      "by": "Test User",
       "original": "Orthostatic BPs every shift for 3 days. Staff stay with resident while toileting until PT clears her.",
       "parts": [
         "Orthostatic BPs every shift for 3 days.",
@@ -40,7 +40,7 @@
       "dateTime": "2026-08-24T18:40:00",
       "reviewHistoryIndex": 0,
       "at": "2026-08-25T13:39:00.106Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Walker kept beside her chair and staff cue her to use it after meals. Evening walk with activities aide 1700-1800.",
       "parts": [
         "Walker kept beside her chair and staff cue her to use it after meals.",
@@ -55,7 +55,7 @@
       "dateTime": "2026-09-03T12:20:00",
       "reviewHistoryIndex": 0,
       "at": "2026-09-03T19:29:00.131Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "OT seating evaluation. Anti-slide cushion in wheelchair. Napkin and cup placed within reach at meals.",
       "parts": [
         "OT seating evaluation.",
@@ -71,7 +71,7 @@
       "dateTime": "2026-09-14T13:30:00",
       "reviewHistoryIndex": 0,
       "at": "2026-09-15T13:53:00.131Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Sit at edge of bed 2 minutes before standing. Compression stockings on before getting up. Wheelchair for distances over 50 feet.",
       "parts": [
         "Sit at edge of bed 2 minutes before standing.",
@@ -87,7 +87,7 @@
       "dateTime": "2026-09-15T19:10:00",
       "reviewHistoryIndex": 0,
       "at": "2026-09-16T13:39:00.140Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Nonskid shoes on before dinner. PT referral for gait and walker fit.",
       "parts": [
         "Nonskid shoes on before dinner.",
@@ -102,7 +102,7 @@
       "dateTime": "2026-09-24T02:50:00",
       "reviewHistoryIndex": 0,
       "at": "2026-09-24T13:46:00.127Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Urinal on the bedside table. Offer toileting on the 2200 and 0200 rounds.",
       "parts": [
         "Urinal on the bedside table.",
@@ -117,7 +117,7 @@
       "dateTime": "2026-10-02T06:15:00",
       "reviewHistoryIndex": 0,
       "at": "2026-10-02T13:49:00.130Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Toileting offered on the 0500 round. Call light clipped to gown. Nonskid socks on at bedtime.",
       "parts": [
         "Toileting offered on the 0500 round.",
@@ -133,7 +133,7 @@
       "dateTime": "2026-10-06T03:35:00",
       "reviewHistoryIndex": 0,
       "at": "2026-10-06T13:58:00.160Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Motion-sensor night light in bathroom. Empty urinal on every round. Pharmacy to review Flomax timing.",
       "parts": [
         "Motion-sensor night light in bathroom.",
@@ -149,7 +149,7 @@
       "dateTime": "2026-10-11T04:30:00",
       "reviewHistoryIndex": 0,
       "at": "2026-10-11T15:12:00.126Z",
-      "by": "Tom Garrity",
+      "by": "Test User",
       "original": "Bedside commode until PT clears her. Toileting at 0200 and 0430. Reinforce call light use at bedtime.",
       "parts": [
         "Bedside commode until PT clears her.",
@@ -165,7 +165,7 @@
       "dateTime": "2026-10-14T04:10:00",
       "reviewHistoryIndex": 0,
       "at": "2026-10-14T13:47:00.147Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Bedside commode at night. PT evaluation for transfers. Toileting at 0200 and 0430.",
       "parts": [
         "Bedside commode at night.",
@@ -181,7 +181,7 @@
       "dateTime": "2026-10-13T18:25:00",
       "reviewHistoryIndex": 0,
       "at": "2026-10-14T13:41:00.181Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Low couch in day room replaced with a chair with arms. Seat resident in the armchair after dinner.",
       "parts": [
         "Low couch in day room replaced with a chair with arms.",
@@ -196,7 +196,7 @@
       "dateTime": "2026-10-14T21:10:00",
       "reviewHistoryIndex": 0,
       "at": "2026-10-15T13:44:00.120Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Phone and charger on bedside table within reach. Reacher provided.",
       "parts": [
         "Phone and charger on bedside table within reach.",
@@ -211,7 +211,7 @@
       "dateTime": "2026-10-19T10:05:00",
       "reviewHistoryIndex": 0,
       "at": "2026-10-19T19:28:00.174Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Wheelchair placed facing the window mid-morning. 1:1 activity offered 0930-1030.",
       "parts": [
         "Wheelchair placed facing the window mid-morning.",
@@ -226,7 +226,7 @@
       "dateTime": "2026-10-25T03:05:00",
       "reviewHistoryIndex": 0,
       "at": "2026-10-25T15:18:00.131Z",
-      "by": "Tom Garrity",
+      "by": "Test User",
       "original": "Bedside commode at night. Toileting rounds every 2 hours overnight. PT to clear before walking alone.",
       "parts": [
         "Bedside commode at night.",
@@ -242,7 +242,7 @@
       "dateTime": "2026-10-27T17:55:00",
       "reviewHistoryIndex": 0,
       "at": "2026-10-28T13:42:00.133Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Toileting offered at 1600 and before dinner. Reminder sign at bedside to use call light. 1:1 activity 1630-1800.",
       "parts": [
         "Toileting offered at 1600 and before dinner.",
@@ -258,7 +258,7 @@
       "dateTime": "2026-10-30T08:10:00",
       "reviewHistoryIndex": 0,
       "at": "2026-10-30T19:13:00.169Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Blind wand moved within reach of his recliner. Reacher provided.",
       "parts": [
         "Blind wand moved within reach of his recliner.",
@@ -273,7 +273,7 @@
       "dateTime": "2026-11-10T18:50:00",
       "reviewHistoryIndex": 0,
       "at": "2026-11-11T14:54:00.172Z",
-      "by": "Dana Hale",
+      "by": "Test User",
       "original": "Room move closer to the nurses station. Family to bring familiar items. Evening 1:1 with CNA 1700-1900.",
       "parts": [
         "Room move closer to the nurses station.",

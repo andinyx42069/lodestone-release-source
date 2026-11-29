@@ -41,7 +41,7 @@ function fixture(options={}){
   residentState:data=>JSON.stringify(data.falls),dfStatus(){stats.statusCalls++;},
   notice(...args){stats.notices.push(args);const node={parentNode:{removeChild(item){item.parentNode=null;}},classList:{toggle(){}}};return node;}};
  vm.createContext(box);
- for(const name of ['ownsLocalSave','syncSaveFailureNotices','saveFailureNotice','clearSaveFailureNotices','hasUnsavedChanges','writeLocal','saveLocal'])vm.runInContext(build.fn(name),box);
+ for(const name of ['messageText','ownsLocalSave','syncSaveFailureNotices','saveFailureNotice','clearSaveFailureNotices','hasUnsavedChanges','writeLocal','saveLocal'])vm.runInContext(build.fn(name),box);
  return{box,L,stats,failure,abortFailure,originalDisk:disk,disk:()=>disk};
 }
 async function test(name,run){await run();checks.push(name);}
@@ -70,9 +70,10 @@ async function savingChecks(){
   const f=fixture({fail:'close',abortFails:true});f.L.dirty=false;
   await f.box.saveLocal();
   assert.equal(f.stats.aborts,1);assert.equal(f.disk(),f.originalDisk);assert.equal(f.L.dirty,true);
-  assert.equal(f.stats.notices.length,1);assert.equal(f.stats.notices[0][1],'Changes not saved');
-  assert(f.stats.notices[0][2].includes(f.failure.message));
-  assert(!f.stats.notices[0][2].includes(f.abortFailure.message));assert(f.stats.notices[0][2].includes('Save a copy'));
+  assert.equal(f.stats.notices.length,1);assert.equal(f.stats.notices[0][1],'Changes not saved.');
+  assert.equal(f.stats.notices[0][2],' Your changes are still here. Choose Save a copy.');
+  assert(f.stats.notices[0][4].includes(f.failure.message));
+  assert(!f.stats.notices[0][4].includes(f.abortFailure.message));assert(f.stats.notices[0][2].includes('Save a copy'));
  });
  await test('edits made during native saving remain queued and both revisions finish saving',async()=>{
   const f=fixture({queueChange:true});await f.box.writeLocal();

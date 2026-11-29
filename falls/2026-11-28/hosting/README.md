@@ -1,6 +1,6 @@
 # Falls delivery source
 
-The source for this version is published as plain files on GitHub at https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-28. Source links and retired source-archive routes lead to that folder. The offline app download remains available.
+The source for this development version is published as plain files on GitHub at https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-28. Source links and retired source-archive routes lead to that folder. The offline app download remains available.
 
 Run python hosting/build-private-worker.py --audience public --output rebuilt-delivery from the application source folder. Use --audience private for the owner-private acceptance copy. Python 3.10 or later is sufficient. No package installation, network connection or external preferred source is required to rebuild the customer HTML or Worker.
 

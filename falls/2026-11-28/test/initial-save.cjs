@@ -44,7 +44,7 @@ const html=fs.readFileSync(build.file,'utf8'),origin='http://127.0.0.1:4199';
   await p.waitForFunction(()=>document.querySelector('#fms-initial-save-status').textContent.includes('Saving has not started'));
   assert(await p.locator('#fms-initial-save').isVisible());assert.equal(await p.locator('#logbody .lrow').count(),2);
   await p.evaluate(()=>__saveMode='occupied');await p.locator('[data-initial-save-choose]').click();
-  await p.waitForFunction(()=>document.querySelector('#fms-initial-save-status').textContent.includes('already contains data'));
+  await p.waitForFunction(()=>{const status=document.querySelector('#fms-initial-save-status');return status.textContent.includes('Changes not saved.')&&Array.from(status.querySelectorAll('[title]')).some(e=>e.title.includes('already contains data'));});
   assert.equal(await p.evaluate(async()=>await(await __occupiedHandle.getFile()).text()),'{"doNotReplace":true}');
   assert.doesNotMatch(await p.locator('#dftext').textContent(),/^Saving to/,'failed creation never leaves a false autosave connection');
   assert.equal(await p.locator('#logbody .lrow').count(),2);
