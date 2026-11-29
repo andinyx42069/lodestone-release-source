@@ -17,11 +17,23 @@
     {
       "application": "Falls Management System",
       "version": "2026-11-28",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-11-28/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-28/",
       "plainFiles": 164,
       "sourceTreeSha256": "88400ef430d96e15a321f98594f3de9097034b691adf62b9089aa88f1327c727",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-11-29",
+      "lane": "shared",
+      "sourceDirectory": "falls/2026-11-29/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-29/",
+      "plainFiles": 166,
+      "sourceTreeSha256": "fb7f4c390000fc120803f45194983edc4f3bef9b7d8a5b6f045c2967a851043e",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
@@ -60,7 +72,7 @@
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
   "license": "AGPL-3.0-or-later; bundled components retain their licenses",
   "historicalSourceZipFilesOnMain": false,
-  "lastPromotionDate": "2026-11-28",
+  "lastPromotionDate": "2026-11-29",
   "preferredThirdPartySource": {
     "directory": "falls/third-party-source/",
     "manifest": "falls/third-party-source/SOURCE-MANIFEST.json",
@@ -86,6 +98,6 @@
     ]
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
-  "lastSourceMaintenanceDate": "2026-11-28",
-  "sourceMaintenanceScope": "Source documentation, clean historical compatibility test, preferred-source main links and private-main synchronization. No app release."
+  "lastSourceMaintenanceDate": "2026-11-29",
+  "sourceMaintenanceScope": "Current paired Falls retry release source; earlier app snapshots, dependency archives and component credits unchanged."
 }
