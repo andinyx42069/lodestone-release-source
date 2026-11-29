@@ -41,11 +41,23 @@
     {
       "application": "Falls Management System",
       "version": "2026-11-29-incident-columns",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-11-29-incident-columns/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-29-incident-columns/",
       "plainFiles": 166,
       "sourceTreeSha256": "547056845a9f5f468d17f585d98ad833ea5e563149d88fe6a42487322d069b96",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-11-29-note-names",
+      "lane": "shared",
+      "sourceDirectory": "falls/2026-11-29-note-names/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-29-note-names/",
+      "plainFiles": 166,
+      "sourceTreeSha256": "7e429e6db613e12f9e5292d3cbeaf03142a049ed36b0817a45451ae351828851",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
@@ -111,5 +123,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-11-29",
-  "sourceMaintenanceScope": "Current paired Falls Incident report layout source; earlier app snapshots, dependency archives and component credits unchanged."
+  "sourceMaintenanceScope": "Current paired Falls test-name note correction source; earlier app snapshots, dependency archives and component credits unchanged."
 }

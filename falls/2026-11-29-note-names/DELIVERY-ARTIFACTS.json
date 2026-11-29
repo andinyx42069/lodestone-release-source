@@ -1,0 +1,64 @@
+{
+  "application": "Falls Management System",
+  "version": "2026-11-29-note-names",
+  "sourceFolder": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-29-note-names",
+  "masterSha256": "c6f85f1284d48433a634f16d74565509e2179c89a9fce8f177346664ad4fa9e3",
+  "releaseSha256": "be4fd6ca56e101fa241c30c66e57602d448aa6254ab35edb0c33e52eea436e3f",
+  "offlineAppZipSha256": "d9eae5832af9ae55cf2db933457c60374ef9869fec85f8d17d045e3008fbea51",
+  "sourceArchiveServed": false,
+  "public": {
+    "workerSha256": "d30e4dc6ff2de16ae04ddef7328aee7d3922c740dbbfc978e9fdf033f8a4eef3",
+    "workerGzipBytes": 3003762,
+    "command": [
+      "python",
+      "hosting/build-private-worker.py",
+      "--audience",
+      "public",
+      "--output",
+      "public-output"
+    ],
+    "htmlRoutes": [
+      "/",
+      "/index.html",
+      "/app.html",
+      "/Lodestone_Falls_RELEASE.html"
+    ],
+    "headers": {
+      "content-security-policy": "default-src 'none'; script-src 'sha256-ikA+hT6c70+fAFEnCHlfpJP9qt8AKsERMXxhRuaLseo=' 'sha256-mBkO6wRq10vzAhZ4awK1Mxsxh3j8p+IdT+d8+55B3Zg=' 'sha256-OpIIOINWZE60OtohXjsbnMTro791F6P/rsUWeRe8gcI=' 'sha256-eDJMaMX/tJP4w/wNOBHU6hz3zorXY+4BrmX/3JV6StE=' blob:; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; worker-src blob:; connect-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+      "strict-transport-security": "max-age=31536000",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "no-referrer",
+      "x-frame-options": "DENY",
+      "cache-control": "no-store, no-transform"
+    }
+  },
+  "private": {
+    "workerSha256": "09e3ba9f33861ef9ed8d76ae8d788e7d1eae7ea1190d8849fe412201e2a40685",
+    "workerGzipBytes": 3003792,
+    "command": [
+      "python",
+      "hosting/build-private-worker.py",
+      "--audience",
+      "private",
+      "--output",
+      "private-output"
+    ],
+    "htmlRoutes": [
+      "/",
+      "/index.html",
+      "/app.html",
+      "/Lodestone_Falls_RELEASE.html",
+      "/prototype.html"
+    ],
+    "headers": {
+      "content-security-policy": "default-src 'none'; script-src 'sha256-ikA+hT6c70+fAFEnCHlfpJP9qt8AKsERMXxhRuaLseo=' 'sha256-mBkO6wRq10vzAhZ4awK1Mxsxh3j8p+IdT+d8+55B3Zg=' 'sha256-OpIIOINWZE60OtohXjsbnMTro791F6P/rsUWeRe8gcI=' 'sha256-eDJMaMX/tJP4w/wNOBHU6hz3zorXY+4BrmX/3JV6StE=' blob:; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; worker-src blob:; connect-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+      "strict-transport-security": "max-age=31536000",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "no-referrer",
+      "x-frame-options": "DENY",
+      "cache-control": "no-store, no-transform",
+      "x-robots-tag": "noindex, nofollow"
+    }
+  },
+  "scope": "Both audience builds produce identical customer HTML/offline app bytes. The host supplies owner-only sign-in outside the private Worker. Source ZIP routes redirect to this versioned GitHub folder."
+}
