@@ -1,0 +1,64 @@
+{
+  "checkedDate": "2026-11-23",
+  "timezone": "America/New_York",
+  "sourceUrl": "https://tigerweb.geo.census.gov/tigerwebmain/Files/acs26/tigerweb_acs26_county_ct.html",
+  "sourceTitle": "State of Connecticut Counties - Current/ACS26",
+  "sourceAsOf": "2026-01-01",
+  "corroboratingSourceUrl": "https://www.govinfo.gov/content/pkg/FR-2022-06-06/html/2022-12063.htm",
+  "corroboratingSection": "Census Bureau notice 2022-12063, Table 4, Federal Register 87 FR 34235-34240 (June 6, 2022)",
+  "counties": [
+    {
+      "fips": "09110",
+      "name": "Capitol Planning Region",
+      "state": "CT"
+    },
+    {
+      "fips": "09120",
+      "name": "Greater Bridgeport Planning Region",
+      "state": "CT"
+    },
+    {
+      "fips": "09130",
+      "name": "Lower Connecticut River Valley Planning Region",
+      "state": "CT"
+    },
+    {
+      "fips": "09140",
+      "name": "Naugatuck Valley Planning Region",
+      "state": "CT"
+    },
+    {
+      "fips": "09150",
+      "name": "Northeastern Connecticut Planning Region",
+      "state": "CT"
+    },
+    {
+      "fips": "09160",
+      "name": "Northwest Hills Planning Region",
+      "state": "CT"
+    },
+    {
+      "fips": "09170",
+      "name": "South Central Connecticut Planning Region",
+      "state": "CT"
+    },
+    {
+      "fips": "09180",
+      "name": "Southeastern Connecticut Planning Region",
+      "state": "CT"
+    },
+    {
+      "fips": "09190",
+      "name": "Western Connecticut Planning Region",
+      "state": "CT"
+    }
+  ],
+  "unresolvedRawGeoids": [
+    "00048",
+    "00060",
+    "00064",
+    "00068",
+    "00070"
+  ],
+  "unresolvedDisposition": "No invented county names or guessed FIPS repairs. Keep raw records unresolved and separate from valid named county catalog entries."
+}
