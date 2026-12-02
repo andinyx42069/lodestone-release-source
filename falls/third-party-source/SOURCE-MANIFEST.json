@@ -1,5 +1,5 @@
 {
-  "scope": "Exact unchanged preferred third-party source distributions, moved to public main without modifying their bytes.",
+  "scope": "Exact preferred third-party source distributions used by the versioned Falls snapshots. Historical archive bytes remain available for their existing corresponding-source links.",
   "licenseProvenance": "The distributions retain their bundled upstream copyright and license notices. See each app source folder upstream/upstream-source-manifest.json and THIRD-PARTY-NOTICES.txt.",
   "files": [
     {
@@ -7,6 +7,12 @@
       "bytes": 7575348,
       "sha256": "b46270cfa2fb60429c0dc12396984a882ccb7e7df24486faa421474c992bbd83",
       "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/main/falls/third-party-source/pdfjs-6.4.299-preferred-source.tar.gz"
+    },
+    {
+      "file": "pdfjs-6.5.438-preferred-source.tar.gz",
+      "bytes": 7657106,
+      "sha256": "a59faba5816dfcda4007cb23223672ea2160fd9f789375dedcb19698ad816bae",
+      "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/main/falls/third-party-source/pdfjs-6.5.438-preferred-source.tar.gz"
     },
     {
       "file": "xlsx-0.20.3.tgz",

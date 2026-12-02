@@ -66,6 +66,18 @@
       ]
     },
     {
+      "application": "Falls Management System",
+      "version": "2026-12-01",
+      "lane": "source",
+      "sourceDirectory": "falls/2026-12-01/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-01/",
+      "plainFiles": 167,
+      "sourceTreeSha256": "9ef996990fd265d009b6472b4ee8b9ab1866959db049afda18efcd69d96b8cfd",
+      "sourceArchivePublished": false,
+      "publicationStatus": "PDF.js 6.5.438 source and locally rebuilt delivery; app deployment unchanged",
+      "audiences": []
+    },
+    {
       "application": "Resident Directory",
       "version": "2.5.1",
       "lane": "previous",
@@ -108,6 +120,12 @@
         "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/main/falls/third-party-source/pdfjs-6.4.299-preferred-source.tar.gz"
       },
       {
+        "file": "pdfjs-6.5.438-preferred-source.tar.gz",
+        "bytes": 7657106,
+        "sha256": "a59faba5816dfcda4007cb23223672ea2160fd9f789375dedcb19698ad816bae",
+        "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/main/falls/third-party-source/pdfjs-6.5.438-preferred-source.tar.gz"
+      },
+      {
         "file": "xlsx-0.20.3.tgz",
         "bytes": 2409319,
         "sha256": "8dc73fc3b00203e72d176e85b50938627c7b086e607c682e8d3c22c02bb99fe8",
@@ -122,6 +140,6 @@
     ]
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
-  "lastSourceMaintenanceDate": "2026-11-29",
-  "sourceMaintenanceScope": "Current paired Falls test-name note correction source; earlier app snapshots, dependency archives and component credits unchanged."
+  "lastSourceMaintenanceDate": "2026-12-01",
+  "sourceMaintenanceScope": "PDF.js 6.5.438 corresponding source and rebuilt delivery metadata. Existing live/dev app deployment, older app snapshots, historical archives and other dependency versions unchanged."
 }
