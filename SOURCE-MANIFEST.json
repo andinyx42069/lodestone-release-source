@@ -89,29 +89,29 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-03-follow-up-panel",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-12-03-follow-up-panel/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-03-follow-up-panel/",
       "plainFiles": 176,
       "sourceTreeSha256": "7507254176bbfb3da0e6cb97ca83244683c01f4e69d1ce595f11f96ce76f1dc0",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-04",
+      "lane": "shared",
+      "sourceDirectory": "falls/2026-12-04/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-04/",
+      "plainFiles": 176,
+      "sourceTreeSha256": "5a950ee1d85494fb381a3bdbe3428e3c78ed846e8c24e5c86da6550fe3e1b30d",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
         "public",
         "owner-private"
       ]
-    },
-    {
-      "application": "Falls Management System",
-      "version": "2026-12-04",
-      "lane": "source",
-      "sourceDirectory": "falls/2026-12-04/",
-      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-04/",
-      "plainFiles": 176,
-      "sourceTreeSha256": "5a950ee1d85494fb381a3bdbe3428e3c78ed846e8c24e5c86da6550fe3e1b30d",
-      "sourceArchivePublished": false,
-      "publicationStatus": "Prepared Resources and RCA source; paired publication pending",
-      "audiences": []
     },
     {
       "application": "Resident Directory",
@@ -144,7 +144,7 @@
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
   "license": "AGPL-3.0-or-later; bundled components retain their licenses",
   "historicalSourceZipFilesOnMain": false,
-  "lastPromotionDate": "2026-12-03",
+  "lastPromotionDate": "2026-12-04",
   "preferredThirdPartySource": {
     "directory": "falls/third-party-source/",
     "manifest": "falls/third-party-source/SOURCE-MANIFEST.json",
@@ -177,5 +177,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-04",
-  "sourceMaintenanceScope": "Prepared Resources and RCA corresponding source for paired public live and owner-private dev publication. Publication is pending; current Follow-up panel source, pending PDF.js source snapshot, historical archives and other app snapshots remain unchanged."
+  "sourceMaintenanceScope": "Paired Resources and RCA release is published and hosted-verified. Activation updates only release-index metadata; the prior Follow-up panel source, PDF.js source-only snapshot, older source files, third-party archives and other applications remain unchanged."
 }
