@@ -53,17 +53,14 @@
     {
       "application": "Falls Management System",
       "version": "2026-11-29-note-names",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-11-29-note-names/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-29-note-names/",
       "plainFiles": 166,
       "sourceTreeSha256": "7e429e6db613e12f9e5292d3cbeaf03142a049ed36b0817a45451ae351828851",
       "sourceArchivePublished": false,
-      "publicationStatus": "Published on public live and owner-private dev",
-      "audiences": [
-        "public",
-        "owner-private"
-      ]
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
     },
     {
       "application": "Falls Management System",
@@ -80,14 +77,17 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-03",
-      "lane": "source",
+      "lane": "shared",
       "sourceDirectory": "falls/2026-12-03/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-03/",
       "plainFiles": 176,
       "sourceTreeSha256": "c35b5981973c2f48db6c082965b854af1e99ff1973e20d18890f7423d24dd6ce",
       "sourceArchivePublished": false,
-      "publicationStatus": "Prepared Resources source; paired publication pending",
-      "audiences": []
+      "publicationStatus": "Published on public live and owner-private dev",
+      "audiences": [
+        "public",
+        "owner-private"
+      ]
     },
     {
       "application": "Resident Directory",
@@ -120,7 +120,7 @@
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
   "license": "AGPL-3.0-or-later; bundled components retain their licenses",
   "historicalSourceZipFilesOnMain": false,
-  "lastPromotionDate": "2026-11-29",
+  "lastPromotionDate": "2026-12-03",
   "preferredThirdPartySource": {
     "directory": "falls/third-party-source/",
     "manifest": "falls/third-party-source/SOURCE-MANIFEST.json",
@@ -153,5 +153,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-03",
-  "sourceMaintenanceScope": "Prepared Resources corresponding source for paired public live and owner-private dev publication. Publication is pending; previous active source, pending PDF.js source snapshot, historical archives and other app snapshots remain unchanged."
+  "sourceMaintenanceScope": "Paired Resources release is published and hosted-verified. Activation updates only release-index metadata; the PDF.js source-only snapshot, older source files, third-party archives and other applications remain unchanged."
 }
