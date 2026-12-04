@@ -90,6 +90,18 @@
       ]
     },
     {
+      "application": "Falls Management System",
+      "version": "2026-12-03-follow-up-panel",
+      "lane": "source",
+      "sourceDirectory": "falls/2026-12-03-follow-up-panel/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-03-follow-up-panel/",
+      "plainFiles": 176,
+      "sourceTreeSha256": "7507254176bbfb3da0e6cb97ca83244683c01f4e69d1ce595f11f96ce76f1dc0",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Prepared Follow-up panel source; paired publication pending",
+      "audiences": []
+    },
+    {
       "application": "Resident Directory",
       "version": "2.5.1",
       "lane": "previous",
@@ -153,5 +165,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-03",
-  "sourceMaintenanceScope": "Paired Resources release is published and hosted-verified. Activation updates only release-index metadata; the PDF.js source-only snapshot, older source files, third-party archives and other applications remain unchanged."
+  "sourceMaintenanceScope": "Prepared Follow-up panel corresponding source for paired public live and owner-private dev publication. Publication is pending; current Resources source, pending PDF.js source snapshot, historical archives and other app snapshots remain unchanged."
 }
