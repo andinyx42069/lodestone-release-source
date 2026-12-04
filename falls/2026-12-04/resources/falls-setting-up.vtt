@@ -1,0 +1,364 @@
+WEBVTT
+
+1
+00:00:04.800 --> 00:00:07.342
+This is how to set up the
+Falls Management System
+
+2
+00:00:07.342 --> 00:00:09.157
+and customize it
+for your building.
+
+3
+00:00:09.900 --> 00:00:12.155
+Go to settings,
+in the menu on the left.
+
+4
+00:00:15.100 --> 00:00:18.343
+The Counted as falls box
+picks which PointClickCare
+
+5
+00:00:18.343 --> 00:00:20.251
+incident types count as falls.
+
+6
+00:00:20.251 --> 00:00:22.413
+Only those types
+come in as falls,
+
+7
+00:00:22.413 --> 00:00:25.529
+so this decides what goes
+into your fall numbers.
+
+8
+00:00:25.529 --> 00:00:28.137
+Witnessed Fall,
+Unwitnessed Fall and Fall
+
+9
+00:00:28.137 --> 00:00:30.490
+During Staff Assist
+count by default.
+
+10
+00:00:30.490 --> 00:00:34.178
+Other types, like skin tears
+and medication errors, don't.
+
+11
+00:00:34.933 --> 00:00:37.671
+Major injury findings
+picks which injuries
+
+12
+00:00:37.671 --> 00:00:39.236
+count as a major injury.
+
+13
+00:00:39.236 --> 00:00:42.365
+Fracture and Dislocation
+are checked by default.
+
+14
+00:00:42.365 --> 00:00:45.886
+Falls with a major injury
+get flagged on the dashboard
+
+15
+00:00:45.886 --> 00:00:48.559
+and counted in your
+major injury numbers,
+
+16
+00:00:48.559 --> 00:00:51.362
+so this list decides
+which falls those are.
+
+17
+00:00:52.100 --> 00:00:55.502
+If a report ever has an incident
+type the Falls Management
+
+18
+00:00:55.502 --> 00:00:58.729
+System hasn't seen before,
+it stops and asks whether it
+
+19
+00:00:58.729 --> 00:01:02.014
+counts as a fall before adding
+anything, and your answer
+
+20
+00:01:02.014 --> 00:01:04.302
+shows up here,
+where you can change it.
+
+21
+00:01:04.302 --> 00:01:07.411
+A new injury finding shows
+up in this list unchecked,
+
+22
+00:01:07.411 --> 00:01:10.285
+so check it if it should
+count as a major injury.
+
+23
+00:01:11.033 --> 00:01:14.719
+Documentation discrepancy flags
+catch falls where the incident
+
+24
+00:01:14.719 --> 00:01:18.107
+in PointClickCare is missing
+something or doesn't add up,
+
+25
+00:01:18.107 --> 00:01:21.733
+so you can have the right staff
+member go back in and fix it.
+
+26
+00:01:21.733 --> 00:01:24.170
+A complete incident
+record gives you what
+
+27
+00:01:24.170 --> 00:01:26.132
+you need to manage
+the fall well.
+
+28
+00:01:26.867 --> 00:01:30.144
+Open more than 2 weeks
+means the incident report is
+
+29
+00:01:30.144 --> 00:01:33.420
+still In Progress in
+PointClickCare two weeks after
+
+30
+00:01:33.420 --> 00:01:36.569
+the incident, so someone
+still needs to close it.
+
+31
+00:01:36.569 --> 00:01:39.010
+No factor picked
+means no predisposing
+
+32
+00:01:39.010 --> 00:01:41.387
+factors were picked,
+so nothing shows
+
+33
+00:01:41.387 --> 00:01:43.315
+what may have led to the fall.
+
+34
+00:01:43.315 --> 00:01:47.234
+No matching PDF means the fall
+is in the Excel report but not
+
+35
+00:01:47.234 --> 00:01:50.768
+the PDF, so its notes and
+factors aren't available yet.
+
+36
+00:01:50.768 --> 00:01:52.952
+Add the PDF that
+covers that date,
+
+37
+00:01:52.952 --> 00:01:55.522
+or check the incident
+in PointClickCare.
+
+38
+00:01:56.267 --> 00:01:58.546
+The others flag a
+blank description,
+
+39
+00:01:58.546 --> 00:02:01.458
+immediate action, notes,
+location or witnessed
+
+40
+00:02:01.458 --> 00:02:04.307
+box, an injury question
+that wasn't answered,
+
+41
+00:02:04.307 --> 00:02:06.902
+and an unwitnessed
+fall marked witnessed.
+
+42
+00:02:07.667 --> 00:02:10.238
+Flagged falls show up
+in the Documentation
+
+43
+00:02:10.238 --> 00:02:12.380
+discrepancies box
+on the dashboard,
+
+44
+00:02:12.380 --> 00:02:15.012
+and on the Doc issues
+tab of each incident.
+
+45
+00:02:15.012 --> 00:02:17.950
+You can turn the flags
+on or off as you see fit.
+
+46
+00:02:20.667 --> 00:02:23.278
+Flags and patterns
+decides who and what the
+
+47
+00:02:23.278 --> 00:02:25.403
+dashboard brings
+to your attention.
+
+48
+00:02:25.403 --> 00:02:28.620
+The Residents flags put a
+resident on the dashboard's
+
+49
+00:02:28.620 --> 00:02:31.717
+list of residents to review
+when they keep falling,
+
+50
+00:02:31.717 --> 00:02:35.238
+fall the same way twice, fall
+within 30 days of admission,
+
+51
+00:02:35.238 --> 00:02:38.456
+or have a fall with a major
+injury, so you know whose
+
+52
+00:02:38.456 --> 00:02:40.095
+care plan to look at first.
+
+53
+00:02:40.095 --> 00:02:42.766
+The Patterns flags watch
+the whole building,
+
+54
+00:02:42.766 --> 00:02:44.830
+like falls clustering
+on one unit,
+
+55
+00:02:44.830 --> 00:02:47.502
+one shift, one time of day,
+or in bathrooms.
+
+56
+00:02:47.502 --> 00:02:50.173
+Turn off anything your
+building doesn't use.
+
+57
+00:02:50.933 --> 00:02:53.020
+Repeat fallers
+sets how many falls
+
+58
+00:02:53.020 --> 00:02:54.800
+make someone a repeat faller.
+
+59
+00:02:54.800 --> 00:02:57.992
+By default, it's 2 falls
+in 7 days, or 3 in 30 days.
+
+60
+00:02:57.992 --> 00:03:01.307
+Anyone who reaches that
+number gets flagged and pulled
+
+61
+00:03:01.307 --> 00:03:04.622
+onto the list of residents
+to review, so the residents
+
+62
+00:03:04.622 --> 00:03:07.200
+who are falling the
+most don't get missed,
+
+63
+00:03:07.200 --> 00:03:09.717
+and their care plans
+get looked at first.
+
+64
+00:03:10.467 --> 00:03:13.083
+Shifts sets your shift
+names and start times.
+
+65
+00:03:13.083 --> 00:03:15.931
+Each fall is counted on
+the shift it happened on,
+
+66
+00:03:15.931 --> 00:03:18.896
+so if your shift times are off,
+your falls by shift
+
+67
+00:03:18.896 --> 00:03:21.105
+and the shift pattern
+will be off too.
+
+68
+00:03:21.867 --> 00:03:24.964
+Care Compare holds your
+building's published rate for
+
+69
+00:03:24.964 --> 00:03:28.060
+long-stay residents with
+one or more falls with major
+
+70
+00:03:28.060 --> 00:03:31.040
+injury, along with the
+state and national averages,
+
+71
+00:03:31.040 --> 00:03:33.494
+so you can see where
+your building stands.
+
+72
+00:03:33.494 --> 00:03:35.013
+Choose Edit to enter them.
+
+73
+00:03:37.067 --> 00:03:38.897
+Lodestone Clinical Systems.
+
+74
+00:03:38.897 --> 00:03:40.660
+From one nurse to another.
+
