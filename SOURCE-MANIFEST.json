@@ -78,6 +78,18 @@
       "audiences": []
     },
     {
+      "application": "Falls Management System",
+      "version": "2026-12-03",
+      "lane": "source",
+      "sourceDirectory": "falls/2026-12-03/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-03/",
+      "plainFiles": 176,
+      "sourceTreeSha256": "c35b5981973c2f48db6c082965b854af1e99ff1973e20d18890f7423d24dd6ce",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Prepared Resources source; paired publication pending",
+      "audiences": []
+    },
+    {
       "application": "Resident Directory",
       "version": "2.5.1",
       "lane": "previous",
@@ -140,6 +152,6 @@
     ]
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
-  "lastSourceMaintenanceDate": "2026-12-01",
-  "sourceMaintenanceScope": "PDF.js 6.5.438 corresponding source and rebuilt delivery metadata. Existing live/dev app deployment, older app snapshots, historical archives and other dependency versions unchanged."
+  "lastSourceMaintenanceDate": "2026-12-03",
+  "sourceMaintenanceScope": "Prepared Resources corresponding source for paired public live and owner-private dev publication. Publication is pending; previous active source, pending PDF.js source snapshot, historical archives and other app snapshots remain unchanged."
 }

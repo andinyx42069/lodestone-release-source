@@ -10,6 +10,7 @@ Editable corresponding source is published in one folder per app version, with b
 | Falls Management System | 2026-11-29-incident-columns | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-29-incident-columns/) |
 | Falls Management System | 2026-11-29-note-names | Published on public live and owner-private dev | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-11-29-note-names/) |
 | Falls Management System | 2026-12-01 | PDF.js 6.5.438 source and locally rebuilt delivery; app deployment unchanged | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-01/) |
+| Falls Management System | 2026-12-03 | Prepared Resources source; paired publication pending | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-03/) |
 | Resident Directory | 2.5.1 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.1/) |
 | Resident Directory | 2.5.2 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.2/) |
 | Resident Directory | 2.5.3 | Published on public live and owner-private dev | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.3/) |
