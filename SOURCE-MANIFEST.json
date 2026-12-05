@@ -101,29 +101,29 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-04",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-12-04/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-04/",
       "plainFiles": 176,
       "sourceTreeSha256": "5a950ee1d85494fb381a3bdbe3428e3c78ed846e8c24e5c86da6550fe3e1b30d",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-04-open-items-building",
+      "lane": "shared",
+      "sourceDirectory": "falls/2026-12-04-open-items-building/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-04-open-items-building/",
+      "plainFiles": 176,
+      "sourceTreeSha256": "969f4b811bbdd77ebcf9850fd63dba36795deb985f3a126da564ebe33f48b347",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
         "public",
         "owner-private"
       ]
-    },
-    {
-      "application": "Falls Management System",
-      "version": "2026-12-04-open-items-building",
-      "lane": "source",
-      "sourceDirectory": "falls/2026-12-04-open-items-building/",
-      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-04-open-items-building/",
-      "plainFiles": 176,
-      "sourceTreeSha256": "969f4b811bbdd77ebcf9850fd63dba36795deb985f3a126da564ebe33f48b347",
-      "sourceArchivePublished": false,
-      "publicationStatus": "Prepared Open items and building actions source; paired publication pending",
-      "audiences": []
     },
     {
       "application": "Resident Directory",
@@ -189,5 +189,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-04",
-  "sourceMaintenanceScope": "Prepared Open items and building actions corresponding source for paired public live and owner-private dev publication. Publication is pending; current Resources and RCA source, pending PDF.js source snapshot, historical archives and other app snapshots remain unchanged."
+  "sourceMaintenanceScope": "Paired Open items and building actions release is published and hosted-verified. Activation updates only release-index metadata; the prior Resources and RCA source, PDF.js source-only snapshot, older source files, third-party archives and other applications remain unchanged."
 }
