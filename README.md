@@ -14,6 +14,7 @@ Editable corresponding source is published in one folder per app version, with b
 | Falls Management System | 2026-12-03-follow-up-panel | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-03-follow-up-panel/) |
 | Falls Management System | 2026-12-04 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-04/) |
 | Falls Management System | 2026-12-04-open-items-building | Published on public live and owner-private dev | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-04-open-items-building/) |
+| Falls Management System | 2026-12-04-resources-batch2 | Prepared Resources batch two source; paired publication pending | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-04-resources-batch2/) |
 | Resident Directory | 2.5.1 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.1/) |
 | Resident Directory | 2.5.2 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.2/) |
 | Resident Directory | 2.5.3 | Published on public live and owner-private dev | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.3/) |
