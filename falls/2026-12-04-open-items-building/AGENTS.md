@@ -1,0 +1,3 @@
+# Test data rule
+
+Use only unmistakable test identities in examples, samples, fixtures, screenshots and developer instructions. Resident names use Test, Resident 01 and sequential numbers. Contact names use Test Contact 01 and sequential numbers. Staff names and usernames use Test User. Synthetic resident IDs use TESTRES01 and sequential numbers. The chosen sample building name is exactly Lodestone Commons. Do not invent realistic personal names, staff usernames or building names, and do not copy real people, reports or identifiers into demonstration data. Keep actual third-party authorship and license notices accurate.
