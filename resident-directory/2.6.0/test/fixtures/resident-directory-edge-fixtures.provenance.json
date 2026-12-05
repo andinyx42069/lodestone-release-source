@@ -1,0 +1,17 @@
+{
+  "source": "Numbered Test fixtures regenerated from the original fictional page coordinates; no real person or facility names.",
+  "extraction": "Coordinates extracted locally from the exact supplied PDF bytes with pinned application PDF.js 6.4.299; no network requests.",
+  "scope": "Numbered fictional Test examples only. Page coordinates retain footer regression coverage.",
+  "fixtures": [
+    {
+      "name": "resident-directory-edge-fixtures",
+      "pdfSha256": "e314b68e41287fba6fac4b0cdd2460c739a10e6e4e273f07c7a0bc9f364e1f8e",
+      "pagesSha256": "6ed4aeddff43dd98944acf0c2272a6e759536e0b60635e620866005f85b5e046"
+    },
+    {
+      "name": "resident-directory-reimport-fixture",
+      "pdfSha256": "f6496fa007bcf6d7754a22cd63f1dd56ac0c912b0c1d1473fc5907b503a1a644",
+      "pagesSha256": "9239e324649fe59fdc464c4e2e2d8b6ed718c2d9d34aee8945f0c4db02dca6e5"
+    }
+  ]
+}
