@@ -188,35 +188,35 @@
     {
       "application": "Resident Directory",
       "version": "2.6.1",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "resident-directory/2.6.1/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.1/",
       "plainFiles": 109,
       "sourceTreeSha256": "84ef99ac54c18d0cdeb69046d86f970a8e23865d812643f1e3f18760446a1dae",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Resident Directory",
+      "version": "2.6.2",
+      "lane": "shared",
+      "sourceDirectory": "resident-directory/2.6.2/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.2/",
+      "plainFiles": 109,
+      "sourceTreeSha256": "6b91cd8b6ec633bc1ce89d8862cd1e0070306254fb826594c7460dfa9d35cf1a",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
         "public",
         "owner-private"
       ]
-    },
-    {
-      "application": "Resident Directory",
-      "version": "2.6.2",
-      "lane": "source",
-      "sourceDirectory": "resident-directory/2.6.2/",
-      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.2/",
-      "plainFiles": 109,
-      "sourceTreeSha256": "6b91cd8b6ec633bc1ce89d8862cd1e0070306254fb826594c7460dfa9d35cf1a",
-      "sourceArchivePublished": false,
-      "publicationStatus": "Prepared Resident roster removal source; paired publication pending",
-      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
   "license": "AGPL-3.0-or-later; bundled components retain their licenses",
   "historicalSourceZipFilesOnMain": false,
-  "lastPromotionDate": "2026-12-05",
+  "lastPromotionDate": "2026-12-06",
   "preferredThirdPartySource": {
     "directory": "falls/third-party-source/",
     "manifest": "falls/third-party-source/SOURCE-MANIFEST.json",
@@ -249,5 +249,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-06",
-  "sourceMaintenanceScope": "Resident Directory 2.6.2 Resident roster removal source prepared; paired publication pending. Current Resident Directory 2.6.1 and all historical application, Falls, shared dependency archive and private repository source remain unchanged."
+  "sourceMaintenanceScope": "Resident Directory 2.6.2 Resident roster removal release is published and hosted-verified. Only root release-index metadata activates the new source; historical Resident Directory and Falls folders, pending PDF.js source, shared third-party archives and other applications remain unchanged."
 }

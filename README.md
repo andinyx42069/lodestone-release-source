@@ -19,8 +19,8 @@ Editable corresponding source is published in one folder per app version, with b
 | Resident Directory | 2.5.2 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.2/) |
 | Resident Directory | 2.5.3 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.3/) |
 | Resident Directory | 2.6.0 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.0/) |
-| Resident Directory | 2.6.1 | Published on public live and owner-private dev | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.1/) |
-| Resident Directory | 2.6.2 | Prepared Resident roster removal source; paired publication pending | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.2/) |
+| Resident Directory | 2.6.1 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.1/) |
+| Resident Directory | 2.6.2 | Published on public live and owner-private dev | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.2/) |
 
 The current source folders reproduce both public live and owner-private dev delivery using the documented audience flags. Both public live apps and their owner-private dev copies are published and hosted-verified. Source ZIP files are absent from main. Offline app downloads remain available. Earlier clean source snapshots remain reachable. The exact preferred third-party archives and checksums are published on main under `falls/third-party-source/`.
 
