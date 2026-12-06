@@ -260,29 +260,29 @@
     {
       "application": "Resident Directory",
       "version": "2.6.7",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "resident-directory/2.6.7/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.7/",
       "plainFiles": 110,
       "sourceTreeSha256": "5d6fc41559306c2c658e492dc198a39ed67b47541383b748ed27feb8083a7378",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Resident Directory",
+      "version": "2.6.8",
+      "lane": "shared",
+      "sourceDirectory": "resident-directory/2.6.8/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.8/",
+      "plainFiles": 110,
+      "sourceTreeSha256": "667ef51d4a2827215bb8ec826b691179e02a9625805aac80caf01b6020771f55",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
         "public",
         "owner-private"
       ]
-    },
-    {
-      "application": "Resident Directory",
-      "version": "2.6.8",
-      "lane": "source",
-      "sourceDirectory": "resident-directory/2.6.8/",
-      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.8/",
-      "plainFiles": 110,
-      "sourceTreeSha256": "667ef51d4a2827215bb8ec826b691179e02a9625805aac80caf01b6020771f55",
-      "sourceArchivePublished": false,
-      "publicationStatus": "Prepared ZIP priority correction source; paired publication pending",
-      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -321,5 +321,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-06",
-  "sourceMaintenanceScope": "Resident Directory 2.6.8 ZIP priority correction source prepared; paired publication pending. Current Resident Directory 2.6.7 and all historical application, Falls, shared dependency archive and private repository source remain unchanged."
+  "sourceMaintenanceScope": "Resident Directory 2.6.8 ZIP priority correction release is published and hosted-verified. Only root release-index metadata activates the new source; historical Resident Directory and Falls folders, pending PDF.js source, shared third-party archives and other applications remain unchanged."
 }
