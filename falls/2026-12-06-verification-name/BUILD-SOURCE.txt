@@ -1,0 +1,22 @@
+Falls Management System corresponding source
+
+License: AGPL-3.0-or-later. Read LICENSE and THIRD-PARTY-NOTICES.txt.
+
+The source for this version is on GitHub:
+https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-verification-name
+
+The editable application is src/Falls_Master.html. Rebuild offline with:
+  python tools/build.py
+  python tools/build.py --check
+Expected customer RELEASE SHA256: 8d25ca6693f41738b8c6a7b0f9294f49d114f9cca5a471786393547af5068598
+
+Bundled runtime, build instructions, tests and notices are included as plain source files.
+Exact references and checksums for unchanged third-party preferred source are in DEPENDENCY-SOURCE-LINKS.json.
+They are not required to rebuild the app HTML or its HTTP delivery.
+
+Rebuild this HTTP delivery and offline app download with:
+  python hosting/build-private-worker.py --audience public --output rebuilt-delivery
+Use --audience private for the separate owner-private acceptance host.
+The builder writes index.js and Lodestone_Falls_RELEASE.zip, containing the offline app and notices.
+No package installation, report file, credential, storage binding or network call is needed.
+The public app opens without an app account. The separate private acceptance host uses owner sign-in supplied outside this Worker; an offline copy does not inherit that sign-in.
