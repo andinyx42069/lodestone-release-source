@@ -125,11 +125,23 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-04-resources-batch2",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-12-04-resources-batch2/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-04-resources-batch2/",
       "plainFiles": 184,
       "sourceTreeSha256": "5239c6d9f987a0b43d6675d3bd09ace1d56835b576b83145151e0bf03a527bb2",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-06-verification-name",
+      "lane": "shared",
+      "sourceDirectory": "falls/2026-12-06-verification-name/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-verification-name/",
+      "plainFiles": 184,
+      "sourceTreeSha256": "c7ea2827ed40eecb363755befc612fc602ec0134b82f9b32a4929023da3606ef",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
@@ -321,5 +333,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-06",
-  "sourceMaintenanceScope": "Resident Directory 2.6.8 ZIP priority correction release is published and hosted-verified. Only root release-index metadata activates the new source; historical Resident Directory and Falls folders, pending PDF.js source, shared third-party archives and other applications remain unchanged."
+  "sourceMaintenanceScope": "Verification-example release is published and hosted-verified on public live and owner-private dev. Historical snapshots, other apps and third-party source remain unchanged."
 }
