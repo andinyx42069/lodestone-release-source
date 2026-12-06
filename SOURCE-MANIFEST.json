@@ -224,29 +224,29 @@
     {
       "application": "Resident Directory",
       "version": "2.6.4",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "resident-directory/2.6.4/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.4/",
       "plainFiles": 110,
       "sourceTreeSha256": "01261d6fb52b5fd491fde10ae8413f772e936e04ed05fc021f5d70a238df26bc",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Resident Directory",
+      "version": "2.6.5",
+      "lane": "shared",
+      "sourceDirectory": "resident-directory/2.6.5/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.5/",
+      "plainFiles": 110,
+      "sourceTreeSha256": "62267ea5f0e2401caf9a2705e9e5cccb6fd76cd6a2e839c5b311672afd372bb6",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
         "public",
         "owner-private"
       ]
-    },
-    {
-      "application": "Resident Directory",
-      "version": "2.6.5",
-      "lane": "source",
-      "sourceDirectory": "resident-directory/2.6.5/",
-      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.5/",
-      "plainFiles": 110,
-      "sourceTreeSha256": "62267ea5f0e2401caf9a2705e9e5cccb6fd76cd6a2e839c5b311672afd372bb6",
-      "sourceArchivePublished": false,
-      "publicationStatus": "Prepared Resident training video refresh source; paired publication pending",
-      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -285,5 +285,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-06",
-  "sourceMaintenanceScope": "Resident Directory 2.6.5 training video refresh source prepared; paired publication pending. Current Resident Directory 2.6.4 and all historical application, Falls, shared dependency archive and private repository source remain unchanged."
+  "sourceMaintenanceScope": "Resident Directory 2.6.5 training video refresh release is published and hosted-verified. Only root release-index metadata activates the new source; historical Resident Directory and Falls folders, pending PDF.js source, shared third-party archives and other applications remain unchanged."
 }
