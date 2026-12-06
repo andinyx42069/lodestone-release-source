@@ -248,29 +248,29 @@
     {
       "application": "Resident Directory",
       "version": "2.6.6",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "resident-directory/2.6.6/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.6/",
       "plainFiles": 110,
       "sourceTreeSha256": "ad284bfe6fb21a3e93c9a63a5cf7d146fc99e3e0265e05e716eaff50f3150013",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Resident Directory",
+      "version": "2.6.7",
+      "lane": "shared",
+      "sourceDirectory": "resident-directory/2.6.7/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.7/",
+      "plainFiles": 110,
+      "sourceTreeSha256": "5d6fc41559306c2c658e492dc198a39ed67b47541383b748ed27feb8083a7378",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
         "public",
         "owner-private"
       ]
-    },
-    {
-      "application": "Resident Directory",
-      "version": "2.6.7",
-      "lane": "source",
-      "sourceDirectory": "resident-directory/2.6.7/",
-      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.7/",
-      "plainFiles": 110,
-      "sourceTreeSha256": "5d6fc41559306c2c658e492dc198a39ed67b47541383b748ed27feb8083a7378",
-      "sourceArchivePublished": false,
-      "publicationStatus": "Prepared Address/county matching fixes source; paired publication pending",
-      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -309,5 +309,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-06",
-  "sourceMaintenanceScope": "Resident Directory 2.6.7 Address/county matching fixes source prepared; paired publication pending. Current Resident Directory 2.6.6 and all historical application, Falls, shared dependency archive and private repository source remain unchanged."
+  "sourceMaintenanceScope": "Resident Directory 2.6.7 Address/county matching fixes release is published and hosted-verified. Only root release-index metadata activates the new source; historical Resident Directory and Falls folders, pending PDF.js source, shared third-party archives and other applications remain unchanged."
 }
