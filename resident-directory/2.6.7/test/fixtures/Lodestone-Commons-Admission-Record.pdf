@@ -1,0 +1,240 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 11 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2814 >>
+stream
+BT /F1 15 Tf 1 0 0 1 20 747 Tm (ADMISSION RECORD) Tj ET
+BT /F1 10 Tf 1 0 0 1 20 730 Tm (Lodestone Commons - fictional demonstration) Tj ET
+BT /F1 8 Tf 1 0 0 1 20 707 Tm (Resident Name) Tj ET
+BT /F1 8 Tf 1 0 0 1 168 707 Tm (Preferred Name) Tj ET
+BT /F1 8 Tf 1 0 0 1 247 707 Tm (Unit) Tj ET
+BT /F1 8 Tf 1 0 0 1 300 707 Tm (Room / Bed) Tj ET
+BT /F1 8 Tf 1 0 0 1 390 707 Tm (Admission Date) Tj ET
+BT /F1 8 Tf 1 0 0 1 500 707 Tm (Resident #) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 691 Tm (Test, Resident 01) Tj ET
+BT /F1 9 Tf 1 0 0 1 247 691 Tm (North) Tj ET
+BT /F1 9 Tf 1 0 0 1 300 691 Tm (101-A) Tj ET
+BT /F1 9 Tf 1 0 0 1 390 691 Tm (10/01/2026) Tj ET
+BT /F1 9 Tf 1 0 0 1 500 691 Tm (MG-1001) Tj ET
+BT /F1 8 Tf 1 0 0 1 20 667 Tm (Previous address) Tj ET
+BT /F1 8 Tf 1 0 0 1 235 667 Tm (Previous Phone #) Tj ET
+BT /F1 8 Tf 1 0 0 1 390 667 Tm (Legal Mailing Address) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 649 Tm (1 Fictional Lane) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 636 Tm (Example City, NY 10001) Tj ET
+BT /F1 9 Tf 1 0 0 1 235 649 Tm (\(202\) 555-0100) Tj ET
+BT /F1 9 Tf 1 0 0 1 390 649 Tm (Same as Previous Address) Tj ET
+BT /F1 8 Tf 1 0 0 1 20 612 Tm (Sex) Tj ET
+BT /F1 8 Tf 1 0 0 1 62 612 Tm (Birthdate) Tj ET
+BT /F1 8 Tf 1 0 0 1 130 612 Tm (Age) Tj ET
+BT /F1 8 Tf 1 0 0 1 170 612 Tm (Marital Status) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 595 Tm (X) Tj ET
+BT /F1 9 Tf 1 0 0 1 62 595 Tm (02/29/1948) Tj ET
+BT /F1 9 Tf 1 0 0 1 170 595 Tm (Not provided) Tj ET
+BT /F1 11 Tf 1 0 0 1 20 560 Tm (CONTACTS) Tj ET
+BT /F1 8 Tf 1 0 0 1 58 540 Tm (Name) Tj ET
+BT /F1 8 Tf 1 0 0 1 159 540 Tm (Contact Type) Tj ET
+BT /F1 8 Tf 1 0 0 1 261 540 Tm (Relationship) Tj ET
+BT /F1 8 Tf 1 0 0 1 386 540 Tm (Address) Tj ET
+BT /F1 8 Tf 1 0 0 1 518 540 Tm (Phone/Email) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 517 Tm (Test Contact 01) Tj ET
+BT /F1 9 Tf 1 0 0 1 114 517 Tm (Responsible Party) Tj ET
+BT /F1 9 Tf 1 0 0 1 248 517 Tm (Daughter) Tj ET
+BT /F1 9 Tf 1 0 0 1 315 517 Tm (2 Example Avenue) Tj ET
+BT /F1 9 Tf 1 0 0 1 315 503 Tm (Example City, NY 10001) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 517 Tm (Cell: \(202\) 555-0101) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 503 Tm (Home: \(202\) 555-0102) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 489 Tm (Email:) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 475 Tm (test.contact01@example.invalid) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 425 Tm (Test Contact 02) Tj ET
+BT /F1 9 Tf 1 0 0 1 114 425 Tm (Emergency Contact) Tj ET
+BT /F1 9 Tf 1 0 0 1 248 425 Tm (Son) Tj ET
+BT /F1 9 Tf 1 0 0 1 315 425 Tm (2 Example Avenue) Tj ET
+BT /F1 9 Tf 1 0 0 1 315 411 Tm (Example City, NY 10001) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 425 Tm (Cell: \(202\) 555-0103) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 397 Tm (Email:) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 383 Tm (test.contact02@example.invalid) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 37 Tm (Fictional sample only. No real people or facility.) Tj ET
+BT /F1 9 Tf 1 0 0 1 520 17 Tm (Page 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 11 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2183 >>
+stream
+BT /F1 15 Tf 1 0 0 1 20 747 Tm (ADMISSION RECORD) Tj ET
+BT /F1 10 Tf 1 0 0 1 20 730 Tm (Lodestone Commons - fictional demonstration) Tj ET
+BT /F1 8 Tf 1 0 0 1 20 707 Tm (Resident Name) Tj ET
+BT /F1 8 Tf 1 0 0 1 168 707 Tm (Preferred Name) Tj ET
+BT /F1 8 Tf 1 0 0 1 247 707 Tm (Unit) Tj ET
+BT /F1 8 Tf 1 0 0 1 300 707 Tm (Room / Bed) Tj ET
+BT /F1 8 Tf 1 0 0 1 390 707 Tm (Admission Date) Tj ET
+BT /F1 8 Tf 1 0 0 1 500 707 Tm (Resident #) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 691 Tm (Test, Resident 02) Tj ET
+BT /F1 9 Tf 1 0 0 1 247 691 Tm (East) Tj ET
+BT /F1 9 Tf 1 0 0 1 300 691 Tm (202-B) Tj ET
+BT /F1 9 Tf 1 0 0 1 390 691 Tm (10/01/2026) Tj ET
+BT /F1 9 Tf 1 0 0 1 500 691 Tm (MG-1002) Tj ET
+BT /F1 8 Tf 1 0 0 1 20 667 Tm (Previous address) Tj ET
+BT /F1 8 Tf 1 0 0 1 235 667 Tm (Previous Phone #) Tj ET
+BT /F1 8 Tf 1 0 0 1 390 667 Tm (Legal Mailing Address) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 649 Tm (1 Fictional Lane) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 636 Tm (Example City, NY 10001) Tj ET
+BT /F1 9 Tf 1 0 0 1 235 649 Tm (\(202\) 555-0100) Tj ET
+BT /F1 9 Tf 1 0 0 1 390 649 Tm (Same as Previous Address) Tj ET
+BT /F1 8 Tf 1 0 0 1 20 612 Tm (Sex) Tj ET
+BT /F1 8 Tf 1 0 0 1 62 612 Tm (Birthdate) Tj ET
+BT /F1 8 Tf 1 0 0 1 130 612 Tm (Age) Tj ET
+BT /F1 8 Tf 1 0 0 1 170 612 Tm (Marital Status) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 595 Tm (X) Tj ET
+BT /F1 9 Tf 1 0 0 1 62 595 Tm (11/22/1954) Tj ET
+BT /F1 9 Tf 1 0 0 1 170 595 Tm (Not provided) Tj ET
+BT /F1 11 Tf 1 0 0 1 20 560 Tm (CONTACTS) Tj ET
+BT /F1 8 Tf 1 0 0 1 58 540 Tm (Name) Tj ET
+BT /F1 8 Tf 1 0 0 1 159 540 Tm (Contact Type) Tj ET
+BT /F1 8 Tf 1 0 0 1 261 540 Tm (Relationship) Tj ET
+BT /F1 8 Tf 1 0 0 1 386 540 Tm (Address) Tj ET
+BT /F1 8 Tf 1 0 0 1 518 540 Tm (Phone/Email) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 517 Tm (Test Contact 03) Tj ET
+BT /F1 9 Tf 1 0 0 1 114 517 Tm (Responsible Party) Tj ET
+BT /F1 9 Tf 1 0 0 1 248 517 Tm (Spouse) Tj ET
+BT /F1 9 Tf 1 0 0 1 315 517 Tm (2 Example Avenue) Tj ET
+BT /F1 9 Tf 1 0 0 1 315 503 Tm (Example City, NY 10001) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 503 Tm (Home: \(202\) 555-0104) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 37 Tm (Fictional sample only. No real people or facility.) Tj ET
+BT /F1 9 Tf 1 0 0 1 520 17 Tm (Page 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 11 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2300 >>
+stream
+BT /F1 15 Tf 1 0 0 1 20 747 Tm (ADMISSION RECORD) Tj ET
+BT /F1 10 Tf 1 0 0 1 20 730 Tm (Lodestone Commons - fictional demonstration) Tj ET
+BT /F1 8 Tf 1 0 0 1 20 707 Tm (Resident Name) Tj ET
+BT /F1 8 Tf 1 0 0 1 168 707 Tm (Preferred Name) Tj ET
+BT /F1 8 Tf 1 0 0 1 247 707 Tm (Unit) Tj ET
+BT /F1 8 Tf 1 0 0 1 300 707 Tm (Room / Bed) Tj ET
+BT /F1 8 Tf 1 0 0 1 390 707 Tm (Admission Date) Tj ET
+BT /F1 8 Tf 1 0 0 1 500 707 Tm (Resident #) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 691 Tm (Test, Resident 03) Tj ET
+BT /F1 9 Tf 1 0 0 1 247 691 Tm (West) Tj ET
+BT /F1 9 Tf 1 0 0 1 300 691 Tm (303-C) Tj ET
+BT /F1 9 Tf 1 0 0 1 390 691 Tm (10/01/2026) Tj ET
+BT /F1 9 Tf 1 0 0 1 500 691 Tm (MG-1003) Tj ET
+BT /F1 8 Tf 1 0 0 1 20 667 Tm (Previous address) Tj ET
+BT /F1 8 Tf 1 0 0 1 235 667 Tm (Previous Phone #) Tj ET
+BT /F1 8 Tf 1 0 0 1 390 667 Tm (Legal Mailing Address) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 649 Tm (1 Fictional Lane) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 636 Tm (Example City, NY 10001) Tj ET
+BT /F1 9 Tf 1 0 0 1 235 649 Tm (\(202\) 555-0100) Tj ET
+BT /F1 9 Tf 1 0 0 1 390 649 Tm (Same as Previous Address) Tj ET
+BT /F1 8 Tf 1 0 0 1 20 612 Tm (Sex) Tj ET
+BT /F1 8 Tf 1 0 0 1 62 612 Tm (Birthdate) Tj ET
+BT /F1 8 Tf 1 0 0 1 130 612 Tm (Age) Tj ET
+BT /F1 8 Tf 1 0 0 1 170 612 Tm (Marital Status) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 595 Tm (X) Tj ET
+BT /F1 9 Tf 1 0 0 1 62 595 Tm (12/05/1962) Tj ET
+BT /F1 9 Tf 1 0 0 1 170 595 Tm (Not provided) Tj ET
+BT /F1 11 Tf 1 0 0 1 20 560 Tm (CONTACTS) Tj ET
+BT /F1 8 Tf 1 0 0 1 58 540 Tm (Name) Tj ET
+BT /F1 8 Tf 1 0 0 1 159 540 Tm (Contact Type) Tj ET
+BT /F1 8 Tf 1 0 0 1 261 540 Tm (Relationship) Tj ET
+BT /F1 8 Tf 1 0 0 1 386 540 Tm (Address) Tj ET
+BT /F1 8 Tf 1 0 0 1 518 540 Tm (Phone/Email) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 517 Tm (Test Contact 04) Tj ET
+BT /F1 9 Tf 1 0 0 1 114 517 Tm (Responsible Party) Tj ET
+BT /F1 9 Tf 1 0 0 1 248 517 Tm (Sibling) Tj ET
+BT /F1 9 Tf 1 0 0 1 315 517 Tm (2 Example Avenue) Tj ET
+BT /F1 9 Tf 1 0 0 1 315 503 Tm (Example City, NY 10001) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 517 Tm (Cell: \(202\) 555-0105) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 489 Tm (Email:) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 475 Tm (test.contact04@example.invalid) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 37 Tm (Fictional sample only. No real people or facility.) Tj ET
+BT /F1 9 Tf 1 0 0 1 520 17 Tm (Page 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 11 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2290 >>
+stream
+BT /F1 15 Tf 1 0 0 1 20 747 Tm (ADMISSION RECORD) Tj ET
+BT /F1 10 Tf 1 0 0 1 20 730 Tm (Lodestone Commons - fictional demonstration) Tj ET
+BT /F1 8 Tf 1 0 0 1 20 707 Tm (Resident Name) Tj ET
+BT /F1 8 Tf 1 0 0 1 168 707 Tm (Preferred Name) Tj ET
+BT /F1 8 Tf 1 0 0 1 247 707 Tm (Unit) Tj ET
+BT /F1 8 Tf 1 0 0 1 300 707 Tm (Room / Bed) Tj ET
+BT /F1 8 Tf 1 0 0 1 390 707 Tm (Admission Date) Tj ET
+BT /F1 8 Tf 1 0 0 1 500 707 Tm (Resident #) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 691 Tm (Test, Resident 04) Tj ET
+BT /F1 9 Tf 1 0 0 1 247 691 Tm (North) Tj ET
+BT /F1 9 Tf 1 0 0 1 300 691 Tm (104-B) Tj ET
+BT /F1 9 Tf 1 0 0 1 390 691 Tm (10/01/2026) Tj ET
+BT /F1 9 Tf 1 0 0 1 500 691 Tm (MG-1004) Tj ET
+BT /F1 8 Tf 1 0 0 1 20 667 Tm (Previous address) Tj ET
+BT /F1 8 Tf 1 0 0 1 235 667 Tm (Previous Phone #) Tj ET
+BT /F1 8 Tf 1 0 0 1 390 667 Tm (Legal Mailing Address) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 649 Tm (291 W 231st St) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 636 Tm (Bronx, NY 10463) Tj ET
+BT /F1 9 Tf 1 0 0 1 235 649 Tm (\(202\) 555-0100) Tj ET
+BT /F1 9 Tf 1 0 0 1 390 649 Tm (Same as Previous Address) Tj ET
+BT /F1 8 Tf 1 0 0 1 20 612 Tm (Sex) Tj ET
+BT /F1 8 Tf 1 0 0 1 62 612 Tm (Birthdate) Tj ET
+BT /F1 8 Tf 1 0 0 1 130 612 Tm (Age) Tj ET
+BT /F1 8 Tf 1 0 0 1 170 612 Tm (Marital Status) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 595 Tm (X) Tj ET
+BT /F1 9 Tf 1 0 0 1 62 595 Tm (06/14/1952) Tj ET
+BT /F1 9 Tf 1 0 0 1 170 595 Tm (Not provided) Tj ET
+BT /F1 11 Tf 1 0 0 1 20 560 Tm (CONTACTS) Tj ET
+BT /F1 8 Tf 1 0 0 1 58 540 Tm (Name) Tj ET
+BT /F1 8 Tf 1 0 0 1 159 540 Tm (Contact Type) Tj ET
+BT /F1 8 Tf 1 0 0 1 261 540 Tm (Relationship) Tj ET
+BT /F1 8 Tf 1 0 0 1 386 540 Tm (Address) Tj ET
+BT /F1 8 Tf 1 0 0 1 518 540 Tm (Phone/Email) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 517 Tm (Test Contact 05) Tj ET
+BT /F1 9 Tf 1 0 0 1 114 517 Tm (Responsible Party) Tj ET
+BT /F1 9 Tf 1 0 0 1 248 517 Tm (Niece) Tj ET
+BT /F1 9 Tf 1 0 0 1 315 517 Tm (2 Example Avenue) Tj ET
+BT /F1 9 Tf 1 0 0 1 315 503 Tm (Example City, NY 10001) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 517 Tm (Cell: \(202\) 555-0106) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 489 Tm (Email:) Tj ET
+BT /F1 8 Tf 1 0 0 1 483 475 Tm (test.contact05@example.invalid) Tj ET
+BT /F1 9 Tf 1 0 0 1 20 37 Tm (Fictional sample only. No real people or facility.) Tj ET
+BT /F1 9 Tf 1 0 0 1 520 17 Tm (Page 4) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000133 00000 n 
+0000000260 00000 n 
+0000003126 00000 n 
+0000003253 00000 n 
+0000005488 00000 n 
+0000005615 00000 n 
+0000007967 00000 n 
+0000008095 00000 n 
+0000010438 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+10509
+%%EOF
