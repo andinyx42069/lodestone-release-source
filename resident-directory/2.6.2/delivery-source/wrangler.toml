@@ -1,0 +1,3 @@
+# Set an appropriate deployment name and route before deployment.
+main = "../output/index.js"
+compatibility_date = "2026-11-28"
