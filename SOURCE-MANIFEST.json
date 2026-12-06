@@ -236,29 +236,29 @@
     {
       "application": "Resident Directory",
       "version": "2.6.5",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "resident-directory/2.6.5/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.5/",
       "plainFiles": 110,
       "sourceTreeSha256": "62267ea5f0e2401caf9a2705e9e5cccb6fd76cd6a2e839c5b311672afd372bb6",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Resident Directory",
+      "version": "2.6.6",
+      "lane": "shared",
+      "sourceDirectory": "resident-directory/2.6.6/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.6/",
+      "plainFiles": 110,
+      "sourceTreeSha256": "ad284bfe6fb21a3e93c9a63a5cf7d146fc99e3e0265e05e716eaff50f3150013",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
         "public",
         "owner-private"
       ]
-    },
-    {
-      "application": "Resident Directory",
-      "version": "2.6.6",
-      "lane": "source",
-      "sourceDirectory": "resident-directory/2.6.6/",
-      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.6/",
-      "plainFiles": 110,
-      "sourceTreeSha256": "ad284bfe6fb21a3e93c9a63a5cf7d146fc99e3e0265e05e716eaff50f3150013",
-      "sourceArchivePublished": false,
-      "publicationStatus": "Prepared Missing previous address split source; paired publication pending",
-      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -297,5 +297,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-06",
-  "sourceMaintenanceScope": "Resident Directory 2.6.6 Missing previous address split source prepared; paired publication pending. Current Resident Directory 2.6.5 and all historical application, Falls, shared dependency archive and private repository source remain unchanged."
+  "sourceMaintenanceScope": "Resident Directory 2.6.6 Missing previous address split release is published and hosted-verified. Only root release-index metadata activates the new source; historical Resident Directory and Falls folders, pending PDF.js source, shared third-party archives and other applications remain unchanged."
 }
