@@ -200,29 +200,29 @@
     {
       "application": "Resident Directory",
       "version": "2.6.2",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "resident-directory/2.6.2/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.2/",
       "plainFiles": 109,
       "sourceTreeSha256": "6b91cd8b6ec633bc1ce89d8862cd1e0070306254fb826594c7460dfa9d35cf1a",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Resident Directory",
+      "version": "2.6.3",
+      "lane": "shared",
+      "sourceDirectory": "resident-directory/2.6.3/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.3/",
+      "plainFiles": 109,
+      "sourceTreeSha256": "3901086d5d3150e3d707e5bb11310f94864cb430a581d70301c08da859e9a026",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
         "public",
         "owner-private"
       ]
-    },
-    {
-      "application": "Resident Directory",
-      "version": "2.6.3",
-      "lane": "source",
-      "sourceDirectory": "resident-directory/2.6.3/",
-      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.3/",
-      "plainFiles": 109,
-      "sourceTreeSha256": "3901086d5d3150e3d707e5bb11310f94864cb430a581d70301c08da859e9a026",
-      "sourceArchivePublished": false,
-      "publicationStatus": "Prepared Report instruction wording source; paired publication pending",
-      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -261,5 +261,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-06",
-  "sourceMaintenanceScope": "Resident Directory 2.6.3 Report instruction wording source prepared; paired publication pending. Current Resident Directory 2.6.2 and all historical application, Falls, shared dependency archive and private repository source remain unchanged."
+  "sourceMaintenanceScope": "Resident Directory 2.6.3 Report instruction wording release is published and hosted-verified. Only root release-index metadata activates the new source; historical Resident Directory and Falls folders, pending PDF.js source, shared third-party archives and other applications remain unchanged."
 }
