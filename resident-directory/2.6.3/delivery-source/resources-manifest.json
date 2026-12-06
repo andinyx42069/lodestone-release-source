@@ -1,0 +1,54 @@
+{
+  "files": [
+    {
+      "file": "resident-directory-getting-started.mp4",
+      "bytes": 11899439,
+      "sha256": "efdef903668e09c3eaeca1ae93cb957f566aa9099459debe5e37743d9b982698"
+    },
+    {
+      "file": "resident-directory-getting-started.vtt",
+      "bytes": 1874,
+      "sha256": "a85463207a3a21d840ab52a42f4ad6f11023fe028cef44bdddb1560eae57ad7c"
+    },
+    {
+      "file": "resident-directory-contacts.mp4",
+      "bytes": 8771229,
+      "sha256": "d7ffcd069192e7f463b34d5a1fb580239123db77384193032d930d07b80b3d3d"
+    },
+    {
+      "file": "resident-directory-contacts.vtt",
+      "bytes": 1204,
+      "sha256": "aae70216cb19d4cf9207a3096f8ae52febf2251c3970b5b693f1df7891dabde8"
+    },
+    {
+      "file": "resident-directory-reporting.mp4",
+      "bytes": 14377717,
+      "sha256": "84e9d093873d266d80d4025aa8157b13111869b320f0c169c77171e134ff2bf7"
+    },
+    {
+      "file": "resident-directory-reporting.vtt",
+      "bytes": 2003,
+      "sha256": "a7e347bdb0ac6544e90c1159ab18252a544729242106e69eab5f3ffb3bdb7063"
+    }
+  ],
+  "videos": [
+    {
+      "number": "01",
+      "title": "Getting Started",
+      "length": "1:18",
+      "stem": "resident-directory-getting-started"
+    },
+    {
+      "number": "02",
+      "title": "Contacts and Emails",
+      "length": "0:59",
+      "stem": "resident-directory-contacts"
+    },
+    {
+      "number": "03",
+      "title": "Reporting",
+      "length": "1:17",
+      "stem": "resident-directory-reporting"
+    }
+  ]
+}
