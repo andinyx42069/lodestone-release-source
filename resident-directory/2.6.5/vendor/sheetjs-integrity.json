@@ -1,0 +1,27 @@
+{
+  "version": "0.20.3",
+  "license": "Apache-2.0",
+  "source": "https://git.sheetjs.com/SheetJS/sheetjs",
+  "distribution": {
+    "archive": "xlsx-0.20.3.tgz",
+    "bytes": 2409319,
+    "sha256": "8dc73fc3b00203e72d176e85b50938627c7b086e607c682e8d3c22c02bb99fe8",
+    "preferredSourceUrl": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/main/falls/third-party-source/xlsx-0.20.3.tgz",
+    "runtimePackagePath": "package/dist/xlsx.full.min.js",
+    "licensePackagePath": "package/LICENSE"
+  },
+  "files": {
+    "xlsx.full.min.js": {
+      "bytes": 951904,
+      "sha256": "cc015130aa8521e7f088f88898eba949ccdcbfb38df0bd129b44b7273c3a6f41"
+    },
+    "SHEETJS-LICENSE.txt": {
+      "bytes": 11355,
+      "sha256": "4d2a38ac35cda06a555c84074a819d413339cd3691b822cae50f8f322fe01f64"
+    },
+    "SHEETJS-NOTICE.txt": {
+      "bytes": 356,
+      "sha256": "b3601f3c982d1bde813f1e3f7683ee377fed89a89bc75a6e92b3ffb52b0938b6"
+    }
+  }
+}
