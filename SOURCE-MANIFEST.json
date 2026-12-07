@@ -137,11 +137,23 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-06-verification-name",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-12-06-verification-name/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-verification-name/",
       "plainFiles": 184,
       "sourceTreeSha256": "c7ea2827ed40eecb363755befc612fc602ec0134b82f9b32a4929023da3606ef",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-06-four-page-layout",
+      "lane": "shared",
+      "sourceDirectory": "falls/2026-12-06-four-page-layout/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-four-page-layout/",
+      "plainFiles": 188,
+      "sourceTreeSha256": "c18cb7fe7fe6dfaaf4407a38fe1d2c911d8994b9f5441e0be2bcc2c13ba8934e",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
@@ -345,5 +357,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-06",
-  "sourceMaintenanceScope": "Add corresponding source for the PCC compatibility corrections. Historical snapshots and third-party source remain unchanged."
+  "sourceMaintenanceScope": "Four-page layout release is published and hosted-verified on public live and owner-private dev. Historical snapshots, other apps and third-party source remain unchanged."
 }
