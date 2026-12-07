@@ -355,6 +355,30 @@
         "public",
         "owner-private"
       ]
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-07",
+      "lane": "source",
+      "sourceDirectory": "falls/2026-12-07/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-07/",
+      "plainFiles": 193,
+      "sourceTreeSha256": "97bf13dd382ca27b96899f3eb866f514191d72d7471347641970c439bec0adeb",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Prepared desktop banner and scrolling strip source; paired publication pending",
+      "audiences": []
+    },
+    {
+      "application": "Resident Directory",
+      "version": "2.6.11",
+      "lane": "source",
+      "sourceDirectory": "resident-directory/2.6.11/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.11/",
+      "plainFiles": 114,
+      "sourceTreeSha256": "239dc3957d1aad916dc8478e6ecc900838d00527578d20ed2a110775ad5ffcae",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Prepared desktop banner and scrolling strip source; paired publication pending",
+      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -393,5 +417,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-07",
-  "sourceMaintenanceScope": "Moved-card headings, approved utility/QAPI wording and the approved narrow PCC metadata/footer and lossless legacy unit/room repair are published and hosted-verified on public live and owner-private dev. Matching source documentation, additive regressions and the exact two composite-runner budget expressions are included; all 174 case tuples, historical source payloads and concurrent source additions are preserved."
+  "sourceMaintenanceScope": "Add scoped desktop112px banners and scrolling illustrated strips for Falls and Resident Directory; phones, print, application logic, reports, media and all older immutable snapshots remain unchanged."
 }

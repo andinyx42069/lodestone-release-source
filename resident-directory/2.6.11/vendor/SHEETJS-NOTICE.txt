@@ -1,0 +1,9 @@
+SheetJS Community Edition | Apache-2.0 | 0.20.3
+
+Copyright (C) 2012-present SheetJS LLC
+xlsx.js, ssf.js, cfb.js: (C) 2013-present SheetJS
+crc32.js: (C) 2014-present SheetJS
+
+Includes codepage tables 1.15.0, CFB 1.2.2 and CRC32 1.2.0. Exact embedded full browser library matches official 0.20.3 package.
+
+https://cdn.sheetjs.com/xlsx-0.20.3/package/LICENSE
