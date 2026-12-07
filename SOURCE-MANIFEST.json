@@ -305,17 +305,14 @@
     {
       "application": "Resident Directory",
       "version": "2.6.9",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "resident-directory/2.6.9/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.9/",
       "plainFiles": 112,
       "sourceTreeSha256": "070ddd10a95b822069795669d361ed5599222143b2cc2837f92d0cdf7fd1934f",
       "sourceArchivePublished": false,
-      "publicationStatus": "Published on public live and owner-private dev",
-      "audiences": [
-        "public",
-        "owner-private"
-      ]
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
     },
     {
       "application": "Falls Management System",
@@ -335,14 +332,17 @@
     {
       "application": "Resident Directory",
       "version": "2.6.10",
-      "lane": "source",
+      "lane": "shared",
       "sourceDirectory": "resident-directory/2.6.10/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.10/",
       "plainFiles": 113,
       "sourceTreeSha256": "6e01bbca84a7474663656489bbd492ddcfe88fd0c1cf9a75f93d75441e1b8bc8",
       "sourceArchivePublished": false,
-      "publicationStatus": "Prepared county wording and hidden-label correction; publication pending",
-      "audiences": []
+      "publicationStatus": "Published on public live and owner-private dev",
+      "audiences": [
+        "public",
+        "owner-private"
+      ]
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -381,5 +381,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-07",
-  "sourceMaintenanceScope": "Add the scoped Resident Directory county wording and screen-reader missing-label correction. All older immutable source snapshots remain unchanged."
+  "sourceMaintenanceScope": "Resident Directory 2.6.10 county wording and hidden missing-value labels are published and hosted-verified. County matching, CSS, parser, workbook contents apart from the county wording, media and all older immutable snapshots remain unchanged."
 }
