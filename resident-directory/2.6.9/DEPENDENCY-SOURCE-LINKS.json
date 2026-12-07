@@ -1,0 +1,21 @@
+{
+  "scope": "The editable Resident Directory, builders, tests, bundled runtime and notices are versioned plain files on GitHub. This exact unchanged SheetJS preferred-source package is shared with Falls and retains its existing public reference and checksum.",
+  "sourceFolder": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.9/",
+  "unchangedDependencySources": [
+    {
+      "path": "upstream/xlsx-0.20.3.tgz",
+      "bytes": 2409319,
+      "sha256": "8dc73fc3b00203e72d176e85b50938627c7b086e607c682e8d3c22c02bb99fe8",
+      "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/main/falls/third-party-source/xlsx-0.20.3.tgz",
+      "preferredSourceFiles": [
+        "package/xlsx.js",
+        "package/xlsx.mjs",
+        "package/dist/cpexcel.full.mjs",
+        "package/LICENSE",
+        "package/package.json"
+      ]
+    }
+  ],
+  "networkNeededForAppBuild": false,
+  "networkNeededToObtainExternalPreferredDependencySources": true
+}
