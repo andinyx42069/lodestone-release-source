@@ -149,17 +149,14 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-06-four-page-layout",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-12-06-four-page-layout/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-four-page-layout/",
       "plainFiles": 188,
       "sourceTreeSha256": "c18cb7fe7fe6dfaaf4407a38fe1d2c911d8994b9f5441e0be2bcc2c13ba8934e",
       "sourceArchivePublished": false,
-      "publicationStatus": "Published on public live and owner-private dev",
-      "audiences": [
-        "public",
-        "owner-private"
-      ]
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
     },
     {
       "application": "Resident Directory",
@@ -296,11 +293,23 @@
     {
       "application": "Resident Directory",
       "version": "2.6.8",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "resident-directory/2.6.8/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.8/",
       "plainFiles": 110,
       "sourceTreeSha256": "667ef51d4a2827215bb8ec826b691179e02a9625805aac80caf01b6020771f55",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Resident Directory",
+      "version": "2.6.9",
+      "lane": "shared",
+      "sourceDirectory": "resident-directory/2.6.9/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.9/",
+      "plainFiles": 112,
+      "sourceTreeSha256": "070ddd10a95b822069795669d361ed5599222143b2cc2837f92d0cdf7fd1934f",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
@@ -309,28 +318,19 @@
       ]
     },
     {
-      "application": "Resident Directory",
-      "version": "2.6.9",
-      "lane": "source",
-      "sourceDirectory": "resident-directory/2.6.9/",
-      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.9/",
-      "plainFiles": 112,
-      "sourceTreeSha256": "070ddd10a95b822069795669d361ed5599222143b2cc2837f92d0cdf7fd1934f",
-      "sourceArchivePublished": false,
-      "publicationStatus": "Prepared PCC compatibility correction; application publication pending",
-      "audiences": []
-    },
-    {
       "application": "Falls Management System",
       "version": "2026-12-06-pcc-compatibility",
-      "lane": "source",
+      "lane": "shared",
       "sourceDirectory": "falls/2026-12-06-pcc-compatibility/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-pcc-compatibility/",
       "plainFiles": 193,
       "sourceTreeSha256": "0abc08d7c1117a66dbc448d16d19faa4ba29d765ec40955175beb45a44ddb436",
       "sourceArchivePublished": false,
-      "publicationStatus": "Prepared PCC compatibility correction; application publication pending",
-      "audiences": []
+      "publicationStatus": "Published on public live and owner-private dev",
+      "audiences": [
+        "public",
+        "owner-private"
+      ]
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -369,5 +369,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-06",
-  "sourceMaintenanceScope": "Add corresponding source for the PCC compatibility corrections. Historical snapshots and third-party source remain unchanged."
+  "sourceMaintenanceScope": "Published and hosted-verified opaque-identifier and import-completeness corrections for Falls and Resident Directory. Concurrent four-page layout and all older immutable source snapshots are preserved."
 }

@@ -16,7 +16,7 @@ Editable corresponding source is published in one folder per app version, with b
 | Falls Management System | 2026-12-04-open-items-building | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-04-open-items-building/) |
 | Falls Management System | 2026-12-04-resources-batch2 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-04-resources-batch2/) |
 | Falls Management System | 2026-12-06-verification-name | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-verification-name/) |
-| Falls Management System | 2026-12-06-four-page-layout | Published on public live and owner-private dev | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-four-page-layout/) |
+| Falls Management System | 2026-12-06-four-page-layout | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-four-page-layout/) |
 | Resident Directory | 2.5.1 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.1/) |
 | Resident Directory | 2.5.2 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.2/) |
 | Resident Directory | 2.5.3 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.5.3/) |
@@ -28,9 +28,9 @@ Editable corresponding source is published in one folder per app version, with b
 | Resident Directory | 2.6.5 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.5/) |
 | Resident Directory | 2.6.6 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.6/) |
 | Resident Directory | 2.6.7 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.7/) |
-| Resident Directory | 2.6.8 | Published on public live and owner-private dev | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.8/) |
-| Resident Directory | 2.6.9 | Prepared PCC compatibility correction; application publication pending | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.9/) |
-| Falls Management System | 2026-12-06-pcc-compatibility | Prepared PCC compatibility correction; application publication pending | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-pcc-compatibility/) |
+| Resident Directory | 2.6.8 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.8/) |
+| Resident Directory | 2.6.9 | Published on public live and owner-private dev | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.9/) |
+| Falls Management System | 2026-12-06-pcc-compatibility | Published on public live and owner-private dev | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-pcc-compatibility/) |
 
 The current source folders reproduce both public live and owner-private dev delivery using the documented audience flags. Both public live apps and their owner-private dev copies are published and hosted-verified. Source ZIP files are absent from main. Offline app downloads remain available. Earlier clean source snapshots remain reachable. The exact preferred third-party archives and checksums are published on main under `falls/third-party-source/`.
 
