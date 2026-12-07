@@ -317,11 +317,23 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-06-pcc-compatibility",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-12-06-pcc-compatibility/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-pcc-compatibility/",
       "plainFiles": 193,
       "sourceTreeSha256": "0abc08d7c1117a66dbc448d16d19faa4ba29d765ec40955175beb45a44ddb436",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-06-moved-card-headings",
+      "lane": "shared",
+      "sourceDirectory": "falls/2026-12-06-moved-card-headings/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-moved-card-headings/",
+      "plainFiles": 193,
+      "sourceTreeSha256": "ede5aabebb1b445fa8708d0ce7e3bcbd77f6953ed6efeeddab454b15611b3a6f",
       "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
@@ -348,7 +360,7 @@
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
   "license": "AGPL-3.0-or-later; bundled components retain their licenses",
   "historicalSourceZipFilesOnMain": false,
-  "lastPromotionDate": "2026-12-06",
+  "lastPromotionDate": "2026-12-07",
   "preferredThirdPartySource": {
     "directory": "falls/third-party-source/",
     "manifest": "falls/third-party-source/SOURCE-MANIFEST.json",
@@ -381,5 +393,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-07",
-  "sourceMaintenanceScope": "Resident Directory 2.6.10 county wording and hidden missing-value labels are published and hosted-verified. County matching, CSS, parser, workbook contents apart from the county wording, media and all older immutable snapshots remain unchanged."
+  "sourceMaintenanceScope": "Moved-card headings, approved utility/QAPI wording and the approved narrow PCC metadata/footer and lossless legacy unit/room repair are published and hosted-verified on public live and owner-private dev. Matching source documentation, additive regressions and the exact two composite-runner budget expressions are included; all 174 case tuples, historical source payloads and concurrent source additions are preserved."
 }
