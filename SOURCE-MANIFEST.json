@@ -319,6 +319,18 @@
       "sourceArchivePublished": false,
       "publicationStatus": "Prepared PCC compatibility correction; application publication pending",
       "audiences": []
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-06-pcc-compatibility",
+      "lane": "source",
+      "sourceDirectory": "falls/2026-12-06-pcc-compatibility/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-pcc-compatibility/",
+      "plainFiles": 193,
+      "sourceTreeSha256": "0abc08d7c1117a66dbc448d16d19faa4ba29d765ec40955175beb45a44ddb436",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Prepared PCC compatibility correction; application publication pending",
+      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -357,5 +369,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-06",
-  "sourceMaintenanceScope": "Four-page layout release is published and hosted-verified on public live and owner-private dev. Historical snapshots, other apps and third-party source remain unchanged."
+  "sourceMaintenanceScope": "Add corresponding source for the PCC compatibility corrections. Historical snapshots and third-party source remain unchanged."
 }
