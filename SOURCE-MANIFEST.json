@@ -404,17 +404,14 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-08-audit-trail-dates",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-12-08-audit-trail-dates/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-08-audit-trail-dates/",
       "plainFiles": 194,
       "sourceTreeSha256": "f41519693b1c86abd73662d433ccd17aaaa204f43419d7383fa90af3b855fe74",
       "sourceArchivePublished": false,
-      "publicationStatus": "Published on public live and owner-private dev",
-      "audiences": [
-        "public",
-        "owner-private"
-      ],
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": [],
       "publication": {
         "snapshotSourceCommit": "1c70844191b6dc9b65fda01363508c8ce55295da",
         "verifiedDate": "2026-12-08",
@@ -439,14 +436,39 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-08-video-refresh",
-      "lane": "source",
+      "lane": "shared",
       "sourceDirectory": "falls/2026-12-08-video-refresh/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-08-video-refresh/",
       "plainFiles": 194,
       "sourceTreeSha256": "d11ca0fee22279e6428a09e1361ebe318bc61282079dc4b8288afae6e3495b94",
       "sourceArchivePublished": false,
-      "publicationStatus": "Source prepared; app deployment unchanged",
-      "audiences": []
+      "publicationStatus": "Published on public live and owner-private dev",
+      "audiences": [
+        "public",
+        "owner-private"
+      ],
+      "publication": {
+        "snapshotSourceCommit": "cc3a0e95e868c070661e4ce8737d4fa661bdf3a8",
+        "verifiedDate": "2026-12-08",
+        "approvedMp4Sha256": "d12efb8bfe4d3836207689f7bff18d372822be1ac22399bab681b0a74496b475",
+        "unchangedCaptionSha256": "fb6cc75098a9918a11568ecc9ccc0f5d8dda566c0a2e941c74be5855b57461d8",
+        "live": {
+          "audience": "public",
+          "siteVersion": 50,
+          "nativeSourceCommit": "7c97427162efaca512e06ff15b0486e4520ed695",
+          "deploymentId": "appgdep_6b183f726d508191af52cef5b26081c6",
+          "status": "succeeded",
+          "url": "https://falls.lodestoneclinicalsystems.com"
+        },
+        "dev": {
+          "audience": "owner-private",
+          "siteVersion": 101,
+          "nativeSourceCommit": "d2385e452f05ee91c72437cc00ac857a9c462f9d",
+          "deploymentId": "appgdep_6b183f5d8f08819185dd570181a1b227",
+          "status": "succeeded",
+          "url": "https://dev.falls.lodestoneclinicalsystems.com"
+        }
+      }
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -485,5 +507,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-08",
-  "sourceMaintenanceScope": "The user-approved Adding Interventions MP4 replacement source is prepared for paired public live and owner-private dev publication. Existing published app pointers remain unchanged until delivery is verified."
+  "sourceMaintenanceScope": "The exact user-approved Adding Interventions MP4 and matching content-hash URL are published and hosted-verified on public live Site50 and owner-private dev Site101. The unchanged captions remain aligned. All other media, player and caption capabilities, layout, saved data, clinical behavior, parser and tests are preserved."
 }
