@@ -1,0 +1,30 @@
+{
+  "scope": "The editable app, builder, tests, bundled runtime and notices are versioned plain files on GitHub. These three unchanged third-party preferred-source distributions retain their exact public references and checksums.",
+  "sourceFolder": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-08-video-refresh",
+  "unchangedDependencySources": [
+    {
+      "path": "upstream/pdfjs-6.4.299-preferred-source.tar.gz",
+      "bytes": 7575348,
+      "sha256": "b46270cfa2fb60429c0dc12396984a882ccb7e7df24486faa421474c992bbd83",
+      "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/main/falls/third-party-source/pdfjs-6.4.299-preferred-source.tar.gz"
+    },
+    {
+      "path": "upstream/xlsx-0.20.3.tgz",
+      "bytes": 2409319,
+      "sha256": "8dc73fc3b00203e72d176e85b50938627c7b086e607c682e8d3c22c02bb99fe8",
+      "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/main/falls/third-party-source/xlsx-0.20.3.tgz"
+    },
+    {
+      "path": "upstream/core-js-3.50.0-source.tar.gz",
+      "bytes": 1301334,
+      "sha256": "3731d200fc9fc633f7280f87468128eeefcb3764ee86abcfe48c54cf49410806",
+      "url": "https://raw.githubusercontent.com/andinyx42069/lodestone-release-source/main/falls/third-party-source/core-js-3.50.0-source.tar.gz"
+    }
+  ],
+  "publicBaselineCompleteSource": {
+    "status": "retired",
+    "reason": "Historical website source archives were removed. Current corresponding source is published as versioned plain files on GitHub."
+  },
+  "networkNeededForAppBuild": false,
+  "networkNeededToObtainExternalPreferredDependencySources": true
+}

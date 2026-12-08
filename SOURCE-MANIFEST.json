@@ -435,6 +435,18 @@
           "url": "https://dev.falls.lodestoneclinicalsystems.com"
         }
       }
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-08-video-refresh",
+      "lane": "source",
+      "sourceDirectory": "falls/2026-12-08-video-refresh/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-08-video-refresh/",
+      "plainFiles": 194,
+      "sourceTreeSha256": "d11ca0fee22279e6428a09e1361ebe318bc61282079dc4b8288afae6e3495b94",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Source prepared; app deployment unchanged",
+      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -473,5 +485,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-08",
-  "sourceMaintenanceScope": "Falls audit trail dates now use the existing readable formats in incident History and the Excel Activity log, including calendar-only Report run fallbacks. Public live Site49 and owner-private dev Site100 are published and hosted-verified. Saved data, entry selection and sorting, other wording, layout, clinical and parser behavior, and training media remain unchanged."
+  "sourceMaintenanceScope": "The user-approved Adding Interventions MP4 replacement source is prepared for paired public live and owner-private dev publication. Existing published app pointers remain unchanged until delivery is verified."
 }

@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "file": "falls-getting-started.mp4",
+      "path": "/resources/falls-getting-started.mp4",
+      "bytes": 15582271,
+      "sha256": "4eeb44147dc25082132df889a74cb01ba06092152fddcdf16a5b5c3d6dd0d658",
+      "type": "video/mp4"
+    },
+    {
+      "file": "falls-getting-started.vtt",
+      "path": "/resources/falls-getting-started.vtt",
+      "bytes": 2661,
+      "sha256": "d7807e8cfdcf29029f1fe82f27a48c84381e6967a181f44e09912f89f28b0a7b",
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "file": "falls-coming-back.mp4",
+      "path": "/resources/falls-coming-back.mp4",
+      "bytes": 11979682,
+      "sha256": "5b6a89023c30fbfa209d97939202851fb44d4084d4cfb00bd2b0793c4282ab1d",
+      "type": "video/mp4"
+    },
+    {
+      "file": "falls-coming-back.vtt",
+      "path": "/resources/falls-coming-back.vtt",
+      "bytes": 2267,
+      "sha256": "3a2d4f0fc26112f40f104ec3f5ff11a2a99758a22fa86995ccbec504594ad308",
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "file": "falls-backups.mp4",
+      "path": "/resources/falls-backups.mp4",
+      "bytes": 8678587,
+      "sha256": "8f48a39d8efc355698d59f310c828c741b91896b3ddc46ead01a2414cebe500c",
+      "type": "video/mp4"
+    },
+    {
+      "file": "falls-backups.vtt",
+      "path": "/resources/falls-backups.vtt",
+      "bytes": 1354,
+      "sha256": "81342fe7df06a4ddb4e731678eaf28e0ac7d4ba881e0f1c34a1633f77f2ca824",
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "file": "falls-setting-up.mp4",
+      "path": "/resources/falls-setting-up.mp4",
+      "bytes": 20444774,
+      "sha256": "447394ac5ed249cfa0908894ced29900585e31e0f639109e2f31a93b3b35aa2f",
+      "type": "video/mp4"
+    },
+    {
+      "file": "falls-setting-up.vtt",
+      "path": "/resources/falls-setting-up.vtt",
+      "bytes": 5824,
+      "sha256": "b63e409bbca87fd0689b4a9bcf45985a585a091f933e6da08804dc3a9d4ce8ad",
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "file": "falls-setting-up-follow-up.mp4",
+      "path": "/resources/falls-setting-up-follow-up.mp4",
+      "bytes": 14648453,
+      "sha256": "6cbee00b0bb65a9e17fd469bf1a36d42ea4fe617c5f3a5dc0b4508d56730526e",
+      "type": "video/mp4"
+    },
+    {
+      "file": "falls-setting-up-follow-up.vtt",
+      "path": "/resources/falls-setting-up-follow-up.vtt",
+      "bytes": 4928,
+      "sha256": "8cde0eb787f9ae3943c9e52e4d08dc0d40483d4490b0b131e5a8ac85c11f825b",
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "file": "falls-adding-interventions.mp4",
+      "path": "/resources/falls-adding-interventions.mp4",
+      "bytes": 7810936,
+      "sha256": "d12efb8bfe4d3836207689f7bff18d372822be1ac22399bab681b0a74496b475",
+      "type": "video/mp4"
+    },
+    {
+      "file": "falls-adding-interventions.vtt",
+      "path": "/resources/falls-adding-interventions.vtt",
+      "bytes": 1526,
+      "sha256": "fb6cc75098a9918a11568ecc9ccc0f5d8dda566c0a2e941c74be5855b57461d8",
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "file": "falls-follow-up.mp4",
+      "path": "/resources/falls-follow-up.mp4",
+      "bytes": 18247798,
+      "sha256": "cbe7e3d9cae8f2fcae841aae97d4523604b3b6cbe41ffdf089a7cccb04860934",
+      "type": "video/mp4"
+    },
+    {
+      "file": "falls-follow-up.vtt",
+      "path": "/resources/falls-follow-up.vtt",
+      "bytes": 4968,
+      "sha256": "9935529d04ceaf5125bd8a6075fa13e57581e1237dfb52c3d067e28c1ea27be5",
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "file": "falls-reviewing-a-resident.mp4",
+      "path": "/resources/falls-reviewing-a-resident.mp4",
+      "bytes": 12515588,
+      "sha256": "b3f93003f9b190510e9a057f7988b6578fcdd7317c05bf042921183d11e8d68c",
+      "type": "video/mp4"
+    },
+    {
+      "file": "falls-reviewing-a-resident.vtt",
+      "path": "/resources/falls-reviewing-a-resident.vtt",
+      "bytes": 2470,
+      "sha256": "71790d0ed546c51f7d936c0401f542e2a349c20ffbfdf22ac3ad118b17fbb9f8",
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "file": "falls-spotting-patterns.mp4",
+      "path": "/resources/falls-spotting-patterns.mp4",
+      "bytes": 14884060,
+      "sha256": "e0a2f1baf6841bb3faab26ca8f48e45a1b93cd11be40dae607be5ae32d0296d0",
+      "type": "video/mp4"
+    },
+    {
+      "file": "falls-spotting-patterns.vtt",
+      "path": "/resources/falls-spotting-patterns.vtt",
+      "bytes": 2871,
+      "sha256": "c9b96dceac35febd6780ed342d865491b0d6a7a8f1389c9ef54fde0118679d10",
+      "type": "text/vtt; charset=utf-8"
+    },
+    {
+      "file": "falls-qapi.mp4",
+      "path": "/resources/falls-qapi.mp4",
+      "bytes": 10257895,
+      "sha256": "3be12afebbe6c359f37b3fe2288cf64f9151e45f07f8353ea0f6b7cf8e38d414",
+      "type": "video/mp4"
+    },
+    {
+      "file": "falls-qapi.vtt",
+      "path": "/resources/falls-qapi.vtt",
+      "bytes": 2002,
+      "sha256": "e72275272e28ced73732071dc415513fea9146a2789b5f0610f45e2a8ed2060d",
+      "type": "text/vtt; charset=utf-8"
+    }
+  ]
+}
