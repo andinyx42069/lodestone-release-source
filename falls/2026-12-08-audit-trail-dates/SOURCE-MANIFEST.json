@@ -350,8 +350,8 @@
       "sha256": "12edc0cb1a2bc2e2cf40a07ffc073aebc6bb3f6d4c9c514cf9a4addbae6a6da2"
     },
     "test/four-page-layout.cjs": {
-      "bytes": 19057,
-      "sha256": "eddf7a685de64aba9a0c9b789f5b8e157b214b01aff0d0eaf902ec3952806995"
+      "bytes": 22114,
+      "sha256": "782f0ed9da41b6509369debd3f654c28dd0d46d10c744ddc42f6cbb16d2082a6"
     },
     "test/history-practice.cjs": {
       "bytes": 14316,

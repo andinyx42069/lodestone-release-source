@@ -30,6 +30,70 @@ function originalWords(value) {
 function sameAllowed(actual, expected, label) {
   assert.equal(originalWords(JSON.stringify(actual)), JSON.stringify(expected), label);
 }
+// Keep the prior fixture immutable. These independent exact Activity log cells
+// are the approved display-date change; shorter text naturally wraps in four
+// existing rows. Every other XML byte is compared with the original baseline.
+const approvedAuditDateCells = [
+  [
+    "F58",
+    "Test, Resident 14 · 2026-11-10T18:50:00 · Family to bring familiar items. · added",
+    "Test, Resident 14 · 11/10/26 6:50 PM · Family to bring familiar items. · added"
+  ],
+  [
+    "F59",
+    "Test, Resident 14 · 2026-11-10T18:50:00 · Evening 1:1 with CNA 1700-1900. · added",
+    "Test, Resident 14 · 11/10/26 6:50 PM · Evening 1:1 with CNA 1700-1900. · added"
+  ],
+  [
+    "F160",
+    "Test, Resident 16 · 2026-10-30T08:10:00 · Reacher provided. · added",
+    "Test, Resident 16 · 10/30/26 8:10 AM · Reacher provided. · added"
+  ],
+  [
+    "F182",
+    "Test, Resident 14 · 2026-10-27T17:55:00 · Reminder sign at bedside to use call light. · added",
+    "Test, Resident 14 · 10/27/26 5:55 PM · Reminder sign at bedside to use call light. · added"
+  ],
+  [
+    "F183",
+    "Test, Resident 14 · 2026-10-27T17:55:00 · 1:1 activity 1630-1800. · added",
+    "Test, Resident 14 · 10/27/26 5:55 PM · 1:1 activity 1630-1800. · added"
+  ],
+  [
+    "F220",
+    "Test, Resident 78 · 2026-10-25T03:05:00 · Toileting rounds every 2 hours overnight. · added",
+    "Test, Resident 78 · 10/25/26 3:05 AM · Toileting rounds every 2 hours overnight. · added"
+  ],
+  [
+    "F221",
+    "Test, Resident 78 · 2026-10-25T03:05:00 · PT to clear before walking alone. · added",
+    "Test, Resident 78 · 10/25/26 3:05 AM · PT to clear before walking alone. · added"
+  ],
+  [
+    "F269",
+    "Test, Resident 35 · 2026-10-19T10:05:00 · 1:1 activity offered 0930-1030. · added",
+    "Test, Resident 35 · 10/19/26 10:05 AM · 1:1 activity offered 0930-1030. · added"
+  ]
+];
+const approvedAuditWrapRows = [58, 59, 221, 269];
+function expectedWorkbookXml(name, expected) {
+  if (name !== 'xl/worksheets/sheet9.xml') return expected;
+  let xml = expected;
+  for (const [cell, before, after] of approvedAuditDateCells) {
+    const prefix = '<c r="' + cell + '" s="5" t="inlineStr"><is><t xml:space="preserve">';
+    const suffix = '</t></is></c>', beforeXml = prefix + before + suffix, afterXml = prefix + after + suffix;
+    assert.equal(xml.split(beforeXml).length - 1, 1, 'exact prior audit cell exists once: ' + cell);
+    assert.equal(xml.split(afterXml).length - 1, 0, 'prior fixture does not already contain migrated audit cell: ' + cell);
+    xml = xml.replace(beforeXml, afterXml);
+  }
+  for (const row of approvedAuditWrapRows) {
+    const before = '<row r="' + row + '" ht="57" customHeight="1">';
+    const after = '<row r="' + row + '" ht="44" customHeight="1">';
+    assert.equal(xml.split(before).length - 1, 1, 'exact prior wrapping row exists once: ' + row);
+    xml = xml.replace(before, after);
+  }
+  return xml;
+}
 function zipXml(bytes) {
   const b = Buffer.from(bytes), entries = {};
   let end = b.length - 22;
@@ -101,13 +165,13 @@ async function runUi(page, {width = 1333, outputDir, baseline = baselineDefault}
   if (outputDir) await download.saveAs(path.join(outputDir, 'sample-workbook.xlsx'));
   const actualXml = zipXml(bytes);
   assert.deepEqual(Object.keys(actualXml).sort(), Object.keys(baseline.workbookXml).sort(), 'workbook member set stays exact');
-  for (const name of Object.keys(baseline.workbookXml)) assert.equal(originalWords(actualXml[name]), baseline.workbookXml[name], 'actual workbook XML stays exact: ' + name);
+  for (const name of Object.keys(baseline.workbookXml)) assert.equal(originalWords(actualXml[name]), expectedWorkbookXml(name, baseline.workbookXml[name]), 'actual workbook XML stays exact outside approved activity date cells/wrapping: ' + name);
   await page.locator('#boarddownload').click(); await page.locator('#boardpdf').click();
   await page.waitForFunction(() => document.querySelector('#qapi')?.textContent.includes('Falls with major injury'));
   assert.equal(originalWords(await page.locator('#qapi').textContent()), baseline.qapi.text, 'QAPI text changes only the approved page-name words');
   assert.equal(originalWords(await page.locator('#qapi').innerHTML()), baseline.qapi.html, 'QAPI markup and all figures stay exact');
   await page.evaluate(() => window.dispatchEvent(new Event('afterprint')));
-  note('Actual downloaded workbook XML, formulas, caches and styles and the QAPI summary match the prior release except approved page words');
+  note('Actual downloaded workbook XML stays exact except approved page words, eight activity date cells and four natural wrapping heights; formulas, caches, styles and QAPI stay exact');
 
   const residentsTile = page.locator('.followup-summary [data-fms-page=residents]');
   const reviewCount = Number(await residentsTile.locator('.num').textContent());
