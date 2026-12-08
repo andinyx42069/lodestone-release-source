@@ -377,17 +377,14 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-07-video-refresh",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-12-07-video-refresh/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-07-video-refresh/",
       "plainFiles": 193,
       "sourceTreeSha256": "115cf082fb0f074eb02d0bdf4bee2aee857bc237ffb0ec5866bb48e5d1685ffe",
       "sourceArchivePublished": false,
-      "publicationStatus": "Published on public live and owner-private dev",
-      "audiences": [
-        "public",
-        "owner-private"
-      ]
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
     },
     {
       "application": "Resident Directory",
@@ -407,20 +404,43 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-08-audit-trail-dates",
-      "lane": "source",
+      "lane": "shared",
       "sourceDirectory": "falls/2026-12-08-audit-trail-dates/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-08-audit-trail-dates/",
       "plainFiles": 194,
       "sourceTreeSha256": "f41519693b1c86abd73662d433ccd17aaaa204f43419d7383fa90af3b855fe74",
       "sourceArchivePublished": false,
-      "publicationStatus": "Source prepared; app deployment unchanged",
-      "audiences": []
+      "publicationStatus": "Published on public live and owner-private dev",
+      "audiences": [
+        "public",
+        "owner-private"
+      ],
+      "publication": {
+        "snapshotSourceCommit": "1c70844191b6dc9b65fda01363508c8ce55295da",
+        "verifiedDate": "2026-12-08",
+        "live": {
+          "audience": "public",
+          "siteVersion": 49,
+          "nativeSourceCommit": "e0433731aadb5f61307dfe8ab11163b8f8ae68fe",
+          "deploymentId": "appgdep_6b181fbd9a2c81918f65a5f15056d30f",
+          "status": "succeeded",
+          "url": "https://falls.lodestoneclinicalsystems.com"
+        },
+        "dev": {
+          "audience": "owner-private",
+          "siteVersion": 100,
+          "nativeSourceCommit": "69610eb924a6717c1d7b432dca437102beb6989c",
+          "deploymentId": "appgdep_6b181fb4da048191a3a62e29894c7567",
+          "status": "succeeded",
+          "url": "https://dev.falls.lodestoneclinicalsystems.com"
+        }
+      }
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
   "license": "AGPL-3.0-or-later; bundled components retain their licenses",
   "historicalSourceZipFilesOnMain": false,
-  "lastPromotionDate": "2026-12-07",
+  "lastPromotionDate": "2026-12-08",
   "preferredThirdPartySource": {
     "directory": "falls/third-party-source/",
     "manifest": "falls/third-party-source/SOURCE-MANIFEST.json",
@@ -453,5 +473,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-08",
-  "sourceMaintenanceScope": "Falls audit trail date display source is prepared for paired public live and owner-private dev publication. Existing published app pointers remain unchanged until delivery is verified."
+  "sourceMaintenanceScope": "Falls audit trail dates now use the existing readable formats in incident History and the Excel Activity log, including calendar-only Report run fallbacks. Public live Site49 and owner-private dev Site100 are published and hosted-verified. Saved data, entry selection and sorting, other wording, layout, clinical and parser behavior, and training media remain unchanged."
 }
