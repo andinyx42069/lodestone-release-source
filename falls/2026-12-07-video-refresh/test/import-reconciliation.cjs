@@ -1,0 +1,38 @@
+const assert=require('node:assert/strict'),vm=require('node:vm'),build=require('./build-source.cjs');
+const box={STAGED_REPORTS:new WeakMap()};vm.createContext(box);
+for(const n of ['incidentTypeKey','uniqueIncidentTypes','fkey','parseReportClock','runStamp','xlsCellY','spreadsheetIncidentKey','xlsParseRows','reconcileStagedReports'])vm.runInContext(build.fn(n),box);
+const filters={dateRange:'10/01/2026 - 10/23/2026',residentStatus:'Both',incidentStatus:'Closed + In Progress',unit:'All',floor:'All'};
+const sheet=[['Lodestone Commons','Date: October 23, 2026'],['Time: 3:00 PM'],['Resident Status: Both  Unit: All  Floor: All'],['Incident Status: Closed + In Progress'],['Date Range: 10/01/2026 - 10/23/2026'],['Incident #','Incident Status','Incident Type','Resident Name','Resident ID','Incident Date/Time'],['42','Closed','Witnessed Fall','Resident 1','SYN1','10/23/2026 2:30 PM'],['43','Closed','Skin Tear','Resident 2','SYN2','10/23/2026 2:30 PM']];
+const pdf={meta:{runDate:'October 23, 2026',runTime:'3:00 PM',filters},records:[{residentId:'SYN1',incidentDateTime:'2026-10-23T14:30:00',section:'Witnessed Fall'}]};
+const pf={},xf={};box.STAGED_REPORTS.set(pf,{pdf});box.STAGED_REPORTS.set(xf,{sheet});assert.doesNotThrow(()=>box.reconcileStagedReports([pf,xf]),'different content totals are legitimate');
+sheet[6][4]='SYN3';assert.throws(()=>box.reconcileStagedReports([pf,xf]),e=>e.code==='REPORT_RECONCILIATION','same run and scope must reconcile identities, not just totals');
+pdf.meta.runTime='2:50 PM';assert.doesNotThrow(()=>box.reconcileStagedReports([pf,xf]),'different report runs cannot be blindly equated');pdf.meta.runTime='3:00 PM';pdf.meta.filters={...filters,dateRange:'All'};assert.doesNotThrow(()=>box.reconcileStagedReports([pf,xf]),'different date filters cannot be blindly equated');
+const invalid=box.xlsParseRows([...sheet,['','Closed','Witnessed Fall','Resident 3','','']]);assert.equal(invalid.meta.noKey,1);assert.equal(box.xlsParseRows(sheet.slice(0,6)).meta.validEmpty,false,'heading-only is not proven empty');
+console.log('PASS: scope/run-aware reconciliation, different report contents, matching-count identity mismatch, changed filters, skipped incident detection and unverified empty refusal.');
+const defaults={stateName:'',onTimeTargetPct:90,neuroLabel:'Neuro checks',followupLabel:'Post-fall assessment',udas:[],fallTypes:{'Witnessed Fall':'witnessed_fall'},buildings:{community:{label:'Your building',beds:0,matches:[],shifts:[{name:'Default shift',start:7}]}},careCompare:{}};
+Object.assign(box,{CONFIG:JSON.parse(JSON.stringify(defaults)),FACILITY_DEFAULTS:defaults,ORG:{loaded:null},ORG_KEYS:['stateName','onTimeTargetPct','neuroLabel','followupLabel'],FallsSecurity:{store(){},key(){return true;}},bKey:'community',fillBuildingSelect(){}});vm.runInContext(build.fn('applyFacility'),box);
+box.applyFacility({facility:{org:{neuroLabel:'Synthetic facility setting'},udas:[{name:'Synthetic assessment'}],building:{label:'Lodestone Commons',beds:20,matches:[],shifts:[{name:'Unit A shift',start:8}]},fallTypes:{'Found on floor':'fall'},careCompare:{value:1}}},'community');
+assert.equal(box.CONFIG.neuroLabel,'Synthetic facility setting');assert.equal(box.CONFIG.buildings.community.label,'Lodestone Commons');
+box.applyFacility({},'community');assert.equal(box.CONFIG.neuroLabel,defaults.neuroLabel);assert.equal(box.CONFIG.buildings.community.label,'Your building');assert.equal(box.CONFIG.buildings.community.shifts[0].name,'Default shift');assert.equal(box.CONFIG.udas.length,0);assert.equal(box.CONFIG.fallTypes['Found on floor'],undefined);assert.equal(box.CONFIG.careCompare.community,undefined);
+console.log('PASS: facility labels, shifts, assessment names, legacy maps and Care Compare settings reset when opening another file.');
+
+// Legacy grouped values must never be copied to two PDF incidents.
+for(const name of ['spreadsheetKeyParts','excelMatch'])vm.runInContext(build.fn(name),box);
+const minute='SYN1|202610231430', iso='2026-10-23T14:30:00';
+const record=(type,inc)=>({residentId:'SYN1',dateTime:iso,section:type,incidentNumber:inc||''});
+const one=record('Witnessed Fall'),two=record('Skin Tear');
+box.store={falls:[one,two],excelData:{[minute+'|42']:{inc:'42',type:'Witnessed Fall'},[minute+'|43']:{inc:'43',type:'Skin Tear'}}};
+assert.equal(box.excelMatch(one).inc,'42');assert.equal(box.excelMatch(two).inc,'43');
+box.store.falls=[one,record('Witnessed Fall')];assert.equal(box.excelMatch(one),null,'a unique Excel row is not applied to multiple matching PDFs');
+box.store.falls[0].incidentNumber='42';assert.equal(box.excelMatch(one).inc,'42','known incident number disambiguates');
+box.store={falls:[one,two],excelData:{[minute]:{inc:'42, 43',type:'Witnessed Fall'}}};assert.equal(box.excelMatch(one),null);assert.equal(box.excelMatch(two),null);
+box.store={falls:[record('Witnessed Fall')],excelData:{[minute]:{inc:'42',type:'Witnessed Fall'}}};assert.equal(box.excelMatch(box.store.falls[0]).inc,'42','unambiguous legacy files remain usable');
+console.log('PASS: reciprocal type/number matching and legacy combined-entry isolation.');
+box.store={falls:[record('Witnessed Fall','42'),record('Witnessed Fall','43')],excelData:{[minute+'|42']:{inc:'42',type:'Witnessed Fall'},[minute+'|43']:{inc:'43',type:'Witnessed Fall'}}};
+assert.equal(box.excelMatch(box.store.falls[0]).inc,'42');assert.equal(box.excelMatch(box.store.falls[1]).inc,'43');
+box.store.falls[0].incidentNumber='';assert.equal(box.excelMatch(box.store.falls[0]),null,'same-type/time candidates without a number remain unresolved');
+vm.runInContext(build.fn('mergeImport'),box);
+box.store={falls:[{...record('Witnessed Fall','42'),recordId:'synthetic-42',excelOnly:true},{...record('Witnessed Fall','43'),recordId:'synthetic-43',excelOnly:true}],audit:[]};
+const before=JSON.stringify(box.store);
+assert.throws(()=>box.mergeImport([{recordId:'synthetic-pdf',residentId:'SYN1',incidentDateTime:iso,section:'Witnessed Fall'}]),/Incident match needs review/);
+assert.equal(JSON.stringify(box.store),before,'ambiguous PDF upgrades are refused before mutating records');
