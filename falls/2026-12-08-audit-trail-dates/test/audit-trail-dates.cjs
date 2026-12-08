@@ -33,6 +33,9 @@ function modelChecks(){
   assert.equal(box.activityCalendarDate('2024-02-29'),'2/29/24');assert.equal(box.activityCalendarDate('2025-02-29'),'');
   const changes=[
     {reportRunAt:null,reportRunDate:'2026-11-14',expected:'Report run 11/14/26'},
+    {reportRunAt:null,reportRunDate:'October 29, 2026',expected:'Report run October 29, 2026'},
+    {reportRunAt:null,reportRunDate:'11/14/2026',expected:'Report run 11/14/2026'},
+    {reportRunAt:null,reportRunDate:'2026-11-14T08:00:00',expected:'Report run 11/14/26 8:00 AM'},
     {reportRunAt:'invalid',reportRunDate:'2026-11-14',expected:'Report run 11/14/26'},
     {reportRunAt:null,reportRunDate:'not a date',expected:'Report run not provided'},
     {reportRunAt:null,reportRunDate:'',expected:'Report run not provided'},
@@ -41,7 +44,7 @@ function modelChecks(){
   fall.changeHistory=changes.map((e,i)=>({...e,field:'sentToHospital',from:false,to:true,importedAt:'2026-12-08T14:0'+i+':00',source:'pdf'}));
   store.audit=[{action:'intervention_added',fallId:ID,at:'2026-12-08T15:01:00',by:'Test User',extra:shared},{action:'intervention_discontinued',fallId:ID,at:'2026-12-08T15:02:00',by:'Test User',extra:{text:TEXT,...trio}}];
   const before=JSON.stringify(store),entries=box.activityEntries(fall);
-  assert.equal(entries.length,7);assert.equal(entries[0].happened,'Intervention discontinued');
+  assert.equal(entries.length,changes.length+2);assert.equal(entries[0].happened,'Intervention discontinued');
   for(const e of changes)assert(entries.some(x=>x.details===e.expected),e.expected);
   assert(entries.every(e=>!/(?:^| · ) · | · $|^ · /.test(e.details)));
   assert.doesNotMatch(entries.map(e=>e.details).join('\n'),/\d{4}-\d{2}-\d{2}|\dT\d/);

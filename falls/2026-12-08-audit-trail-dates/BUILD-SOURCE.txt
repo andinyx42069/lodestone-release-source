@@ -8,7 +8,7 @@ https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12
 The editable application is src/Falls_Master.html. Rebuild offline with:
   python tools/build.py
   python tools/build.py --check
-Expected customer RELEASE SHA256: 7d6d14206152a21621801425272e2ee0579d4d6c64169040b96ac4dfa4d387e7
+Expected customer RELEASE SHA256: 40c5b43b725862234df891ac6261b38c946b9ed92c3899ee10e835a7c912a61c
 
 Bundled runtime, build instructions, tests and notices are included as plain source files.
 Exact references and checksums for unchanged third-party preferred source are in DEPENDENCY-SOURCE-LINKS.json.

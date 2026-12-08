@@ -3,8 +3,8 @@
   "version": "2026-12-08-audit-trail-dates",
   "license": "AGPL-3.0-or-later",
   "sourceFolder": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-08-audit-trail-dates",
-  "releaseSha256": "7d6d14206152a21621801425272e2ee0579d4d6c64169040b96ac4dfa4d387e7",
-  "masterSha256": "2a61801c7d090557086dfe70da776dfb6119289931c160aab08430e190a5fee9",
+  "releaseSha256": "40c5b43b725862234df891ac6261b38c946b9ed92c3899ee10e835a7c912a61c",
+  "masterSha256": "578b7ab65a5281d4ea49613f97bbdd242f2dcf0980468e52744c4ef3f8731161",
   "scope": "Versioned plain corresponding source. Unchanged third-party preferred sources are referenced with exact checksums.",
   "externalPreferredDependencySources": [
     "upstream/core-js-3.50.0-source.tar.gz",
@@ -19,7 +19,7 @@
     },
     "BUILD-SOURCE.txt": {
       "bytes": 1348,
-      "sha256": "aba1fe1be5aac64010012a97b3bc8aa732a78512be5e56baa81e3c97bc585864"
+      "sha256": "8674f9452245f1dedec09697b0678473775792e7b3e5c36d9448a3b052589644"
     },
     "DEPENDENCY-SOURCE-LINKS.json": {
       "bytes": 1665,
@@ -178,8 +178,8 @@
       "sha256": "234279ef4bb7ec33472dc9aab20c85e5084c58e1b24fee0a2187e178aa1bf60b"
     },
     "src/Falls_Master.html": {
-      "bytes": 7560148,
-      "sha256": "2a61801c7d090557086dfe70da776dfb6119289931c160aab08430e190a5fee9"
+      "bytes": 7560419,
+      "sha256": "578b7ab65a5281d4ea49613f97bbdd242f2dcf0980468e52744c4ef3f8731161"
     },
     "test/COMPATIBILITY.md": {
       "bytes": 1599,
@@ -218,8 +218,8 @@
       "sha256": "a465f0f70988fa8e478b84ffc234f04021abc3d2d6d6dca5bf4cceaef0f526a7"
     },
     "test/audit-trail-dates.cjs": {
-      "bytes": 12729,
-      "sha256": "9d9d4d2cb11cc8df359cab749dfa4555863af8457d9097b73c67fae8065e538e"
+      "bytes": 13023,
+      "sha256": "971319e58e6b55b567df617fa9247336f6526c63cb9bf0e29542cb9fdbd1c81e"
     },
     "test/batch-count.cjs": {
       "bytes": 6579,
