@@ -403,6 +403,18 @@
         "public",
         "owner-private"
       ]
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-08-audit-trail-dates",
+      "lane": "source",
+      "sourceDirectory": "falls/2026-12-08-audit-trail-dates/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-08-audit-trail-dates/",
+      "plainFiles": 194,
+      "sourceTreeSha256": "b2ab2301b0dd243f1bb5b05f457d491d456b6d93ac700786e8fa01d5e284fe0f",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Source prepared; app deployment unchanged",
+      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -441,5 +453,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-08",
-  "sourceMaintenanceScope": "The thirteen supplied training videos and captions, approved length labels and content-hash URLs are published and hosted-verified in Falls, Resident Directory and the Resources website. Exact authored files, 39 actual playback cases and 234 canonical media HTTP responses are verified separately from the user-approved narration. Current112px banners, player/caption setup, security capabilities, clinical logic and older immutable sources are preserved."
+  "sourceMaintenanceScope": "Falls audit trail date display source is prepared for paired public live and owner-private dev publication. Existing published app pointers remain unchanged until delivery is verified."
 }
