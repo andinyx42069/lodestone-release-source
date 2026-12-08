@@ -353,27 +353,36 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-07",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-12-07/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-07/",
       "plainFiles": 193,
       "sourceTreeSha256": "97bf13dd382ca27b96899f3eb866f514191d72d7471347641970c439bec0adeb",
       "sourceArchivePublished": false,
-      "publicationStatus": "Published on public live and owner-private dev",
-      "audiences": [
-        "public",
-        "owner-private"
-      ]
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
     },
     {
       "application": "Resident Directory",
       "version": "2.6.11",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "resident-directory/2.6.11/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.11/",
       "plainFiles": 114,
       "sourceTreeSha256": "239dc3957d1aad916dc8478e6ecc900838d00527578d20ed2a110775ad5ffcae",
       "sourceArchivePublished": false,
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": []
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-07-video-refresh",
+      "lane": "shared",
+      "sourceDirectory": "falls/2026-12-07-video-refresh/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-07-video-refresh/",
+      "plainFiles": 193,
+      "sourceTreeSha256": "115cf082fb0f074eb02d0bdf4bee2aee857bc237ffb0ec5866bb48e5d1685ffe",
+      "sourceArchivePublished": false,
       "publicationStatus": "Published on public live and owner-private dev",
       "audiences": [
         "public",
@@ -381,28 +390,19 @@
       ]
     },
     {
-      "application": "Falls Management System",
-      "version": "2026-12-07-video-refresh",
-      "lane": "source",
-      "sourceDirectory": "falls/2026-12-07-video-refresh/",
-      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-07-video-refresh/",
-      "plainFiles": 193,
-      "sourceTreeSha256": "115cf082fb0f074eb02d0bdf4bee2aee857bc237ffb0ec5866bb48e5d1685ffe",
-      "sourceArchivePublished": false,
-      "publicationStatus": "Prepared supplied video refresh; paired publication pending",
-      "audiences": []
-    },
-    {
       "application": "Resident Directory",
       "version": "2.6.12",
-      "lane": "source",
+      "lane": "shared",
       "sourceDirectory": "resident-directory/2.6.12/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/resident-directory/2.6.12/",
       "plainFiles": 114,
       "sourceTreeSha256": "7f75e71315b3bf8c619c7cd3fabf8fad1e047e6202f376536615e458edc386ab",
       "sourceArchivePublished": false,
-      "publicationStatus": "Prepared supplied video refresh; paired publication pending",
-      "audiences": []
+      "publicationStatus": "Published on public live and owner-private dev",
+      "audiences": [
+        "public",
+        "owner-private"
+      ]
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -440,6 +440,6 @@
     ]
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
-  "lastSourceMaintenanceDate": "2026-12-07",
-  "sourceMaintenanceScope": "Replace the supplied thirteen training videos and captions, approved length labels and content-hash URLs in Falls and Resident Directory. Preserve current112px banners, clinical logic, player and captions setup, security capabilities, libraries and every older immutable source snapshot. Narration spots approved explicitly by the user; technical playback and byte verification are recorded separately."
+  "lastSourceMaintenanceDate": "2026-12-08",
+  "sourceMaintenanceScope": "The thirteen supplied training videos and captions, approved length labels and content-hash URLs are published and hosted-verified in Falls, Resident Directory and the Resources website. Exact authored files, 39 actual playback cases and 234 canonical media HTTP responses are verified separately from the user-approved narration. Current112px banners, player/caption setup, security capabilities, clinical logic and older immutable sources are preserved."
 }
