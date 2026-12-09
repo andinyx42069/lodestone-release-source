@@ -1,0 +1,28 @@
+{
+  "name": "@lodestone-reports/pdf-reader",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "browser": "./dist/browser.js",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test:behavior:real": "node test/validate-real-behavior.mjs",
+    "test:private:behavior:integration": "node test/run-behavior-location.mjs && node test/run-private-behavior-suite.mjs",
+    "test:behavior:integration": "node ../report-engine/test/run-behavior-v1-pdf.mjs"
+  },
+  "dependencies": {
+    "@andinyx42069/report-engine": "file:../report-engine",
+    "pdfjs-dist": "6.5.438"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.0"
+  }
+}

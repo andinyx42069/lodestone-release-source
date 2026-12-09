@@ -1,0 +1,17 @@
+{
+  "registry": "https://npm.pkg.github.com",
+  "artifacts": [
+    {
+      "version": "0.1.13",
+      "file": "report-engine/andinyx42069-report-engine-0.1.13.tgz",
+      "sha256": "01ba0902b1f6fcc7234db126ec57befdb741d80ad11f1ddf0c44d4a0b56f812d"
+    },
+    {
+      "version": "0.1.14",
+      "file": "report-engine/andinyx42069-report-engine-0.1.14.tgz",
+      "sha256": "6b68190b1ca6f787dc99b362022e12b5328d4d0c337c97a0bea93a652a5d666d",
+      "bytes": 123466,
+      "members": 57
+    }
+  ]
+}
