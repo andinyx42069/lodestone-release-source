@@ -1,0 +1,445 @@
+{
+  "formatVersion": 1,
+  "engineVersion": "0.1.17",
+  "scope": [
+    "packages/report-engine",
+    "packages/pdf-reader"
+  ],
+  "originalRepository": "https://github.com/andinyx42069/lodestone-reports",
+  "originalCommit": "68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b",
+  "originalTag": "report-engine-v0.1.13",
+  "originalAnnotatedTagObject": "eb6ae24936a9eab7979a9e367c8e160d3d88165e",
+  "originalTagUnmodified": true,
+  "privateGitAncestorsIncluded": false,
+  "package": {
+    "name": "@andinyx42069/report-engine",
+    "version": "0.1.17",
+    "recoveryFile": "releases/report-engine/andinyx42069-report-engine-0.1.17.tgz",
+    "bytes": 139822,
+    "sha256": "75ec71d228ed6182d50bb2e5544df2d3d94614132221445e2e145af6e544913a",
+    "members": 59,
+    "originalPackageMetadataPreserved": false,
+    "packageMetadataDelta": "Version advances to 0.1.17. Repository, registry/access policy and other package metadata remain unchanged.",
+    "registryPublication": "Pending at source-snapshot preparation; verification does not publish a registry package. Consult the external release record."
+  },
+  "pdfReaderPdfJs": "6.5.438",
+  "licenseStatus": "No engine license declaration was found in the accepted original tag. This export adds no engine license grant.",
+  "wrapperChanges": "Version 0.1.17 requires medication strength and Pharmacy classification when Order Category is present; matches the first printed drug name; and adds the specifically requested indication-sensitive mood stabilizer and hydroxyzine rules and other psychotropic Nuedexta classification. Source-cell geometry, Behavior parsing, PRN observation schema, PDF reader 0.1.1 and PDF.js 6.5.438 remain unchanged.",
+  "upstreamFiles": [
+    {
+      "path": "packages/pdf-reader/src/browser.ts",
+      "bytes": 626,
+      "sha256": "8299996e9b8e9a7ac332c462b36d6502849713dd8014cf878207dbf4f2d2ddb5",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/pdf-reader/src/browser.ts"
+    },
+    {
+      "path": "packages/pdf-reader/src/pdfjsDistLegacy.d.ts",
+      "bytes": 371,
+      "sha256": "cd86593e5045fe7e56c6183ccf5671947a62b2ceea107256b3af6d05422aacea",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/pdf-reader/src/pdfjsDistLegacy.d.ts"
+    },
+    {
+      "path": "packages/pdf-reader/src/standalone.ts",
+      "bytes": 626,
+      "sha256": "8299996e9b8e9a7ac332c462b36d6502849713dd8014cf878207dbf4f2d2ddb5",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/pdf-reader/src/standalone.ts"
+    },
+    {
+      "path": "packages/pdf-reader/test/behavior-location.mjs",
+      "bytes": 908,
+      "sha256": "b7e47e75f1a18137972528c6b89a1f7692499b2277a03e5ab9cb474b92dd83ad",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/pdf-reader/test/behavior-location.mjs"
+    },
+    {
+      "path": "packages/pdf-reader/test/run-behavior-location.mjs",
+      "bytes": 1155,
+      "sha256": "73175c847314ca3a84096dadcdeb992c4a16d85d9e3cd20db76de0935561d126",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/pdf-reader/test/run-behavior-location.mjs"
+    },
+    {
+      "path": "packages/pdf-reader/tsconfig.json",
+      "bytes": 277,
+      "sha256": "d661ccfd618ab5b7d81500ccff602736def03faa23af134b79d14743b45885f9",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/pdf-reader/tsconfig.json"
+    },
+    {
+      "path": "packages/report-engine/src/parse/assessmentHistory.ts",
+      "bytes": 15767,
+      "sha256": "c66776313291be0ecf0829dca8bb3ad2b5eeb58950e83e355b1eff8cca1f5f1a",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/assessmentHistory.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/behavior.ts",
+      "bytes": 26510,
+      "sha256": "7eca7e690714bc782d34547518c7092fe6c7caf8850c6877f5d5857b64cc9300",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/behavior.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/behaviorCategories.ts",
+      "bytes": 951,
+      "sha256": "4d380652baa7e5cd284d483846d257711d0801e5f857b56ba77263d969b2ac1a",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/behaviorCategories.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/behaviorDocument.ts",
+      "bytes": 4592,
+      "sha256": "5e5c1f3907f44648242f8e7d6509e2749bd5006ace69f64efe03f9a3bba35715",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/behaviorDocument.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/behaviorGeometry.ts",
+      "bytes": 29308,
+      "sha256": "00f8cec03e85fbd12c3ca328c1b1db9e7acd65bafed18258d5f55eddb978e2a2",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/behaviorGeometry.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/behaviorLocations.ts",
+      "bytes": 1756,
+      "sha256": "5a5f5c58d8fd071a62b534038f6f0137b77440afd03b156aacc7cbc39c663d3a",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/behaviorLocations.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/census.ts",
+      "bytes": 21997,
+      "sha256": "1b4668aa4c5ec91832ff434032a7d177870ce9bcadfd9c240abb585a60cb6b20",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/census.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/csv.ts",
+      "bytes": 2607,
+      "sha256": "29c43ea29302c6c84c1914318d78e23f98f7cffb9900855547a4be387dedd626",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/csv.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/diagnosis.ts",
+      "bytes": 11137,
+      "sha256": "29abddb1f786e491196021cce91e5a0f585823f7530f33238d32df58481908dd",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/diagnosis.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/incidents.ts",
+      "bytes": 25234,
+      "sha256": "2136a2b1cc545fccef6df8b648c1d981a82dcc6ea6e93a408825726f88125968",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/incidents.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/infection.ts",
+      "bytes": 52073,
+      "sha256": "1529d866c76077bf7cadfb8afd0b5734f4eb905ac301bd2626114bc953d9bf5d",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/infection.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/normalize.ts",
+      "bytes": 1599,
+      "sha256": "59975dd1cb7254abf6d5b8b75680b9e58d1bf63e8dbc4b08e5a610230aec9248",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/normalize.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/nutrition.ts",
+      "bytes": 44888,
+      "sha256": "876175961c2b6c26333bcfdde181623fdcf76e71971210bb3588aa1928ac9c6d",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/nutrition.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/shiftSummary.ts",
+      "bytes": 37076,
+      "sha256": "297d2b5d7e9cf76a2b2cbb09ae29adedeb8989e007e1e8c8a8e529bb148573e1",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/shiftSummary.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/skinWound.ts",
+      "bytes": 17453,
+      "sha256": "6ff973dd975f9ec8e498925b81510ca8e3195f6c98486941a8261d0a95941e8b",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/skinWound.ts"
+    },
+    {
+      "path": "packages/report-engine/src/parse/types.ts",
+      "bytes": 4363,
+      "sha256": "a2051cb96573d279b32d45df3b13dfaaa44b85e6b60005d10cd1a2307a05024b",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/types.ts"
+    },
+    {
+      "path": "packages/report-engine/src/profiles/pcc.profile.ts",
+      "bytes": 22552,
+      "sha256": "5e1aa99bef7f49fd94fabd1781749a369f0e4e197903879938df73e905bdfd64",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/profiles/pcc.profile.ts"
+    },
+    {
+      "path": "packages/report-engine/src/reportMapping.ts",
+      "bytes": 9695,
+      "sha256": "68d32ef8ae641729b19cca4ee41e6126162e8f43d6f655b9a1d2bba3505980ed",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/reportMapping.ts"
+    },
+    {
+      "path": "packages/report-engine/src/schema/DataPoint.ts",
+      "bytes": 10200,
+      "sha256": "520f58af1891d5f468eb2fc3f6dfa0ae52bae4331d86bb83e1992aa1f47bdd18",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/schema/DataPoint.ts"
+    },
+    {
+      "path": "packages/report-engine/src/schema/EHRProfile.ts",
+      "bytes": 1887,
+      "sha256": "731307cd32f9458492a49315f9c1616c0acdfb95d5ba94c241ea0fb78c7eb4f2",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/schema/EHRProfile.ts"
+    },
+    {
+      "path": "packages/report-engine/src/schema/dataPointCatalog.ts",
+      "bytes": 40197,
+      "sha256": "f8fc820187836fd35c5abbb2c44cef61f81a9852147a1d4cc4dfd7819aa46391",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/schema/dataPointCatalog.ts"
+    },
+    {
+      "path": "packages/report-engine/test/run-behavior-geometry.mjs",
+      "bytes": 11602,
+      "sha256": "ad6f59d1cfa9a303fb9519fdfb98092445d31e8f9a1b85f9075f96c6590498e8",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/test/run-behavior-geometry.mjs"
+    },
+    {
+      "path": "packages/report-engine/test/run-behavior-v1-categories.mjs",
+      "bytes": 1657,
+      "sha256": "354d937a38a0ae6b063095fed5ecb3056d4d88b3d37f2f39fa5048a6a670ac73",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/test/run-behavior-v1-categories.mjs"
+    },
+    {
+      "path": "packages/report-engine/test/run-behavior-v1-locations.mjs",
+      "bytes": 1569,
+      "sha256": "ae860ba16ff0fdf7bc288153d63ea786333a1b1b9e565908c00dfba57bf27649",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/test/run-behavior-v1-locations.mjs"
+    },
+    {
+      "path": "packages/report-engine/test/run-behavior-v1-metadata-pages.mjs",
+      "bytes": 6258,
+      "sha256": "28cdeede33274d63287cb7f51c36f97fa351b1ac84ae45302922e17655629768",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/test/run-behavior-v1-metadata-pages.mjs"
+    },
+    {
+      "path": "packages/report-engine/test/run-behavior-v1-metadata.mjs",
+      "bytes": 2280,
+      "sha256": "5081739b54734831e465996d7d1c22daa405333ae54e8be386907bd99f5c7e28",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/test/run-behavior-v1-metadata.mjs"
+    },
+    {
+      "path": "packages/report-engine/test/run-behavior-v1-pdf.mjs",
+      "bytes": 2784,
+      "sha256": "4c71263df9f1e209ca82ff070f6dfbf5ee236dabc1e4e49c5c6556c019965484",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/test/run-behavior-v1-pdf.mjs"
+    },
+    {
+      "path": "packages/report-engine/test/run-behavior-v1-split-coverage.mjs",
+      "bytes": 3686,
+      "sha256": "e8a0094e436ec5ef676b6f3f3445a682140f2ca69728843d7845e8076571b003",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/test/run-behavior-v1-split-coverage.mjs"
+    },
+    {
+      "path": "packages/report-engine/test/run-behavior-v1-strict-orders.mjs",
+      "bytes": 2154,
+      "sha256": "2acab3c93696a310b0e545b316942e4407230c5720e46fef1a5eb58afd4d64c7",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/test/run-behavior-v1-strict-orders.mjs"
+    },
+    {
+      "path": "packages/report-engine/test/run-catalog-contracts.mjs",
+      "bytes": 1677,
+      "sha256": "b06d273ced4c914bb422129b2504266c2ba453ac77e0d502dab5a3afc6c1de47",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/test/run-catalog-contracts.mjs"
+    },
+    {
+      "path": "packages/report-engine/test/synthetic-behavior-v1.mjs",
+      "bytes": 8581,
+      "sha256": "5075ad46b4a90618e421b5dbdc71d2a84e35fd446f026455c852a74562e6cd15",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/test/synthetic-behavior-v1.mjs"
+    },
+    {
+      "path": "packages/report-engine/tsconfig.json",
+      "bytes": 277,
+      "sha256": "d661ccfd618ab5b7d81500ccff602736def03faa23af134b79d14743b45885f9",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/tsconfig.json"
+    },
+    {
+      "path": "scripts/run-discovered-tests.mjs",
+      "bytes": 1277,
+      "sha256": "aeab5f1619c74a315e92e74228ba3d44dfdb6767ea0bea27c37622e717c2704b",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:scripts/run-discovered-tests.mjs"
+    },
+    {
+      "path": "scripts/run-engine-tests.mjs",
+      "bytes": 691,
+      "sha256": "efd5fc05f3d3e04412043048f3b122ff43ddb18386bf42d91548a1ec9a1b3957",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:scripts/run-engine-tests.mjs"
+    },
+    {
+      "path": "scripts/verify-engine-package.mjs",
+      "bytes": 2535,
+      "sha256": "f18e261b484c5c3e759dfe7e46b0c6c08901a3bc04e326f71501d2febc7c35d4",
+      "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:scripts/verify-engine-package.mjs"
+    }
+  ],
+  "publicRepository": "https://github.com/andinyx42069/lodestone-report-engine",
+  "snapshotTag": "report-engine-v0.1.17",
+  "snapshotIdentity": "Engine-only history extends the clean 0.1.13 root. Original private ancestors are excluded; actual release commit and annotated tag objects belong in the external release record.",
+  "cleanSnapshotBaselineCommit": "91445dcad3e1b49c18c487149d736c46de666d17",
+  "modifiedUpstreamFiles": [
+    {
+      "path": "packages/report-engine/package.json",
+      "baseline": {
+        "path": "packages/report-engine/package.json",
+        "bytes": 952,
+        "sha256": "68f766f946da820eef38397df57be5f517b4dd192334c190b1f46f60b00bcdee",
+        "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/package.json"
+      },
+      "current": {
+        "bytes": 958,
+        "sha256": "55edad6e9568bc35e7b73133df113802f96fc55ac186295b75b010d46823df1a"
+      }
+    },
+    {
+      "path": "packages/report-engine/src/index.ts",
+      "baseline": {
+        "path": "packages/report-engine/src/index.ts",
+        "bytes": 3778,
+        "sha256": "b16ab4b564ef32f4141977fa4b607376f7664826a342dfe843f6d8883aa0f582",
+        "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/index.ts"
+      },
+      "current": {
+        "bytes": 3860,
+        "sha256": "3d3b73e82e70ffaf0cd2e9926e3f1eacfd787c6b9c1beaec4671b94d9c14d834"
+      }
+    },
+    {
+      "path": "packages/report-engine/src/parse/prnMedicationAudit.ts",
+      "baseline": {
+        "path": "packages/report-engine/src/parse/prnMedicationAudit.ts",
+        "bytes": 10891,
+        "sha256": "073ae94f92312d4cabeae455c392dd2647a5cf825415a6828c6ee3666b714a72",
+        "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/prnMedicationAudit.ts"
+      },
+      "current": {
+        "bytes": 11216,
+        "sha256": "8cbad929d5db4995671c953963eef527ae6194b1da9297ea8391af37ff289f33"
+      }
+    },
+    {
+      "path": "packages/pdf-reader/package.json",
+      "baseline": {
+        "path": "packages/pdf-reader/package.json",
+        "bytes": 810,
+        "sha256": "0c66090264a19401738d240ca702fb0b1a41d8694cda5f3a6c3f4ba7dba81436",
+        "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/pdf-reader/package.json"
+      },
+      "current": {
+        "bytes": 810,
+        "sha256": "95d97d0f0c4945ebc0de094f62d8bade307921dacbe2491e4b5b795a2645d9de"
+      }
+    },
+    {
+      "path": "packages/pdf-reader/src/index.ts",
+      "baseline": {
+        "path": "packages/pdf-reader/src/index.ts",
+        "bytes": 21357,
+        "sha256": "5555e044ab919b106b7f6a4fd00b040e9a910f115a4883383ff90ed0ad415784",
+        "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/pdf-reader/src/index.ts"
+      },
+      "current": {
+        "bytes": 23491,
+        "sha256": "492ccbfebf70327f7ac21a4a01bd17535d7cde94cd7d6f9d21bbdc3168d0112f"
+      }
+    },
+    {
+      "path": "packages/report-engine/src/parse/index.ts",
+      "baseline": {
+        "path": "packages/report-engine/src/parse/index.ts",
+        "bytes": 5623,
+        "sha256": "6d98d17ea89d83c491bae799105b49b6f7abbc948de16dbd63891f5bd60c7931",
+        "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/index.ts"
+      },
+      "current": {
+        "bytes": 5660,
+        "sha256": "444dea8a12f1a02c1d608dde32bd1ae803957c3d8a887530cac8235a7b98ebde"
+      }
+    },
+    {
+      "path": "packages/report-engine/src/parse/orders.ts",
+      "baseline": {
+        "path": "packages/report-engine/src/parse/orders.ts",
+        "bytes": 22270,
+        "sha256": "ae0da8fd4d06e6f433419d2ea1fb7945fc131e2f4db165d0335e9aa0cd560027",
+        "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/orders.ts"
+      },
+      "current": {
+        "bytes": 22659,
+        "sha256": "9ed720f22db2eaa0559fb8024070d8d014b60afeaa12745fb19c24f336db43e3"
+      }
+    },
+    {
+      "path": "packages/report-engine/src/parse/reportMetadata.ts",
+      "baseline": {
+        "path": "packages/report-engine/src/parse/reportMetadata.ts",
+        "bytes": 5512,
+        "sha256": "3f1bb0040554215a03ca94767cd48e245b5008493c2c225a271ebaa94d4eb1d9",
+        "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/parse/reportMetadata.ts"
+      },
+      "current": {
+        "bytes": 6397,
+        "sha256": "1c002c4c684c8a4a5ae47f733c716ae54d00d9db2ad4d4a7ecfa8d12c4201437"
+      }
+    },
+    {
+      "path": "packages/report-engine/src/data/psychotropics.ts",
+      "baseline": {
+        "path": "packages/report-engine/src/data/psychotropics.ts",
+        "bytes": 5430,
+        "sha256": "7c3aa1517da8c84829d84c1892b30bcd66e6039871890a4bd3ce149aa58b8f33",
+        "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/src/data/psychotropics.ts"
+      },
+      "current": {
+        "bytes": 6834,
+        "sha256": "8ca147a3050ee4435f05f0812c7c7b8c3ee8c108485e0c39dff154344ad71562"
+      }
+    },
+    {
+      "path": "packages/report-engine/test/run-behavior-v1-medications.mjs",
+      "baseline": {
+        "path": "packages/report-engine/test/run-behavior-v1-medications.mjs",
+        "bytes": 5234,
+        "sha256": "2b86acf182dd3f112d032f052a1ed5e503c83119edd043d84445c5720c407b91",
+        "origin": "git:68c9e8a1b7e3c952be5cb62e75c618e2b7424f9b:packages/report-engine/test/run-behavior-v1-medications.mjs"
+      },
+      "current": {
+        "bytes": 5280,
+        "sha256": "ebf90958e8974d2ecd15cef2119f451e0584e02c7514dbe9f78231bdac4a6e4a"
+      }
+    }
+  ],
+  "sourceChanges": [
+    "packages/report-engine/src/parse/prnGeometry.ts",
+    "packages/report-engine/src/parse/prnMedicationAudit.ts",
+    "packages/report-engine/src/index.ts",
+    "packages/report-engine/src/parse/index.ts",
+    "packages/report-engine/src/parse/orderGeometry.ts",
+    "packages/pdf-reader/src/index.ts",
+    "packages/pdf-reader/src/orderDrawingText.ts",
+    "packages/pdf-reader/src/orderFontDependency.ts",
+    "packages/report-engine/src/parse/orders.ts",
+    "packages/report-engine/src/parse/reportMetadata.ts",
+    "packages/report-engine/src/data/psychotropics.ts"
+  ],
+  "retainedRecoveryPackage": {
+    "name": "@andinyx42069/report-engine",
+    "version": "0.1.13",
+    "recoveryFile": "releases/report-engine/andinyx42069-report-engine-0.1.13.tgz",
+    "bytes": 111528,
+    "sha256": "01ba0902b1f6fcc7234db126ec57befdb741d80ad11f1ddf0c44d4a0b56f812d",
+    "members": 55,
+    "originalPackageMetadataPreserved": true,
+    "registryPublication": "not completed"
+  },
+  "pdfReaderVersion": "0.1.1",
+  "previousSnapshot": {
+    "version": "0.1.16",
+    "commit": "334f33bdb704365f8b9b8c031579002d88847879",
+    "annotatedTagObject": "43f0a364fec90cf93a8ec3ee800d97d5bd5bde88",
+    "recoveryFile": "releases/report-engine/andinyx42069-report-engine-0.1.16.tgz",
+    "bytes": 139114,
+    "sha256": "39c53b892f8d02a6d0f310863b49eab6180130d40f81ffcad15c10d825e1a6de",
+    "members": 59
+  }
+}

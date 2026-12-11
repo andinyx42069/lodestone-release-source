@@ -1,0 +1,38 @@
+{
+  "registry": "https://npm.pkg.github.com",
+  "artifacts": [
+    {
+      "version": "0.1.13",
+      "file": "report-engine/andinyx42069-report-engine-0.1.13.tgz",
+      "sha256": "01ba0902b1f6fcc7234db126ec57befdb741d80ad11f1ddf0c44d4a0b56f812d"
+    },
+    {
+      "version": "0.1.14",
+      "file": "report-engine/andinyx42069-report-engine-0.1.14.tgz",
+      "sha256": "6b68190b1ca6f787dc99b362022e12b5328d4d0c337c97a0bea93a652a5d666d",
+      "bytes": 123466,
+      "members": 57
+    },
+    {
+      "version": "0.1.15",
+      "file": "report-engine/andinyx42069-report-engine-0.1.15.tgz",
+      "bytes": 130412,
+      "sha256": "f7f08b396048a404f444b1328da4c3e0b6f71f63d2ac389e4ee14ca1e94f8c5f",
+      "members": 59
+    },
+    {
+      "version": "0.1.16",
+      "file": "report-engine/andinyx42069-report-engine-0.1.16.tgz",
+      "bytes": 139114,
+      "sha256": "39c53b892f8d02a6d0f310863b49eab6180130d40f81ffcad15c10d825e1a6de",
+      "members": 59
+    },
+    {
+      "version": "0.1.17",
+      "file": "report-engine/andinyx42069-report-engine-0.1.17.tgz",
+      "bytes": 139822,
+      "sha256": "75ec71d228ed6182d50bb2e5544df2d3d94614132221445e2e145af6e544913a",
+      "members": 59
+    }
+  ]
+}
