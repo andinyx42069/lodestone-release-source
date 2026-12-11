@@ -1,0 +1,25 @@
+{
+  "name": "lodestone-report-engine-source",
+  "version": "0.1.16",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "workspaces": [
+    "packages/report-engine",
+    "packages/pdf-reader"
+  ],
+  "scripts": {
+    "build": "npm run build:engine && npm run build:pdf-reader",
+    "build:engine": "npm --workspace @andinyx42069/report-engine run build",
+    "build:pdf-reader": "npm --workspace @lodestone-reports/pdf-reader run build",
+    "test": "npm run build && node scripts/run-discovered-tests.mjs",
+    "guard:privacy": "node scripts/check-private-artifacts.mjs",
+    "guard:scope": "node scripts/check-public-scope.mjs",
+    "guard:engine-boundary": "node scripts/check-engine-boundary.mjs",
+    "verify:package": "node scripts/verify-engine-package.mjs && node scripts/compare-engine-artifact.mjs",
+    "verify": "node scripts/run-verification.mjs",
+    "source:manifest": "node scripts/write-source-manifest.mjs"
+  }
+}
