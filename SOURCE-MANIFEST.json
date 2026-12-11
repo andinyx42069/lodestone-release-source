@@ -522,6 +522,18 @@
         "verifiedDate": "2026-12-11",
         "url": "https://behaviors.lodestoneclinicalsystems.com"
       }
+    },
+    {
+      "application": "Behavior Management System",
+      "version": "1.0.10",
+      "lane": "source",
+      "sourceDirectory": "behaviors/2026-12-11-order-summary-instructions/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/2026-12-11-order-summary-instructions/",
+      "plainFiles": 266,
+      "sourceTreeSha256": "ba7703fabfe8f8fa62fc1e87f63b08850179bfc4412a607b2237c7680ef1e527",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Corresponding source published; public app acceptance pending",
+      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",

@@ -1,0 +1,54 @@
+export * from './data/psychotropics.js';
+export * from './schema/DataPoint.js';
+export * from './schema/dataPointCatalog.js';
+export * from './schema/EHRProfile.js';
+export * from './profiles/pcc.profile.js';
+export * from './parse/index.js';
+export * from './reportMapping.js';
+export type FacilityIdentitySource = 'hosted-token' | 'standalone-config' | 'manual' | 'unknown';
+export type FacilityIdentity = {
+    source: FacilityIdentitySource;
+    clientName?: string;
+    facilityId?: string;
+    facilityName?: string;
+    tenantId?: string;
+    userDisplayName?: string;
+};
+export type ReportFileSummary = {
+    name: string;
+    size: number;
+    type: string;
+    lastModifiedIso: string;
+    sha256: string;
+    extension: string;
+};
+export type ReportManifest = {
+    tool: string;
+    generatedAt: string;
+    facility: FacilityIdentity;
+    file: ReportFileSummary;
+    dataHandling: string;
+};
+export type ReportTextReadStatus = 'ready' | 'unsupported';
+export type ReportTextReadResult = {
+    status: ReportTextReadStatus;
+    text: string;
+    extension: string;
+    warnings: string[];
+    behaviorGeometry?: import('./parse/behaviorGeometry.js').BehaviorPdfGeometryDocument;
+};
+export declare const defaultFacilityIdentity: FacilityIdentity;
+export declare function formatBytes(bytes: number): string;
+export declare function getFileExtension(fileName: string): string;
+export declare function canReadReportText(fileName: string): boolean;
+export declare function readReportFileText(file: File): Promise<ReportTextReadResult>;
+export declare function toHex(buffer: ArrayBuffer): string;
+export declare function summarizeReportFile(file: File): Promise<ReportFileSummary>;
+export declare function buildReportManifest(file: ReportFileSummary, facility?: FacilityIdentity): ReportManifest;
+export declare function downloadTextFile(fileName: string, contents: string, mimeType?: string): void;
+export * from './parse/reportMetadata.js';
+export * from './parse/behaviorLocations.js';
+export * from './parse/behaviorCategories.js';
+export * from './parse/behaviorDocument.js';
+export * from './parse/prnGeometry.js';
+export * from './parse/orderGeometry.js';
