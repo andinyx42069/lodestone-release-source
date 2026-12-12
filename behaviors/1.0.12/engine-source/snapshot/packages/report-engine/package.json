@@ -1,0 +1,35 @@
+{
+  "name": "@andinyx42069/report-engine",
+  "version": "0.1.18",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andinyx42069/lodestone-report-engine.git",
+    "directory": "packages/report-engine"
+  },
+  "publishConfig": {
+    "access": "restricted",
+    "registry": "https://npm.pkg.github.com"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node ../../scripts/run-engine-tests.mjs",
+    "test:private:infection": "node test/run-private-infection-samples.mjs",
+    "test:private:golden": "node test/run-private-golden.mjs",
+    "test:private:shift-summary": "npm run build && node test/run-private-shift-summary.mjs"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.0"
+  }
+}
