@@ -1,0 +1,59 @@
+{
+  "report-engine": {
+    "version": "0.1.19",
+    "repository": "https://github.com/andinyx42069/lodestone-report-engine",
+    "commit": "b7165e0f60b6a5de2673be985287d90b55811c71",
+    "tag": "report-engine-v0.1.19",
+    "packageSha256": "4c0ab1c65f6f43f8cac3e96b2daffdc70007bd35e92dae2b5d6b135e096922fc",
+    "runtime": "vendor/report-engine",
+    "preferredSource": "engine-source/snapshot",
+    "releaseStatus": "Matching engine-only source and immutable report-engine-v0.1.19 tag are public at https://github.com/andinyx42069/lodestone-report-engine/tree/report-engine-v0.1.19. The app vendors the reviewed runtime directly; registry installation is not required. Registry publication is tracked separately in release records."
+  },
+  "PDF.js": {
+    "version": "6.5.438",
+    "repository": "https://github.com/mozilla/pdf.js",
+    "commit": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+    "source": "https://github.com/mozilla/pdf.js/tree/0a4153349dc473ba950fc17941c5ca7eda43c1de",
+    "distribution": "https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-6.5.438.tgz",
+    "files": [
+      "vendor/pdf.mjs",
+      "vendor/pdf.worker.mjs"
+    ],
+    "license": "vendor/PDFJS-LICENSE.txt"
+  },
+  "SheetJS CE": {
+    "version": "0.20.3",
+    "source": "https://git.sheetjs.com/sheetjs/sheetjs/src/tag/v0.20.3",
+    "distribution": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "files": [
+      "vendor/xlsx.mjs"
+    ],
+    "license": "vendor/SHEETJS-LICENSE.txt"
+  },
+  "fonts": {
+    "families": [
+      "IBM Plex Sans",
+      "Cormorant Garamond"
+    ],
+    "origin": "Exact embedded font faces from the deployed Falls reference supplied for this app",
+    "files": [
+      "vendor/fonts.css",
+      "vendor/IBM-PLEX-SANS-OFL.txt",
+      "vendor/CORMORANT-GARAMOND-OFL.txt"
+    ]
+  },
+  "build": {
+    "esbuild": "0.25.12",
+    "lockfile": "package-lock.json"
+  },
+  "Lodestone illustrated frame": {
+    "source": "https://github.com/andinyx42069/lodestone-release-source/blob/a47bbea4cc04ff89fc000c2d740ff1ef8cce1067/falls/2026-12-06-verification-name/src/Falls_Master.html",
+    "sourceMasterSha256": "9ac1ef7f6ef3be603def6ad3864151621513fb438f55cc1de2cbd19e1112b715",
+    "files": [
+      "vendor/frame.mjs",
+      "vendor/frame.provenance.json",
+      "vendor/frame.NOTICE.txt"
+    ],
+    "reuse": "Exact existing artwork image bytes and placements, with the Behaviors title and square white title panel"
+  }
+}
