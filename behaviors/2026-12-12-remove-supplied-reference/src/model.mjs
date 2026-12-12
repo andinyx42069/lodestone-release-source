@@ -1,0 +1,316 @@
+import {SECTION_E,NOT_BEHAVIORS,NOT_INTERVENTIONS,CATEGORIES,PCC_CATEGORY_BEHAVIORS,UNMET_NEEDS,INVESTIGATE,sectionForBehavior} from './data/section-e.mjs';
+import {SOURCES} from './data/sources.mjs';
+import {validateFacilityIdentifiers} from './facility.mjs';
+import {parseMedicationDetails,firstPrintedMedicationStrength} from '../vendor/report-engine/dist/index.js';
+export {SECTION_E,NOT_BEHAVIORS,NOT_INTERVENTIONS,CATEGORIES,UNMET_NEEDS,INVESTIGATE,SOURCES,sectionForBehavior};
+export const FORMAT='lodestone.behaviors';
+export const VERSION=1;
+export const DEFAULT_SHIFTS=[{name:'Day',start:'07:00'},{name:'Evening',start:'15:00'},{name:'Night',start:'23:00'}];
+const DAY=86400000;
+const copy=value=>JSON.parse(JSON.stringify(value));
+const norm=value=>String(value??'').trim();
+const uniq=items=>[...new Set(items)];
+export function localWallClockStamp(value=new Date()){const d=value instanceof Date?value:new Date(value);if(!Number.isFinite(d.getTime()))throw new Error('A review time is invalid.');const pad=n=>String(n).padStart(2,'0');return `${String(d.getFullYear()).padStart(4,'0')}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;}
+export function reviewCutoff(store,now=new Date()){const wall=localWallClockStamp(now),through=throughDate(store,'behaviors'),end=through?`${through}T23:59:59`:wall;return wall<end?wall:end;}
+export const residentKey=(facilityId,pccId)=>`${encodeURIComponent(norm(facilityId))}::${encodeURIComponent(norm(pccId))}`;
+export const dateValue=value=>Date.parse(`${String(value).slice(0,10)}T00:00:00Z`);
+const dateValidity=new Map();
+export function validDate(value){if(dateValidity.has(value))return dateValidity.get(value);const valid=/^\d{4}-\d{2}-\d{2}$/.test(String(value))&&Number.isFinite(dateValue(value))&&new Date(dateValue(value)).toISOString().slice(0,10)===value;if(dateValidity.size>=1000)dateValidity.clear();dateValidity.set(value,valid);return valid;}
+export function addDays(date,days){return new Date(dateValue(date)+days*DAY).toISOString().slice(0,10);}
+export function dateRange(from,to){if(!validDate(from)||!validDate(to)||from>to)return [];if((dateValue(to)-dateValue(from))/DAY>36625)throw new Error('The date range is longer than 100 years.');const days=[];for(let d=from;d<=to;d=addDays(d,1))days.push(d);return days;}
+export function addMonths(date,months){const d=new Date(dateValue(date)),day=d.getUTCDate();d.setUTCDate(1);d.setUTCMonth(d.getUTCMonth()+months);const last=new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+1,0)).getUTCDate();d.setUTCDate(Math.min(day,last));return d.toISOString().slice(0,10);}
+const shortDateFormat=new Intl.DateTimeFormat('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+export const shortDate=date=>validDate(date)?shortDateFormat.format(new Date(dateValue(date))):'-';
+export function createStore(options={}){return {format:FORMAT,version:VERSION,facility:{id:'',name:'',...options.facility},residents:{},behaviors:[],orders:[],prn:[],coverage:{behaviors:[],orders:[],prn:[]},reviews:[],marks:[],settings:{showNames:false,rememberFile:true,shifts:copy(DEFAULT_SHIFTS)}};}
+const DRAFT_FIELDS=['context','note','investigated','carePlanKardex','refusalAgainstGoals','atBathing','towardResident','completedQuestions','openQuestion'];
+const plainObject=value=>!!value&&typeof value==='object'&&!Array.isArray(value)&&[Object.prototype,null].includes(Object.getPrototypeOf(value));
+function validateReviewDraft(value){
+  if(!plainObject(value)||Object.keys(value).some(key=>!DRAFT_FIELDS.includes(key))||
+      typeof value.context!=='string'||typeof value.note!=='string'||value.context.length>100000||value.note.length>100000||
+      !plainObject(value.investigated)||Object.keys(value.investigated).some(key=>!INVESTIGATE.includes(key))||
+      !INVESTIGATE.every(key=>typeof value.investigated[key]==='boolean')||typeof value.carePlanKardex!=='boolean'||
+      !['refusalAgainstGoals','atBathing','towardResident'].every(key=>value[key]===null||['yes','no'].includes(value[key]))||
+      !Array.isArray(value.completedQuestions)||value.completedQuestions.length!==4||!value.completedQuestions.every(v=>typeof v==='boolean')||
+      !Number.isInteger(value.openQuestion)||value.openQuestion<0||value.openQuestion>3)throw new Error('A review draft in this file is invalid.');
+  return value;
+}
+function validateReviewDrafts(store){
+  if(store.reviewDrafts===undefined)return;
+  if(!plainObject(store.reviewDrafts))throw new Error('The review drafts in this file are invalid.');
+  for(const [key,value]of Object.entries(store.reviewDrafts)){
+    if(!Object.hasOwn(store.residents,key))throw new Error('A review draft has no matching resident.');
+    validateReviewDraft(value);
+  }
+}
+export function getReviewDraft(store,key){
+  if(!Object.hasOwn(store.residents,key))throw new Error('Choose a resident.');
+  validateReviewDrafts(store);
+  return store.reviewDrafts&&Object.hasOwn(store.reviewDrafts,key)?copy(store.reviewDrafts[key]):null;
+}
+export function setReviewDraft(store,key,input){
+  if(!plainObject(input))throw new Error('The review draft is incomplete.');
+  const previous=getReviewDraft(store,key)??{context:'',note:'',investigated:Object.fromEntries(INVESTIGATE.map(name=>[name,false])),carePlanKardex:false,refusalAgainstGoals:null,atBathing:null,towardResident:null,completedQuestions:[false,false,false,false],openQuestion:0};
+  const next={...previous};
+  for(const field of DRAFT_FIELDS)if(Object.hasOwn(input,field)&&field!=='investigated')next[field]=input[field];
+  if(Object.hasOwn(input,'investigated')){
+    if(!plainObject(input.investigated)||Object.keys(input.investigated).some(name=>!INVESTIGATE.includes(name)))throw new Error('The review draft checks are invalid.');
+    next.investigated={...previous.investigated,...input.investigated};
+  }
+  validateReviewDraft(next);
+  const value=copy(next);
+  if(!store.reviewDrafts)store.reviewDrafts={};
+  store.reviewDrafts[key]=value;
+  return copy(value);
+}
+export function removeReviewDraft(store,key){
+  if(!Object.hasOwn(store.residents,key))throw new Error('Choose a resident.');
+  validateReviewDrafts(store);
+  if(!store.reviewDrafts||!Object.hasOwn(store.reviewDrafts,key))return false;
+  delete store.reviewDrafts[key];return true;
+}
+export function validateStore(store){validateFacilityIdentifiers(store?.facility);if(!store||store.format!==FORMAT||store.version!==VERSION||!store.facility||typeof store.facility.id!=='string'||!store.residents||typeof store.residents!=='object'||Array.isArray(store.residents))throw new Error('This is not a Behavior Management System V1 file.');for(const field of ['behaviors','orders','prn','reviews','marks'])if(!Array.isArray(store[field]))throw new Error(`Missing ${field}.`);for(const family of ['behaviors','orders','prn']){if(!Array.isArray(store.coverage?.[family]))throw new Error(`Missing ${family} coverage.`);for(const range of store.coverage[family])if(!validDate(range.from)||!validDate(range.to)||range.from>range.to)throw new Error(`Invalid ${family} coverage.`);}for(const [key,resident]of Object.entries(store.residents)){if(key!==residentKey(store.facility.id,resident.pccId)||resident.key!==key)throw new Error('Resident identity does not match the building.');residentFirstOrderListingDate(store,resident);}for(const family of ['behaviors','orders','prn'])for(const row of store[family])if(!store.residents[row.residentKey])throw new Error(`Unknown resident in ${family}.`);validateReviewDrafts(store);for(const row of [...store.orders,...store.prn]){if(!norm(row.medicationKey)){const key=parseMedicationDetails(row.drugName||row.orderText||'').medicationKey;if(key)row.medicationKey=key;}}return store;}
+export function mergeCoverage(ranges){const sorted=ranges.filter(r=>validDate(r.from)&&validDate(r.to)&&r.from<=r.to).map(r=>({from:r.from,to:r.to})).sort((a,b)=>a.from.localeCompare(b.from));const out=[];for(const range of sorted){const last=out.at(-1);if(last&&range.from<=addDays(last.to,1)){if(range.to>last.to)last.to=range.to;}else out.push(range);}return out;}
+export const throughDate=(store,family='behaviors')=>(store.coverage?.[family]??[]).map(r=>r.to).sort().at(-1)??null;
+export const covered=(store,family,date)=>(store.coverage?.[family]??[]).some(r=>r.from<=date&&r.to>=date);
+export const missingDates=(store,family,from,to)=>dateRange(from,to).filter(date=>!covered(store,family,date));
+export function coverageSummary(store){const behaviors=throughDate(store,'behaviors'),orders=throughDate(store,'orders'),prn=throughDate(store,'prn'),reference=behaviors??orders??prn;return {behaviors,orders,prn,ordersStale:!!(behaviors&&orders&&orders<behaviors),text:`${behaviors?`Behaviors through ${gdrDateLabel(behaviors,reference)}`:'Behaviors not added'} · ${orders?`Orders through ${gdrDateLabel(orders,reference)}`:'Orders not added'} · ${prn?`PRN through ${gdrDateLabel(prn,reference)}`:'PRN not added'}`};}
+export function orderKey(order){return `${order.residentKey}|${norm(order.orderText)}|${order.revisionDate??''}|${JSON.stringify(norm(order.status))}${order.pccOrderId?'|id:'+JSON.stringify(order.pccOrderId):''}`;}
+function sameOrderSource(left,right){if(left.residentKey!==right.residentKey)return false;if(left.pccOrderId&&right.pccOrderId)return left.pccOrderId===right.pccOrderId;return norm(left.orderText)===norm(right.orderText)&&left.revisionDate===right.revisionDate;}
+function orderStatusConflicts(store,date){
+  const result=new Set(),byId=new Map(),byText=new Map();if(!date)return result;
+  const add=(map,key,row)=>{if(!map.has(key))map.set(key,[]);map.get(key).push(row);};
+  for(const row of store.orders)if(seenDates(row).includes(date)){
+    if(row.pccOrderId)add(byId,JSON.stringify([row.residentKey,row.pccOrderId]),row);
+    add(byText,JSON.stringify([row.residentKey,norm(row.orderText),row.revisionDate]),row);
+  }
+  const compare=(rows,explicit)=>{for(let i=0;i<rows.length;i++)for(let j=i+1;j<rows.length;j++){
+    const left=rows[i],right=rows[j];if(!explicit&&left.pccOrderId&&right.pccOrderId)continue;
+    if(sameOrderSource(left,right)&&orderStatusDisposition(left)!==orderStatusDisposition(right)){result.add(left);result.add(right);}
+  }};
+  for(const rows of byId.values())compare(rows,true);
+  for(const rows of byText.values())if(rows.some(row=>!row.pccOrderId))compare(rows,false);
+  return result;
+}
+const genericKeys=new Map();
+function canonicalDrugKey(value){const text=norm(value).toLocaleLowerCase('en-US').replace(/\s+/g,' ');if(!genericKeys.has(text))genericKeys.set(text,parseMedicationDetails(text).medicationKey||text);return genericKeys.get(text);}
+export const drugKey=order=>canonicalDrugKey(order.medicationKey||order.drugName||order.orderText);
+const markMatches=(mark,resident,key)=>mark.residentKey===resident&&canonicalDrugKey(mark.drugKey)===key;
+export function mergeReports(store,batch){
+  const next=copy(store);
+  if(batch.facility?.id&&next.facility.id&&batch.facility.id!==next.facility.id)throw new Error('These reports belong to a different building.');
+  if(batch.facility)next.facility={...next.facility,...batch.facility};
+  // Display-name authority comes only from resident-bearing family rows.
+  // Behavior > Orders > PRN is deterministic; names and opaque IDs are not
+  // compared, tokenized or guessed. No new persisted provenance is needed.
+  const nameSources=source=>{
+    const priorities=new Map();
+    for(const [priority,family]of ['behaviors','orders','prn'].entries())for(const row of source[family]??[])if(!priorities.has(row.residentKey))priorities.set(row.residentKey,priority);
+    return priorities;
+  };
+  const knownNames=nameSources(next),incomingNames=nameSources(batch);
+  for(const resident of Array.isArray(batch.residents)?batch.residents:Object.values(batch.residents??{})){
+    const key=residentKey(next.facility.id,resident.pccId),previous=next.residents[key];
+    const keepName=previous&&(knownNames.get(key)??Infinity)<(incomingNames.get(key)??Infinity);
+    next.residents[key]={...previous,...resident,key,longStay:previous?.longStay??false,...(keepName?{name:previous.name}:{})};
+  }
+  for(const family of ['behaviors','orders','prn']){
+    const rows=new Map(next[family].map(row=>[family==='orders'?orderKey(row):row.key,row]));
+    for(const row of batch[family]??[]){
+      if(!next.residents[row.residentKey])throw new Error(`Unknown resident in ${family}.`);
+      const key=family==='orders'?orderKey(row):row.key;
+      if(!key)throw new Error(`Missing engine observation key in ${family}.`);
+      const previous=rows.get(key),item={...previous,...copy(row),key};
+      if(family==='orders')item.seenOn=uniq([...(previous?.seenOn??[]),...(row.seenOn??[]),row.snapshotDate].filter(validDate)).sort();
+      rows.set(key,item);
+    }
+    next[family]=[...rows.values()];
+    next.coverage[family]=family==='orders'?uniq([...(next.coverage.orders??[]),...(batch.coverage?.orders??[])].map(r=>r.to)).sort().map(date=>({from:date,to:date})):mergeCoverage([...(next.coverage[family]??[]),...(batch.coverage?.[family]??[])]);
+  }
+  return validateStore(next);
+}
+export function periodFor(store,value='30'){const to=throughDate(store,'behaviors');if(!to)return {from:null,to:null,days:[],label:value==='all'?'All dates':`Last ${value} days`};let from;if(value&&typeof value==='object'){from=value.from;return {from,to:value.to,days:dateRange(from,value.to),label:'Custom'};}if(value==='all')from=(store.coverage.behaviors.map(r=>r.from).sort()[0]??to);else from=addDays(to,-Math.max(0,Number(value)-1));return {from,to,days:dateRange(from,to),label:value==='all'?'All dates':`Last ${value} days`};}
+export function previousPeriod(period){if(!period.from||!period.to)return {from:null,to:null,days:[]};const length=dateRange(period.from,period.to).length,to=addDays(period.from,-1);return {from:addDays(to,-length+1),to,days:dateRange(addDays(to,-length+1),to)};}
+export const behaviorName=value=>typeof value==='string'?value:value.name;
+export const realBehaviors=row=>(row.behaviors??[]).filter(b=>!NOT_BEHAVIORS.includes(behaviorName(b)));
+export const realInterventions=row=>(row.interventions??[]).filter(i=>!NOT_INTERVENTIONS.includes(i.name));
+export function rowTimestamp(row){const time=row.time||'00:00';return `${row.date}T${time.length===5?`${time}:00`:time.slice(0,8)}`;}
+export const inPeriod=(row,period)=>!!(period?.from&&period.to&&row.date>=period.from&&row.date<=period.to);
+// UI commits replace the store. The index also refreshes when rows are replaced
+// or appended, so a report import pays the indexing cost only once.
+const behaviorIndexes=new WeakMap();
+export function invalidateBehaviorIndex(store){behaviorIndexes.delete(store);}
+function behaviorIndex(store){
+  const rows=store.behaviors,previous=behaviorIndexes.get(store);
+  if(previous&&previous.rows===rows&&previous.length===rows.length&&previous.first===rows[0]&&previous.last===rows.at(-1))return previous;
+  const byResident=new Map(),byDate=new Map(),byResidentDate=new Map(),stamps=new Map(),search=new Map();
+  for(const row of rows){
+    const key=row.residentKey,date=row.date;
+    if(!byResident.has(key))byResident.set(key,[]);byResident.get(key).push(row);
+    if(!byDate.has(date))byDate.set(date,[]);byDate.get(date).push(row);
+    if(!byResidentDate.has(key))byResidentDate.set(key,new Map());const residentDates=byResidentDate.get(key);
+    if(!residentDates.has(date))residentDates.set(date,[]);residentDates.get(date).push(row);
+    stamps.set(row,rowTimestamp(row));
+  }
+  const compare=(a,b)=>stamps.get(a)<stamps.get(b)?1:stamps.get(a)>stamps.get(b)?-1:0;
+  const sorted=[...rows].sort(compare),residentSorted=new Map([...byResident].map(([key,items])=>[key,[...items].sort(compare)]));
+  const index={rows,length:rows.length,first:rows[0],last:rows.at(-1),byResident,byDate,byResidentDate,sorted,residentSorted,stamps,search,newBehavior:new Map(),newCoverage:new Map()};
+  behaviorIndexes.set(store,index);return index;
+}
+function ownBehaviorRows(store,key,from,to){const rows=key?(behaviorIndex(store).byResident.get(key)??[]):store.behaviors;return rows.filter(row=>(!from||row.date>=from)&&(!to||row.date<=to));}
+export function filterRows(store,period=periodFor(store),filters={}){const index=behaviorIndex(store),search=norm(filters.search).toLocaleLowerCase('en-US'),rows=filters.residentKey?(index.residentSorted.get(filters.residentKey)??[]):index.sorted;return rows.filter(row=>inPeriod(row,period)&&(!filters.unit||(row.unit||store.residents[row.residentKey]?.unit)===filters.unit)&&(!filters.behavior||realBehaviors(row).some(b=>behaviorName(b)===filters.behavior))&&(!search||rowSearchText(store,index,row).includes(search))&&(!filters.directedAtOthers||isDirected(row))&&(!filters.worsened||row.interventions.some(i=>i.outcome==='Worsened'))&&(!filters.noIntervention||hasNoIntervention(row)));}
+function rowSearchText(store,index,row){if(!index.search.has(row))index.search.set(row,`${store.residents[row.residentKey]?.name} ${store.residents[row.residentKey]?.pccId} ${row.behaviors.map(behaviorName).join(' ')} ${(row.interventions??[]).map(i=>`${i.name} ${i.outcome??''}`).join(' ')} ${row.unit??''} ${row.room??''}`.toLowerCase());return index.search.get(row);}
+export const isDirected=row=>realBehaviors(row).some(b=>['E0200A','E0200B'].includes(sectionForBehavior(behaviorName(b))));
+export const hasNoIntervention=row=>realBehaviors(row).length>0&&(row.interventions??[]).some(i=>i.name==='No Interventions Attempted');
+export function categoryOf(behavior){if(typeof behavior==='object'&&CATEGORIES.includes(behavior.category))return behavior.category;return Object.entries(PCC_CATEGORY_BEHAVIORS).find(([,names])=>names.includes(behaviorName(behavior)))?.[0]??'Other';}
+const shiftSchedules=new WeakMap();
+export function setShiftCount(store,count){
+  if(![2,3].includes(count))throw new Error('Choose two or three shifts.');
+  const current=store.settings?.shifts,day=current?.find(shift=>shift.name==='Day')??current?.[0];
+  if(!day||!/^([01]\d|2[0-3]):[0-5]\d$/.test(day.start))throw new Error('Choose the Day shift start time.');
+  if(current.length===count)return store;
+  const shifts=[{...day,name:'Day'},...(count===3?[{name:'Evening',start:'15:00'},{name:'Night',start:'23:00'}]:[{name:'Night',start:'19:00'}])];
+  if(new Set(shifts.map(shift=>shift.start)).size!==shifts.length)throw new Error('Shifts need different start times.');
+  store.settings.shifts=shifts;return store;
+}
+function shiftSchedule(store){const source=store.settings.shifts,known=shiftSchedules.get(source);if(known&&known.signature===source.map(s=>`${s.name}|${s.start}`).join('~'))return known.shifts;const shifts=source.map(s=>({...s,minute:Number(s.start.slice(0,2))*60+Number(s.start.slice(3,5))})).sort((a,b)=>a.minute-b.minute);shiftSchedules.set(source,{signature:source.map(s=>`${s.name}|${s.start}`).join('~'),shifts});return shifts;}
+export function shiftFor(store,date,time){if(!validDate(date)||!/^\d{2}:\d{2}(?::\d{2})?$/.test(time??''))return null;const minutes=Number(time.slice(0,2))*60+Number(time.slice(3,5));if(minutes<0||minutes>=1440||Number(time.slice(3,5))>59||!store.settings.shifts.length)return null;const shifts=shiftSchedule(store);const shift=shifts.filter(s=>s.minute<=minutes).at(-1)??shifts.at(-1);return {name:shift.name,date:minutes<shifts[0].minute?addDays(date,-1):date,start:shift.start,key:`${minutes<shifts[0].minute?addDays(date,-1):date}|${shift.name}`};}
+export function interventionStats(store,period=periodFor(store),resident){const map=new Map(),excluded=Object.fromEntries(NOT_INTERVENTIONS.map(name=>[name,0]));for(const row of filterRows(store,period,{residentKey:resident}))for(const intervention of row.interventions??[]){if(NOT_INTERVENTIONS.includes(intervention.name)){excluded[intervention.name]++;continue;}let stat=map.get(intervention.name);if(!stat){stat={name:intervention.name,tried:0,better:0,same:0,worsened:0,unable:0,outcomes:0};map.set(intervention.name,stat);}stat.tried++;const outcome=intervention.outcome;if(outcome==='Better')stat.better++;else if(outcome==='Same')stat.same++;else if(outcome==='Worsened')stat.worsened++;else if(outcome==='Unable to determine')stat.unable++;if(['Better','Same','Worsened','Unable to determine'].includes(outcome))stat.outcomes++;}const rows=[...map.values()].map(s=>({...s,betterRate:s.tried?s.better/s.tried:0,betterPercent:Math.round(100*s.better/s.tried),samePercent:Math.round(100*s.same/s.tried)})).sort((a,b)=>b.betterRate-a.betterRate||b.tried-a.tried||a.name.localeCompare(b.name));return {rows,excluded,tried:rows.reduce((sum,r)=>sum+r.tried,0),outcomes:rows.reduce((sum,r)=>sum+r.outcomes,0),better:rows.reduce((sum,r)=>sum+r.better,0)};}
+export function workedBest(stats){const row=(Array.isArray(stats)?stats:stats.rows).filter(s=>s.tried>=3).sort((a,b)=>b.betterRate-a.betterRate||b.tried-a.tried||a.name.localeCompare(b.name))[0];return row?{...row,need:UNMET_NEEDS[row.name]??null}:null;}
+export function dailySeries(store,period=periodFor(store),filters={}){
+  const rows=filterRows(store,period,filters),days=period.days??dateRange(period.from,period.to);
+  const count=items=>items.reduce((sum,row)=>sum+realBehaviors(row).filter(b=>!filters.behavior||behaviorName(b)===filters.behavior).length,0);
+  const byDate=new Map();for(const row of rows){if(!byDate.has(row.date))byDate.set(row.date,[]);byDate.get(row.date).push(row);}const series=days.map(date=>({date,value:covered(store,'behaviors',date)?count(byDate.get(date)??[]):null}));
+  const sorted=series.map(d=>d.value).filter(v=>v!==null).sort((a,b)=>a-b),middle=Math.floor(sorted.length/2),median=sorted.length?(sorted.length%2?sorted[middle]:(sorted[middle-1]+sorted[middle])/2):null;
+  const prior=previousPeriod(period),priorComplete=prior.days.length>0&&prior.days.every(date=>covered(store,'behaviors',date));
+  const priorBehaviors=priorComplete?count(filterRows(store,prior,filters)):null;
+  const peakDay=series.filter(day=>day.value>0).reduce((best,day)=>!best||day.value>best.count||(day.value===best.count&&day.date<best.date)?{date:day.date,count:day.value}:best,null);
+  const maxY=Math.max(2,Math.ceil((peakDay?.count??0)/2)*2);
+  return {days:series,median,priorBehaviors,peakDay,maxY,prn:store.prn.filter(p=>inPeriod(p,period)&&(!filters.residentKey||p.residentKey===filters.residentKey)&&covered(store,'prn',p.date)).map(p=>({...p,nonDrugFlag:nonDrugFlag(store,p)}))};
+}
+export function sunday(date){const day=new Date(dateValue(date)).getUTCDay();return addDays(date,-day);}
+export function weeklyTable(store,period=periodFor(store),filters={}){const rows=filterRows(store,period,filters),weeks=uniq((period.days??[]).map(sunday)),names=uniq(rows.flatMap(r=>realBehaviors(r).map(behaviorName))).sort();return {weeks,rows:names.map(name=>{const matching=rows.filter(r=>realBehaviors(r).some(b=>behaviorName(b)===name));return {name,weeks:weeks.map(week=>{const dates=dateRange(week,addDays(week,6)).filter(d=>d>=period.from&&d<=period.to);return {week,count:dates.some(d=>!covered(store,'behaviors',d))?null:matching.filter(r=>sunday(r.date)===week).reduce((sum,r)=>sum+realBehaviors(r).filter(b=>behaviorName(b)===name).length,0)};}),total:matching.reduce((sum,r)=>sum+realBehaviors(r).filter(b=>behaviorName(b)===name).length,0),residents:uniq(matching.map(r=>r.residentKey)).length};})};}
+function metric(rows){const withBehavior=rows.filter(row=>realBehaviors(row).length),stats={residents:uniq(withBehavior.map(r=>r.residentKey)).length,total:uniq(rows.map(r=>r.residentKey)).length,toward:uniq(withBehavior.filter(isDirected).map(r=>r.residentKey)).length};return stats;}
+const arrow=(value,previous)=>previous===null?null:value>previous?'up':value<previous?'down':'same';
+export function dashboard(store,period=periodFor(store)){const rows=filterRows(store,period),previous=previousPeriod(period),oldRows=filterRows(store,previous),current=metric(rows),old=metric(oldRows),priorComplete=!!previous.from&&!missingDates(store,'behaviors',previous.from,previous.to).length,interventions=interventionStats(store,period),priorInterventions=interventionStats(store,previous),last7=periodFor(store,'7'),prior7=previousPeriod(last7);const chartedDaily=p=>{const dates=p.days??[],coveredAll=dates.length===7&&dates.every(d=>covered(store,'behaviors',d));if(!coveredAll)return null;return Object.keys(store.residents).filter(key=>dates.every(date=>(behaviorIndex(store).byResidentDate.get(key)?.get(date)??[]).some(r=>realBehaviors(r).length))).length;};const daily=chartedDaily(last7),oldDaily=chartedDaily(prior7),improvedValue=interventions.outcomes?interventions.better/interventions.outcomes:null,improvedPrevious=priorComplete&&priorInterventions.outcomes?priorInterventions.better/priorInterventions.outcomes:null;const make=(value,total,prior)=>({value,total,previous:prior,direction:value===null?null:arrow(value,prior)});const categoryBars=CATEGORIES.map(name=>({name,count:rows.reduce((sum,row)=>sum+realBehaviors(row).filter(b=>categoryOf(b)===name).length,0)})),shiftBars=store.settings.shifts.map(shift=>({name:shift.name,count:rows.filter(r=>shiftFor(store,r.date,r.time)?.name===shift.name).reduce((sum,r)=>sum+realBehaviors(r).length,0)})),unitNames=uniq(rows.map(r=>r.unit||store.residents[r.residentKey]?.unit||'-')).sort(),unitBars=unitNames.map(name=>({name,count:rows.filter(r=>(r.unit||store.residents[r.residentKey]?.unit||'-')===name).reduce((sum,r)=>sum+realBehaviors(r).length,0)}));return {period,previousPeriod:previous,entries:rows.length,noIntervention:{count:rows.filter(hasNoIntervention).length,total:rows.filter(row=>realBehaviors(row).length).length},behaviors:rows.reduce((sum,r)=>sum+realBehaviors(r).length,0),residentsWithBehaviors:make(current.residents,current.total,priorComplete?old.residents:null),towardOthers:make(current.toward,current.total,priorComplete?old.toward:null),improved: {...make(improvedValue,interventions.outcomes,improvedPrevious),better:interventions.better,percent:improvedValue===null?null:Math.round(improvedValue*100)},chartedDaily:make(daily,current.total,oldDaily),categoryBars,shiftBars,unitBars};}
+export function latestReview(store,key){return store.reviews.filter(r=>r.residentKey===key).sort((a,b)=>b.savedAt.localeCompare(a.savedAt)).at(0)??null;}
+export function reviewOutcomes(store){
+  const result={reviewed:0,counted:0,rows:[],fewer:0,same:0,more:0,pendingRecent:0,pendingCoverage:0};
+  const through=throughDate(store,'behaviors');
+  for(const [key,resident]of Object.entries(store.residents)){
+    const review=latestReview(store,key);if(!review)continue;
+    result.reviewed++;
+    const reviewDate=localWallClockStamp(review.savedAt).slice(0,10);
+    if(!through){result.pendingCoverage++;continue;}
+    const elapsed=(dateValue(through)-dateValue(reviewDate))/DAY;
+    if(elapsed<7){result.pendingRecent++;continue;}
+    const days=Math.min(elapsed,30),beforeFrom=addDays(reviewDate,-days),beforeTo=addDays(reviewDate,-1),afterFrom=addDays(reviewDate,1),afterTo=addDays(reviewDate,days);
+    if(missingDates(store,'behaviors',beforeFrom,beforeTo).length||missingDates(store,'behaviors',afterFrom,afterTo).length){result.pendingCoverage++;continue;}
+    const count=(from,to)=>ownBehaviorRows(store,key,from,to).reduce((sum,row)=>sum+realBehaviors(row).length,0);
+    const before=count(beforeFrom,beforeTo),after=count(afterFrom,afterTo);
+    result.rows.push({resident,key,review,reviewDate,days,before,after});
+    result[after<before?'fewer':after===before?'same':'more']++;
+  }
+  result.rows.sort((a,b)=>Number(b.after>b.before)-Number(a.after>a.before)||a.reviewDate.localeCompare(b.reviewDate)||a.key.localeCompare(b.key));
+  result.counted=result.rows.length;
+  return result;
+}
+export function isNewBehavior(store,row,name){const from=addDays(row.date,-30),to=addDays(row.date,-1),index=behaviorIndex(store),coverageKey=JSON.stringify(store.coverage.behaviors),key=JSON.stringify([row.residentKey,from,rowTimestamp(row),name,coverageKey]);if(index.newBehavior.has(key))return index.newBehavior.get(key);const coverageCacheKey=JSON.stringify([row.date,coverageKey]);if(!index.newCoverage.has(coverageCacheKey))index.newCoverage.set(coverageCacheKey,!missingDates(store,'behaviors',from,to).length);const value=index.newCoverage.get(coverageCacheKey)&&!(index.byResident.get(row.residentKey)??[]).some(prior=>prior.date>=from&&rowTimestamp(prior)<rowTimestamp(row)&&realBehaviors(prior).some(b=>behaviorName(b)===name));index.newBehavior.set(key,value);return value;}
+export function risingFlag(store,key){const week=periodFor(store,'7'),prior=previousPeriod(week);if(week.days.length!==7||prior.days.length!==7||missingDates(store,'behaviors',prior.from,week.to).length)return null;const review=latestReview(store,key);if(review&&localWallClockStamp(review.savedAt)>=`${week.from}T00:00:00`)return null;const count=period=>filterRows(store,period,{residentKey:key}).reduce((total,row)=>total+realBehaviors(row).length,0),current=count(week),previous=count(prior);return current>=previous*2&&current>=previous+3?{current,previous,hover:`This week ${current} · last week ${previous}`}:null;}
+export function sinceReviewRows(store,key,period=periodFor(store)){const review=latestReview(store,key),cutoff=review?.reviewedThrough||review?.savedAt;return filterRows(store,period,{residentKey:key}).filter(r=>!cutoff||rowTimestamp(r)>cutoff.slice(0,19));}
+export function reviewFlags(store,key,period=periodFor(store)){const rows=sinceReviewRows(store,key,period),flags=[];if(rows.some(isDirected))flags.push('Directed at others');if(rows.some(r=>realBehaviors(r).some(b=>isNewBehavior(store,r,behaviorName(b)))))flags.push('New behavior');if(rows.some(r=>(r.interventions??[]).some(i=>i.outcome==='Worsened')))flags.push('Worsened after intervention');if(rows.some(hasNoIntervention))flags.push('No intervention');if(risingFlag(store,key))flags.push('Rising');return flags;}
+export function mostOften(store,key,period=periodFor(store)){const rows=filterRows(store,period,{residentKey:key}).filter(r=>/^\d{2}:\d{2}/.test(r.time??'')),points=rows.flatMap(r=>realBehaviors(r).map(()=>Number(r.time.slice(0,2))*60+Number(r.time.slice(3,5))));if(!points.length)return null;let best={start:0,count:-1,total:points.length};for(const start of uniq(points).sort((a,b)=>a-b)){const count=points.filter(m=>(m-start+1440)%1440<240).length;if(count>best.count)best={start,count,total:points.length};}return {...best,end:(best.start+240)%1440,startTime:`${String(Math.floor(best.start/60)).padStart(2,'0')}:${String(best.start%60).padStart(2,'0')}`,endTime:`${String(Math.floor(((best.start+240)%1440)/60)).padStart(2,'0')}:${String((best.start+240)%60).padStart(2,'0')}`};}
+export function residentSummary(store,key,period=periodFor(store)){const resident=store.residents[key],rows=filterRows(store,period,{residentKey:key}),since=sinceReviewRows(store,key,period),interventions=interventionStats(store,period,key),review=latestReview(store,key),outcomes=since.flatMap(realInterventions).filter(i=>['Better','Same','Worsened','Unable to determine'].includes(i.outcome));return {resident,key,rows,latest:rows.find(r=>realBehaviors(r).length)??rows[0]??null,review,lastReview:review,flags:reviewFlags(store,key,period),rising:risingFlag(store,key),sinceReview:since.reduce((sum,r)=>sum+realBehaviors(r).length,0),sinceReviewRows:since,better:outcomes.filter(i=>i.outcome==='Better').length,outcomes:outcomes.length,interventions,workedBest:workedBest(interventions),window:mostOften(store,key,period),refusingCare:since.some(r=>realBehaviors(r).some(b=>behaviorName(b)==='Refusing Care')),directedAtOthers:since.some(isDirected),reviews:store.reviews.filter(r=>r.residentKey===key).sort((a,b)=>b.savedAt.localeCompare(a.savedAt))};}
+export function residentReviewList(store,period=periodFor(store)){return Object.keys(store.residents).map(key=>residentSummary(store,key,period)).filter(r=>r.flags.length).sort((a,b)=>(b.latest?.date??'').localeCompare(a.latest?.date??'')||a.resident.name.localeCompare(b.resident.name));}
+export function appendReview(store,input){if(!store.residents[input.residentKey])throw new Error('Choose a resident.');if(!norm(input.author))throw new Error('A review author is needed.');if(!input.savedAt||!Number.isFinite(Date.parse(input.savedAt)))throw new Error('A review save time is needed.');const review={...copy(input),id:input.id??`review-${input.residentKey}-${input.savedAt}`,reviewedThrough:input.reviewedThrough??reviewCutoff(store,input.savedAt),context:norm(input.context),note:norm(input.note),investigated:Object.fromEntries(INVESTIGATE.map(key=>[key,!!input.investigated?.[key]])),carePlanKardex:!!input.carePlanKardex};if(store.reviews.some(r=>r.id===review.id))throw new Error('That review already exists.');store.reviews.push(review);return review;}
+export function setLongStay(store,key,value){if(!store.residents[key])throw new Error('Choose a resident.');store.residents[key].longStay=!!value;return store;}
+function itemDays(store,key,item,from,to){const days=dateRange(from,to),rows=ownBehaviorRows(store,key,from,to);return days.map(date=>({date,value:covered(store,'behaviors',date)?rows.some(row=>row.date===date&&realBehaviors(row).some(b=>item.behaviors.includes(behaviorName(b)))):null}));}
+function refusalReviewFor(store,key,from,ard){
+  if(!from)return null;
+  const through=addDays(ard,14);
+  return store.reviews.filter(review=>{
+    if(review.residentKey!==key||!['yes','no'].includes(review.refusalAgainstGoals)||!Number.isFinite(Date.parse(review.savedAt)))return false;
+    const date=localWallClockStamp(review.savedAt).slice(0,10);return date>=from&&date<=through;
+  }).sort((a,b)=>Date.parse(b.savedAt)-Date.parse(a.savedAt))[0]??null;
+}
+export function sectionE(store,key,ard,priorArd=null){
+  const from=validDate(ard)?addDays(ard,-6):null,currentMissing=from?missingDates(store,'behaviors',from,ard):[],priorFrom=validDate(priorArd)?addDays(priorArd,-6):null,priorMissing=priorFrom?missingDates(store,'behaviors',priorFrom,priorArd):[],priorInvalid=!!(from&&priorFrom&&priorArd>=from),complete=!!from&&!currentMissing.length,priorComplete=!!priorFrom&&!priorInvalid&&!priorMissing.length;
+  const refusalReview=refusalReviewFor(store,key,from,ard);
+  const rows=SECTION_E.map(item=>{const grid=from?itemDays(store,key,item,from,ard):[],days=grid.filter(d=>d.value===true).length,priorGrid=priorFrom?itemDays(store,key,item,priorFrom,priorArd):[],priorDays=priorGrid.filter(d=>d.value===true).length,support=complete?(item.binary?(days?'Check':'Not checked'):days===0?0:days<=3?1:days<=6?2:3):null,againstGoals=item.code==='E0800'&&refusalReview?.refusalAgainstGoals==='no'?{support:0,supportLabel:'0 · Not against goals',hover:`Review ${shortDate(localWallClockStamp(refusalReview.savedAt).slice(0,10))}: refusal not against the resident's goals. Not coded at E0800.`,refusalReview}:{};return {...item,grid,days:complete?days:null,observedDays:days,prior:priorComplete?priorDays:null,priorGrid,support,...againstGoals};});
+  let change=null;if(priorFrom){const up=[],down=[];if(complete&&priorComplete)for(const row of rows){if(row.days>row.prior)up.push(row.code);if(row.days<row.prior)down.push(row.code);}change={value:!complete||!priorComplete?'-':up.length&&down.length?'-':up.length?'Worse':down.length?'Improved':'Same',up,down,mixed:!!(up.length&&down.length),missing:uniq([...currentMissing,...priorMissing]),priorInvalid};}
+  const mapped=new Set(SECTION_E.flatMap(item=>item.behaviors)),outside=new Map(),lookbackRows=from?ownBehaviorRows(store,key,from,ard):[];
+  for(const row of lookbackRows)for(const b of realBehaviors(row)){const name=behaviorName(b);if(!mapped.has(name))outside.set(name,(outside.get(name)??0)+1);}
+  const agitatedDays=uniq(lookbackRows.filter(row=>realBehaviors(row).some(b=>behaviorName(b)==='Agitated')).map(row=>row.date)).length;
+  return {ard,from,priorArd:priorFrom?priorArd:null,priorFrom,complete,priorComplete,priorInvalid,priorBefore:from,missing:currentMissing,priorMissing,coverageRanges:mergeCoverage(store.coverage.behaviors),agitatedDays,rows,change,notInSectionE:[...outside].map(([name,count])=>({name,count}))};
+}
+export function qualityMeasure(store){const through=throughDate(store,'behaviors'),from=through?addDays(through,-6):null,residentKeys=uniq((from?ownBehaviorRows(store,null,from,through):[]).map(r=>r.residentKey)),longStay=residentKeys.filter(key=>store.residents[key]?.longStay),notMarked=residentKeys.filter(key=>!store.residents[key]?.longStay),missing=from?missingDates(store,'behaviors',from,through):[],complete=!!from&&!missing.length;const qualifying=longStay.filter(key=>sectionE(store,key,through).rows.some(r=>['E0200A','E0200B','E0200C','E0800','E0900'].includes(r.code)&&Number(r.support)>0));return {from,through,complete,missing,value:complete?qualifying.length:null,total:longStay.length,percent:complete&&longStay.length?Math.round(qualifying.length/longStay.length*100):null,residents:qualifying.map(key=>store.residents[key]),notMarked:notMarked.map(key=>store.residents[key])};}
+export function strengthValue(strength){const m=norm(strength).match(/^(\d+(?:\.\d+)?)\s*(mcg|mg|g)\b/i);if(!m||/\//.test(strength))return null;return Number(m[1])*({mcg:.001,mg:1,g:1000}[m[2].toLowerCase()]);}
+export function addMark(store,input){if(!store.residents[input.residentKey])throw new Error('Choose a resident.');if(!['gdr-attempt','gdr-contraindicated','extension'].includes(input.type)||!validDate(input.date)||!norm(input.drugKey)||!norm(input.author))throw new Error('The mark is incomplete.');if(input.type==='extension'){if(!validDate(input.untilDate)||input.untilDate<input.date)throw new Error('Choose an extension end date on or after its date.');const medications=store.orders.filter(o=>o.residentKey===input.residentKey&&drugKey(o)===canonicalDrugKey(input.drugKey));if(medications.some(o=>o.psychotropicClass==='antipsychotic'))throw new Error('Antipsychotic PRN orders do not use an extension mark.');}let serial=store.marks.length+1;while(store.marks.some(m=>m.id===`mark-${serial}-${input.date}`))serial++;const mark={...copy(input),drugKey:canonicalDrugKey(input.drugKey),id:input.id??`mark-${serial}-${input.date}`};if(store.marks.some(m=>m.id===mark.id))throw new Error('That mark already exists.');store.marks.push(mark);return mark;}
+export function removeMark(store,id){const index=store.marks.findIndex(mark=>mark.id===id);if(index<0)throw new Error('That mark is no longer available.');return store.marks.splice(index,1)[0];}
+const quarter=date=>`${date.slice(0,4)}-${Math.floor((Number(date.slice(5,7))-1)/3)}`;
+export function gdrWindow(started,asOf,attempts=[],contraindications=[]){
+  if(!validDate(started)||!validDate(asOf)||asOf<started)return null;
+  const windows=[];
+  for(let index=0;index<200;index++){
+    const from=addMonths(started,index*12);if(from>asOf)break;
+    const to=addDays(addMonths(started,(index+1)*12),-1),applicable=attempts.filter(a=>validDate(a.date)&&a.date>=from&&a.date<=to&&a.date<=asOf),contra=contraindications.some(c=>validDate(c.date)&&c.date<=asOf&&((c.windowStart??(c.date>=from&&c.date<=to?from:null))===from));
+    let met=contra;if(!met&&index===0)met=applicable.some(a=>applicable.some(b=>a.date<b.date&&quarter(a.date)!==quarter(b.date)&&b.date>=addMonths(a.date,1)));else if(!met)met=applicable.length>0;
+    const endQuarterStart=`${to.slice(0,4)}-${String(Math.floor((Number(to.slice(5,7))-1)/3)*3+1).padStart(2,'0')}-01`,previousQuarterEnd=addDays(endQuarterStart,-1),monthBeforeEnd=addMonths(to,-1),firstDue=previousQuarterEnd<monthBeforeEnd?previousQuarterEnd:monthBeforeEnd,attemptNumber=index===0&&applicable.length?2:1,due=index===0&&attemptNumber===1?firstDue:to;
+    windows.push({from,to,due,firstDue:index===0?firstDue:null,index,needed:index===0?2:1,attemptNumber,met,contraindicated:contra,attempts:applicable});
+  }
+  const current=windows.find(w=>!w.met)??windows.at(-1);return {...current,windows,overdue:!current.met&&asOf>current.due,overdueSince:!current.met&&asOf>current.due?addDays(current.due,1):null};
+}
+function annualGdrFromKnownEvent(asOf,attempts,contraindications){
+  const events=[...attempts.map(a=>({...a,type:'gdr-attempt'})),...contraindications.map(c=>({...c,type:'gdr-contraindicated'}))].filter(e=>validDate(e.date)&&e.date<=asOf).sort((a,b)=>a.date.localeCompare(b.date));
+  const latest=events.at(-1);if(!latest)return {unknown:true,from:null,to:null,due:null,index:null,needed:1,attemptNumber:1,met:false,contraindicated:false,attempts:[],windows:[],overdue:false,overdueSince:null};
+  const due=addMonths(latest.date,12),window={from:latest.date,to:due,due,index:1,needed:1,attemptNumber:1,met:false,contraindicated:false,attempts:attempts.filter(a=>validDate(a.date)&&a.date<=asOf),lastGdr:latest,annualFromKnownEvent:true};
+  return {...window,unknown:false,windows:[window],overdue:asOf>due,overdueSince:asOf>due?addDays(due,1):null};
+}
+const seenDates=order=>uniq([...(order.seenOn??[]),order.snapshotDate].filter(validDate)).sort();
+function residentFirstOrderListingDate(store,resident){
+  const date=resident?.firstOrderListingDate;if(date===undefined)return null;
+  if(!validDate(date)||!(store.coverage?.orders??[]).some(range=>range.from===date&&range.to===date))throw new Error('A resident first Order Listing date is invalid.');
+  const ownFirstDate=store.orders.filter(order=>order.residentKey===resident.key).flatMap(seenDates).sort()[0];
+  if(ownFirstDate&&date>ownFirstDate)throw new Error('A resident first Order Listing date is after an observed order.');
+  return date;
+}
+// Re-evaluate stored Order Listing eligibility from its printed source text.
+// Older V1 files can retain a psychotropic class/name on monitoring rows.
+// Keep those records intact; they do not establish a medication or its status.
+function isStoredMedicationOrder(order){return (order.orderCategory===undefined||norm(order.orderCategory).toLowerCase()==='pharmacy')&&!!firstPrintedMedicationStrength(norm(order.orderText));}
+export function orderStatusDisposition(order){const status=norm(typeof order==='string'?order:order?.status).toLowerCase().replace(/\s+/g,' ');if(status==='active')return 'active';if(/^(on hold|hold|held|suspended)$/.test(status))return 'hold';if(/^(discontinued|inactive|completed|stopped|cancelled|canceled|expired|struck out|void|voided|d\/c|dc)$/.test(status))return 'closed';return 'unknown';}
+export function nonDrugFlag(store,dose,statusConflicts=orderStatusConflicts(store,throughDate(store,'orders'))){if(!dose.psychotropicClass||dose.pain===true||!covered(store,'behaviors',dose.date)||!covered(store,'prn',dose.date))return null;const shift=shiftFor(store,dose.date,dose.time);if(!shift)return null;const attempted=(behaviorIndex(store).byResident.get(dose.residentKey)??[]).some(row=>covered(store,'behaviors',row.date)&&shiftFor(store,row.date,row.time)?.key===shift.key&&realInterventions(row).length>0);if(attempted)return null;if(missingDates(store,'behaviors',shift.date,dose.date).length)return null;const coverage=coverageSummary(store),knownOrders=store.orders.filter(o=>isStoredMedicationOrder(o)&&o.residentKey===dose.residentKey&&drugKey(o)===drugKey(dose)),currentOrders=knownOrders.filter(o=>(o.seenOn??[o.snapshotDate]).includes(coverage.orders)),stale=coverage.ordersStale||currentOrders.some(o=>statusConflicts.has(o))||!!(coverage.orders&&knownOrders.length&&!currentOrders.some(o=>orderStatusDisposition(o)==='active'));return {type:'non-drug',label:`${gdrDateLabel(dose.date,coverage.behaviors??coverage.orders??coverage.prn??dose.date)}, no non-drug attempt that shift`,tone:stale?'grey':'black',counted:!stale,date:dose.date,source:SOURCES.cms,hover:'CMS Appendix PP: non-drug approaches are considered first unless contraindicated. The attempt may be in eMAR or notes outside POC; check there.'};}
+function groupedNonDrugFlag(store,resident,key,statusConflicts){const through=throughDate(store,'prn');if(!through)return null;const from=addDays(through,-29),flags=store.prn.filter(dose=>dose.residentKey===resident&&drugKey(dose)===key&&dose.date>=from&&dose.date<=through).map(dose=>nonDrugFlag(store,dose,statusConflicts)).filter(Boolean);if(!flags.length)return null;const dates=uniq(flags.map(flag=>flag.date)).sort(),stale=flags.some(flag=>!flag.counted);return {...flags[0],label:`${flags.length} ${flags.length===1?'dose':'doses'}, no non-drug attempt that shift`,tone:stale?'grey':'black',counted:!stale,count:flags.length,dates,hover:`Last 30 days: ${dates.map(date=>gdrDateLabel(date,through)).join(', ')}. ${flags[0].hover}`};}
+const gdrDateLabel=(date,asOf)=>`${shortDate(date)}${date.slice(0,4)!==asOf.slice(0,4)?`, ${date.slice(0,4)}`:''}`;
+export function psychotropics(store,resident){
+  const coverage=coverageSummary(store),through=coverage.orders,statusConflicts=orderStatusConflicts(store,through),stale=coverage.ordersStale,reportDate=coverage.behaviors??through??coverage.prn,rows=[],groups=new Map();
+  for(const order of store.orders.filter(o=>o.psychotropicClass&&isStoredMedicationOrder(o)&&(!resident||o.residentKey===resident))){const key=`${order.residentKey}|${drugKey(order)}`;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(order);}
+  for(const history of groups.values()){
+    history.sort((a,b)=>(seenDates(a)[0]??'').localeCompare(seenDates(b)[0]??'')||(a.revisionDate||'').localeCompare(b.revisionDate||''));
+    const activeOrders=history.filter(o=>seenDates(o).includes(through)&&orderStatusDisposition(o)!=='closed'),latest=activeOrders.at(-1);if(!latest)continue;
+    const statusConflict=activeOrders.some(o=>statusConflicts.has(o)),explicitlyActive=activeOrders.filter(o=>orderStatusDisposition(o)==='active'),paused=stale||statusConflict||!explicitlyActive.length,onHold=!statusConflict&&!explicitlyActive.length&&activeOrders.some(o=>orderStatusDisposition(o)==='hold'),statusUncertain=statusConflict||!explicitlyActive.length&&!onHold,sourceStatus=uniq((statusConflict?history.filter(o=>seenDates(o).includes(through)):activeOrders).map(o=>norm(o.status)||'Status not provided')).join('; '),scheduledOrders=activeOrders.filter(o=>!o.prn),scheduledHistory=history.filter(o=>!o.prn),gdrPaused=stale||statusConflict||!explicitlyActive.some(o=>!o.prn);
+    const key=drugKey(latest),residentKey=latest.residentKey,residentOrders=store.orders.filter(o=>o.residentKey===residentKey),explicitFirstListingDate=residentFirstOrderListingDate(store,store.residents[residentKey]),residentListingDates=uniq([...residentOrders.flatMap(seenDates),...(explicitFirstListingDate?[explicitFirstListingDate]:[])]).sort(),firstOrderDate=residentListingDates[0]??null,startHistory=scheduledOrders.length?scheduledHistory:history,firstSeenDate=startHistory.flatMap(seenDates).sort()[0]??null,startedKnown=!!(firstOrderDate&&firstSeenDate&&firstSeenDate>firstOrderDate),lastAbsentOrderDate=residentListingDates.filter(date=>date<firstSeenDate).at(-1)??null,firstAppearanceOrders=startHistory.filter(order=>seenDates(order).includes(firstSeenDate)),firstRevisions=firstAppearanceOrders.map(order=>order.revisionDate),startedFromRevision=!!(startedKnown&&lastAbsentOrderDate&&firstRevisions.length&&firstRevisions.every(date=>validDate(date)&&date>lastAbsentOrderDate&&date<=firstSeenDate)),started=startedKnown?(startedFromRevision?[...firstRevisions].sort()[0]:firstSeenDate):null,startedBefore=startedKnown?null:firstOrderDate,marks=store.marks.filter(m=>markMatches(m,residentKey,key)),changes=[],attempts=[];
+    let previous=null;
+    for(const order of history){
+      if(previous&&order.revisionDate!==previous.revisionDate&&order.orderText!==previous.orderText){
+        const to=seenDates(order)[0],from=seenDates(previous).filter(date=>date<to).at(-1);
+        if(from&&to){
+          const a=strengthValue(previous.strength),b=strengthValue(order.strength),knownDate=validDate(order.revisionDate)&&order.revisionDate>from&&order.revisionDate<=to?order.revisionDate:null,change={date:knownDate,from,to,gap:to>addDays(from,1),previousStrength:previous.strength||'',strength:order.strength||'',reduction:a!==null&&b!==null&&b<a&&previous.frequency===order.frequency&&previous.prn===order.prn&&!seenDates(previous).includes(to)&&norm(previous.orderText).replace(norm(previous.strength),'[strength]')===norm(order.orderText).replace(norm(order.strength),'[strength]')};
+          change.label=knownDate?(a!==null&&b!==null?`${previous.strength} to ${order.strength}`:'changed'):`changed between ${gdrDateLabel(from,reportDate??to)} and ${gdrDateLabel(to,reportDate??to)}`;changes.push(change);
+          if(change.reduction&&!order.prn)attempts.push({date:knownDate??to,from,to,parsed:true,observedDate:!knownDate});
+        }
+      }
+      previous=order;
+    }
+    attempts.push(...marks.filter(m=>m.type==='gdr-attempt'));
+    const contraindications=marks.filter(m=>m.type==='gdr-contraindicated'),gdr=scheduledOrders.length&&through?(startedKnown?gdrWindow(started,through,attempts,contraindications):annualGdrFromKnownEvent(through,attempts,contraindications)):null,flags=[],prnStarted=activeOrders.filter(o=>o.prn).map(o=>o.revisionDate).filter(validDate).sort()[0]??null;
+    if(activeOrders.some(o=>o.prn)&&prnStarted&&through){const days=Math.floor((dateValue(through)-dateValue(prnStarted))/DAY)+1,extension=latest.psychotropicClass!=='antipsychotic'&&marks.some(m=>m.type==='extension'&&m.date<=through&&m.untilDate>=through),prnPaused=stale||statusConflict||!explicitlyActive.some(o=>o.prn);if(days>14&&!extension)flags.push({type:'prn14',label:'PRN past 14 days',days,tone:prnPaused?'grey':'wine',counted:!prnPaused,source:SOURCES.cms,hover:latest.psychotropicClass==='antipsychotic'?'CMS Appendix PP: PRN antipsychotic orders are limited to 14 days. A new order follows a prescriber evaluation.':'CMS Appendix PP: PRN psychotropic orders are limited to 14 days unless the prescriber documents a rationale and duration.'});}
+    if(gdr&&!gdr.met){
+      const prefix=gdr.index===0?`GDR ${gdr.attemptNumber} of 2`:'GDR',label=gdr.unknown?'Last GDR not known':`${prefix} ${gdr.overdue?'overdue since':'due by'} ${gdrDateLabel(gdr.due,reportDate??through)}`;
+      flags.push({type:'gdr',label,...(gdr.from?{windowStart:gdr.from}:{}),due:gdr.due,tone:gdrPaused?'grey':gdr.overdue?'wine':'black',counted:!gdrPaused,source:SOURCES.cms,hover:gdr.unknown?'The medication was already present on this resident’s first imported Order Listing. Check the last GDR in PCC; no start or prior attempt is inferred.':'CMS Appendix PP; Andi-approved scheduling: two first-year attempts in separate calendar quarters, at least one calendar month apart. The first deadline reserves a later quarter and month; annual review follows a known GDR event when the start is unknown.'});
+    }
+    const nonDrug=groupedNonDrugFlag(store,residentKey,key,statusConflicts);if(nonDrug)flags.push(nonDrug);
+    rows.push({resident:store.residents[residentKey],residentKey,drugKey:key,medicationKey:key,marks,order:latest,activeOrders,prnStarted,onHold,statusUncertain,statusConflict,sourceStatus,flagsPaused:paused,drugName:latest.drugName||latest.orderText,strength:latest.strength||'',frequency:latest.frequency||'',psychotropicClass:latest.psychotropicClass,prn:activeOrders.some(o=>o.prn),started,startedKnown,startedBefore,firstOrderDate,firstSeenDate,lastAbsentOrderDate,startedFromRevision,lastChange:changes.at(-1)??null,history,changes,gdr,flags,stale});
+  }
+  for(const dose of store.prn.filter(p=>p.psychotropicClass&&(!resident||p.residentKey===resident))){if(rows.some(r=>r.residentKey===dose.residentKey&&r.drugKey===drugKey(dose)))continue;const flag=groupedNonDrugFlag(store,dose.residentKey,drugKey(dose),statusConflicts),flags=flag?[flag]:[];rows.push({resident:store.residents[dose.residentKey],residentKey:dose.residentKey,drugKey:drugKey(dose),medicationKey:drugKey(dose),marks:store.marks.filter(m=>markMatches(m,dose.residentKey,drugKey(dose))),order:null,activeOrders:[],prnStarted:null,onHold:false,statusUncertain:false,sourceStatus:'',flagsPaused:stale,drugName:dose.drugName,strength:'',frequency:'',psychotropicClass:dose.psychotropicClass,prn:true,started:null,startedKnown:false,startedBefore:null,firstOrderDate:null,firstSeenDate:null,lastAbsentOrderDate:null,startedFromRevision:false,lastChange:null,history:[],changes:[],gdr:null,flags,stale});}
+  const sorted=rows.sort((a,b)=>a.resident.name.localeCompare(b.resident.name)||a.drugName.localeCompare(b.drugName));return {rows:sorted,stale,through,exists:!!(through||coverage.prn),needAction:sorted.reduce((sum,row)=>sum+row.flags.filter(flag=>flag.counted&&flag.tone==='wine').length,0),watch:sorted.reduce((sum,row)=>sum+row.flags.filter(flag=>flag.counted&&flag.tone==='black').length,0)};
+}

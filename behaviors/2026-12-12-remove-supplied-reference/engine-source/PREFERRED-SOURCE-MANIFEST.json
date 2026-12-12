@@ -1,0 +1,729 @@
+{
+  "version": "0.1.18",
+  "sourceCommit": "015273820340d23d133c76ce67773a89c384076f",
+  "upstreamRepository": "https://github.com/andinyx42069/lodestone-report-engine",
+  "tag": "report-engine-v0.1.18",
+  "tarball": "releases/report-engine/andinyx42069-report-engine-0.1.18.tgz",
+  "tarballSha256": "3071abd5a22f1f43537d660f1752b487a14e39b8b64b4b7ce18f976d3526a385",
+  "geometryResolverUnchanged": true,
+  "geometryResolverScope": "Brand aliases, first printed strength fallback and psychiatric-indication precedence; physical geometry/source ownership and PDF reader remain unchanged.",
+  "preferredSourceRoot": "snapshot",
+  "preferredSource": [
+    {
+      "path": "snapshot/.gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:.gitattributes"
+    },
+    {
+      "path": "snapshot/.github/workflows/verify.yml",
+      "bytes": 371,
+      "sha256": "3bd3c1ad8a4f33b44cb8ce686f9b405f0a146b963cdebb8fbca01ef6db201a05",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:.github/workflows/verify.yml"
+    },
+    {
+      "path": "snapshot/.gitignore",
+      "bytes": 56,
+      "sha256": "fb5673db50092362dd9442bc2d90f34f9e2ea2f8113dd8e7f8e9538bb9268cd2",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:.gitignore"
+    },
+    {
+      "path": "snapshot/.npmrc",
+      "bytes": 60,
+      "sha256": "6e55aa84f7394184d4e5b26e38bbc5dcb099de321e5ceca2ddad0474a2a66ec5",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:.npmrc"
+    },
+    {
+      "path": "snapshot/AGENTS.md",
+      "bytes": 1109,
+      "sha256": "9b0de0fb9d5b77449f10f1ae9cfdbac862c0d399fa7aadb31238ffce348424ad",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:AGENTS.md"
+    },
+    {
+      "path": "snapshot/PROVENANCE.json",
+      "bytes": 20857,
+      "sha256": "67dd5043877f1f2cec314f4497e5a1b30df73d2eb98c51ab4dad6b0df6b8a003",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:PROVENANCE.json"
+    },
+    {
+      "path": "snapshot/README.md",
+      "bytes": 4747,
+      "sha256": "0a3f0aa55e2d51ea8a471e2d674ecf1397d2f53e3a54e0aaabc03aa55152e26d",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:README.md"
+    },
+    {
+      "path": "snapshot/SOURCE-MANIFEST.json",
+      "bytes": 17941,
+      "sha256": "2b85fbbac8785541e77eef7576d7b5970a32ca0908e5bf895de33f08602794a2",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:SOURCE-MANIFEST.json"
+    },
+    {
+      "path": "snapshot/docs/DATA-HANDLING.md",
+      "bytes": 863,
+      "sha256": "599b59affd836ae360ac5c52ba5d6c30f1e73989e6ba4ef26fd08cdf72b826b1",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:docs/DATA-HANDLING.md"
+    },
+    {
+      "path": "snapshot/docs/LICENSE-STATUS.md",
+      "bytes": 887,
+      "sha256": "04099ac0de04fcbcc82b48609725d0d172ba17c50ba9c95e0ad729cfbbf0b057",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:docs/LICENSE-STATUS.md"
+    },
+    {
+      "path": "snapshot/docs/MEDICATIONS-0.1.17.md",
+      "bytes": 2139,
+      "sha256": "687f7f4f4070851bf6143ab7ccafdeb61f43832aab466801b25885e9dec10955",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:docs/MEDICATIONS-0.1.17.md"
+    },
+    {
+      "path": "snapshot/docs/MEDICATIONS-0.1.18.md",
+      "bytes": 2315,
+      "sha256": "78d30d36781d2e1eff5930bc35bd89038a9aaaa5a0fda9e74cced1930c1d4f83",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:docs/MEDICATIONS-0.1.18.md"
+    },
+    {
+      "path": "snapshot/docs/ORDER-GEOMETRY.md",
+      "bytes": 13664,
+      "sha256": "07f363948df6017951ccf31be757ae56959c4b51fdff8049dc89d003352eac11",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:docs/ORDER-GEOMETRY.md"
+    },
+    {
+      "path": "snapshot/docs/PRN-GEOMETRY.md",
+      "bytes": 12319,
+      "sha256": "d91c3114841042c5e2d11681fbdfdf26628326d181144847dc8e5756fbd08080",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:docs/PRN-GEOMETRY.md"
+    },
+    {
+      "path": "snapshot/docs/VERIFICATION.md",
+      "bytes": 1987,
+      "sha256": "f1e1ca73d7f2e5405b28d6c2a4c99294e1a6b86c0d1f85bdf15df7f44404223d",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:docs/VERIFICATION.md"
+    },
+    {
+      "path": "snapshot/package-lock.json",
+      "bytes": 9816,
+      "sha256": "0fd2206459c800b65fed152ab23ddad5c891e4a85eb8bd150af64e8168476916",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:package-lock.json"
+    },
+    {
+      "path": "snapshot/package.json",
+      "bytes": 964,
+      "sha256": "20936cf1f68593f448a43e4a0a27bb7a6482cdb0eb6b8c48efe12ecc2fe9fcfd",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:package.json"
+    },
+    {
+      "path": "snapshot/packages/pdf-reader/package.json",
+      "bytes": 810,
+      "sha256": "95d97d0f0c4945ebc0de094f62d8bade307921dacbe2491e4b5b795a2645d9de",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/pdf-reader/package.json"
+    },
+    {
+      "path": "snapshot/packages/pdf-reader/src/browser.ts",
+      "bytes": 626,
+      "sha256": "8299996e9b8e9a7ac332c462b36d6502849713dd8014cf878207dbf4f2d2ddb5",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/pdf-reader/src/browser.ts"
+    },
+    {
+      "path": "snapshot/packages/pdf-reader/src/index.ts",
+      "bytes": 23491,
+      "sha256": "492ccbfebf70327f7ac21a4a01bd17535d7cde94cd7d6f9d21bbdc3168d0112f",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/pdf-reader/src/index.ts"
+    },
+    {
+      "path": "snapshot/packages/pdf-reader/src/orderDrawingText.ts",
+      "bytes": 10374,
+      "sha256": "81e056011990f26583992ded2fdeea783a27feb4a85644a65abf740d40bd2d00",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/pdf-reader/src/orderDrawingText.ts"
+    },
+    {
+      "path": "snapshot/packages/pdf-reader/src/orderFontDependency.ts",
+      "bytes": 1467,
+      "sha256": "0d45b5b2684cca37d0ff3c7d7eb961f811fcc8ae37d2d8e55a2b755fb62de0fc",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/pdf-reader/src/orderFontDependency.ts"
+    },
+    {
+      "path": "snapshot/packages/pdf-reader/src/pdfjsDistLegacy.d.ts",
+      "bytes": 371,
+      "sha256": "cd86593e5045fe7e56c6183ccf5671947a62b2ceea107256b3af6d05422aacea",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/pdf-reader/src/pdfjsDistLegacy.d.ts"
+    },
+    {
+      "path": "snapshot/packages/pdf-reader/src/standalone.ts",
+      "bytes": 626,
+      "sha256": "8299996e9b8e9a7ac332c462b36d6502849713dd8014cf878207dbf4f2d2ddb5",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/pdf-reader/src/standalone.ts"
+    },
+    {
+      "path": "snapshot/packages/pdf-reader/test/behavior-location.mjs",
+      "bytes": 908,
+      "sha256": "b7e47e75f1a18137972528c6b89a1f7692499b2277a03e5ab9cb474b92dd83ad",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/pdf-reader/test/behavior-location.mjs"
+    },
+    {
+      "path": "snapshot/packages/pdf-reader/test/run-behavior-location.mjs",
+      "bytes": 1155,
+      "sha256": "73175c847314ca3a84096dadcdeb992c4a16d85d9e3cd20db76de0935561d126",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/pdf-reader/test/run-behavior-location.mjs"
+    },
+    {
+      "path": "snapshot/packages/pdf-reader/test/run-order-drawing-text.mjs",
+      "bytes": 13600,
+      "sha256": "54723e78ed921f2ebf987aa1fd3b8a59aa8c6fa8e75ae2ab2eff8148901afa34",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/pdf-reader/test/run-order-drawing-text.mjs"
+    },
+    {
+      "path": "snapshot/packages/pdf-reader/test/run-order-font-dependency.mjs",
+      "bytes": 5298,
+      "sha256": "10f3c72fb16f73d98644c3ad17c30a70fdecaa9a992c03f371eeaf6150aa0f7e",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/pdf-reader/test/run-order-font-dependency.mjs"
+    },
+    {
+      "path": "snapshot/packages/pdf-reader/tsconfig.json",
+      "bytes": 277,
+      "sha256": "d661ccfd618ab5b7d81500ccff602736def03faa23af134b79d14743b45885f9",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/pdf-reader/tsconfig.json"
+    },
+    {
+      "path": "snapshot/packages/report-engine/package.json",
+      "bytes": 958,
+      "sha256": "df6f29ac8b904d36e6c059d75d279ce95f995887ca0451f1ff48ca2b27d8e399",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/package.json"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/data/psychotropics.ts",
+      "bytes": 7572,
+      "sha256": "dfe11677b6a29bede9f2fc3b67df9c95fb0c432a3c06742bd35bc01235a97141",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/data/psychotropics.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/index.ts",
+      "bytes": 3860,
+      "sha256": "3d3b73e82e70ffaf0cd2e9926e3f1eacfd787c6b9c1beaec4671b94d9c14d834",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/index.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/assessmentHistory.ts",
+      "bytes": 15767,
+      "sha256": "c66776313291be0ecf0829dca8bb3ad2b5eeb58950e83e355b1eff8cca1f5f1a",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/assessmentHistory.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/behavior.ts",
+      "bytes": 26510,
+      "sha256": "7eca7e690714bc782d34547518c7092fe6c7caf8850c6877f5d5857b64cc9300",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/behavior.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/behaviorCategories.ts",
+      "bytes": 951,
+      "sha256": "4d380652baa7e5cd284d483846d257711d0801e5f857b56ba77263d969b2ac1a",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/behaviorCategories.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/behaviorDocument.ts",
+      "bytes": 4592,
+      "sha256": "5e5c1f3907f44648242f8e7d6509e2749bd5006ace69f64efe03f9a3bba35715",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/behaviorDocument.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/behaviorGeometry.ts",
+      "bytes": 29308,
+      "sha256": "00f8cec03e85fbd12c3ca328c1b1db9e7acd65bafed18258d5f55eddb978e2a2",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/behaviorGeometry.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/behaviorLocations.ts",
+      "bytes": 1756,
+      "sha256": "5a5f5c58d8fd071a62b534038f6f0137b77440afd03b156aacc7cbc39c663d3a",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/behaviorLocations.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/census.ts",
+      "bytes": 21997,
+      "sha256": "1b4668aa4c5ec91832ff434032a7d177870ce9bcadfd9c240abb585a60cb6b20",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/census.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/csv.ts",
+      "bytes": 2607,
+      "sha256": "29c43ea29302c6c84c1914318d78e23f98f7cffb9900855547a4be387dedd626",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/csv.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/diagnosis.ts",
+      "bytes": 11137,
+      "sha256": "29abddb1f786e491196021cce91e5a0f585823f7530f33238d32df58481908dd",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/diagnosis.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/incidents.ts",
+      "bytes": 25234,
+      "sha256": "2136a2b1cc545fccef6df8b648c1d981a82dcc6ea6e93a408825726f88125968",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/incidents.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/index.ts",
+      "bytes": 5660,
+      "sha256": "444dea8a12f1a02c1d608dde32bd1ae803957c3d8a887530cac8235a7b98ebde",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/index.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/infection.ts",
+      "bytes": 52073,
+      "sha256": "1529d866c76077bf7cadfb8afd0b5734f4eb905ac301bd2626114bc953d9bf5d",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/infection.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/normalize.ts",
+      "bytes": 1599,
+      "sha256": "59975dd1cb7254abf6d5b8b75680b9e58d1bf63e8dbc4b08e5a610230aec9248",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/normalize.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/nutrition.ts",
+      "bytes": 44888,
+      "sha256": "876175961c2b6c26333bcfdde181623fdcf76e71971210bb3588aa1928ac9c6d",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/nutrition.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/orderGeometry.ts",
+      "bytes": 56260,
+      "sha256": "ec1c2713e0baf400fa43851e5fa48cb0ba0c45eaefb8efe818a9320a205ce8fd",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/orderGeometry.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/orders.ts",
+      "bytes": 22659,
+      "sha256": "9ed720f22db2eaa0559fb8024070d8d014b60afeaa12745fb19c24f336db43e3",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/orders.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/prnGeometry.ts",
+      "bytes": 55522,
+      "sha256": "7a5c5ebceaab01cf638d1ee912ece31c021f3980669deb04f40bc98413c00ebd",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/prnGeometry.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/prnMedicationAudit.ts",
+      "bytes": 11216,
+      "sha256": "8cbad929d5db4995671c953963eef527ae6194b1da9297ea8391af37ff289f33",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/prnMedicationAudit.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/reportMetadata.ts",
+      "bytes": 6397,
+      "sha256": "1c002c4c684c8a4a5ae47f733c716ae54d00d9db2ad4d4a7ecfa8d12c4201437",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/reportMetadata.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/shiftSummary.ts",
+      "bytes": 37076,
+      "sha256": "297d2b5d7e9cf76a2b2cbb09ae29adedeb8989e007e1e8c8a8e529bb148573e1",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/shiftSummary.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/skinWound.ts",
+      "bytes": 17453,
+      "sha256": "6ff973dd975f9ec8e498925b81510ca8e3195f6c98486941a8261d0a95941e8b",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/skinWound.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/parse/types.ts",
+      "bytes": 4363,
+      "sha256": "a2051cb96573d279b32d45df3b13dfaaa44b85e6b60005d10cd1a2307a05024b",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/parse/types.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/profiles/pcc.profile.ts",
+      "bytes": 22552,
+      "sha256": "5e1aa99bef7f49fd94fabd1781749a369f0e4e197903879938df73e905bdfd64",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/profiles/pcc.profile.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/reportMapping.ts",
+      "bytes": 9695,
+      "sha256": "68d32ef8ae641729b19cca4ee41e6126162e8f43d6f655b9a1d2bba3505980ed",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/reportMapping.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/schema/DataPoint.ts",
+      "bytes": 10200,
+      "sha256": "520f58af1891d5f468eb2fc3f6dfa0ae52bae4331d86bb83e1992aa1f47bdd18",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/schema/DataPoint.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/schema/EHRProfile.ts",
+      "bytes": 1887,
+      "sha256": "731307cd32f9458492a49315f9c1616c0acdfb95d5ba94c241ea0fb78c7eb4f2",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/schema/EHRProfile.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/src/schema/dataPointCatalog.ts",
+      "bytes": 40197,
+      "sha256": "f8fc820187836fd35c5abbb2c44cef61f81a9852147a1d4cc4dfd7819aa46391",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/src/schema/dataPointCatalog.ts"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-behavior-geometry.mjs",
+      "bytes": 11602,
+      "sha256": "ad6f59d1cfa9a303fb9519fdfb98092445d31e8f9a1b85f9075f96c6590498e8",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-behavior-geometry.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-behavior-v1-categories.mjs",
+      "bytes": 1657,
+      "sha256": "354d937a38a0ae6b063095fed5ecb3056d4d88b3d37f2f39fa5048a6a670ac73",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-behavior-v1-categories.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-behavior-v1-locations.mjs",
+      "bytes": 1569,
+      "sha256": "ae860ba16ff0fdf7bc288153d63ea786333a1b1b9e565908c00dfba57bf27649",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-behavior-v1-locations.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-behavior-v1-medications.mjs",
+      "bytes": 5285,
+      "sha256": "96f8705262832653960b9205374943b06abcea402c76bb267f9135c779096a38",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-behavior-v1-medications.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-behavior-v1-metadata-pages.mjs",
+      "bytes": 6258,
+      "sha256": "28cdeede33274d63287cb7f51c36f97fa351b1ac84ae45302922e17655629768",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-behavior-v1-metadata-pages.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-behavior-v1-metadata.mjs",
+      "bytes": 2280,
+      "sha256": "5081739b54734831e465996d7d1c22daa405333ae54e8be386907bd99f5c7e28",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-behavior-v1-metadata.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-behavior-v1-pdf.mjs",
+      "bytes": 2784,
+      "sha256": "4c71263df9f1e209ca82ff070f6dfbf5ee236dabc1e4e49c5c6556c019965484",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-behavior-v1-pdf.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-behavior-v1-split-coverage.mjs",
+      "bytes": 3686,
+      "sha256": "e8a0094e436ec5ef676b6f3f3445a682140f2ca69728843d7845e8076571b003",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-behavior-v1-split-coverage.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-behavior-v1-strict-orders.mjs",
+      "bytes": 2154,
+      "sha256": "2acab3c93696a310b0e545b316942e4407230c5720e46fef1a5eb58afd4d64c7",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-behavior-v1-strict-orders.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-catalog-contracts.mjs",
+      "bytes": 1677,
+      "sha256": "b06d273ced4c914bb422129b2504266c2ba453ac77e0d502dab5a3afc6c1de47",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-catalog-contracts.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-facility-identifiers-v16.mjs",
+      "bytes": 2425,
+      "sha256": "26a5e5c09dc9c86f12645d42d4cdbbd36e8bc9d07052d75de80503e9d9b56294",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-facility-identifiers-v16.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-medications-v17.mjs",
+      "bytes": 5400,
+      "sha256": "31ad393bc74728aee3a963b8a119b6a64a743015e5d97cf258bb8fa29c37dd8c",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-medications-v17.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-medications-v18.mjs",
+      "bytes": 4829,
+      "sha256": "12f1cb2579702a4bab9646241f64da0b79ddaadef485aa364f1da2c89befa8ab",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-medications-v18.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-order-v15-geometry.mjs",
+      "bytes": 13670,
+      "sha256": "eba25ee50c1e01810e16f7d601b4579eda92e351170a529bd74b3d8813440fb0",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-order-v15-geometry.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-order-v15-pdf.mjs",
+      "bytes": 6290,
+      "sha256": "7edcc94abda9e593ccfece918704c77f602eab19870daf953dd0649c7704d7e4",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-order-v15-pdf.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-order-v16-reviewed-layout.mjs",
+      "bytes": 6769,
+      "sha256": "ee91c23ccb1011ac26002ca7737486651c1fedb9b5846579347a8b8a13f9fc1b",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-order-v16-reviewed-layout.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-order-v16-source-cycles.mjs",
+      "bytes": 11882,
+      "sha256": "1498081af9c287b2f1140eaafb77e73dcc0451f8aca46f1d9e61ed4da1a3b969",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-order-v16-source-cycles.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-order-v16-source-identity.mjs",
+      "bytes": 5517,
+      "sha256": "254d85e587f0a3689632cb99bbf54dc717fcc4b2d4ee8b0721ab3131c2ec7a3d",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-order-v16-source-identity.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-prn-v14-geometry.mjs",
+      "bytes": 53476,
+      "sha256": "28f3998920ae67a45c4a795ceb37e79b1f693dac4662ebb87263125cb0c2413d",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-prn-v14-geometry.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-prn-v14-pdf.mjs",
+      "bytes": 11239,
+      "sha256": "4af8340ce55a9c0345d8b4689196dc22462fd52b8374c3ab39933be071c4cad9",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-prn-v14-pdf.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-prn-v16-compatibility.mjs",
+      "bytes": 6029,
+      "sha256": "ebf1e84e5bd78396d0e46afd5efb0b348987db8f23203639e2f1a36c86296091",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-prn-v16-compatibility.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/run-prn-v16-fenced.mjs",
+      "bytes": 9180,
+      "sha256": "40b56aeac508d85318f1700155349eacf68fd9b503faa2aa88ad766d1ce625a3",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/run-prn-v16-fenced.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/synthetic-behavior-v1.mjs",
+      "bytes": 8581,
+      "sha256": "5075ad46b4a90618e421b5dbdc71d2a84e35fd446f026455c852a74562e6cd15",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/synthetic-behavior-v1.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/synthetic-medications-v17.mjs",
+      "bytes": 1789,
+      "sha256": "c5916b8732a72fd85fc4ab4f8ef367d05e48bfd34017f447754b9109ac91126c",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/synthetic-medications-v17.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/synthetic-medications-v18.mjs",
+      "bytes": 1897,
+      "sha256": "7bb0356c8151a270501608e9c0cfa6f06911c6197915eb8a482caef87a0b277c",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/synthetic-medications-v18.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/synthetic-orders-v15.mjs",
+      "bytes": 13477,
+      "sha256": "ab7208409eb0bed1341c81540fa2c4f7fbb4e7dd2868677d49ed79ff484b4458",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/synthetic-orders-v15.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/synthetic-prn-v14.mjs",
+      "bytes": 16587,
+      "sha256": "7e0a9a46cacbe8b3494c7da2085599b405e40475196381a159d7c1a9691f7c7f",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/synthetic-prn-v14.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/test/synthetic-prn-v16.mjs",
+      "bytes": 5545,
+      "sha256": "311e8119e8c185bd84476a856ca8d9ca7fe742509f0a06841e5c7cd3f0c15360",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/test/synthetic-prn-v16.mjs"
+    },
+    {
+      "path": "snapshot/packages/report-engine/tsconfig.json",
+      "bytes": 277,
+      "sha256": "d661ccfd618ab5b7d81500ccff602736def03faa23af134b79d14743b45885f9",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:packages/report-engine/tsconfig.json"
+    },
+    {
+      "path": "snapshot/releases/report-engine-artifacts.json",
+      "bytes": 1440,
+      "sha256": "ef9a950d5f824e3fdd3ca4a91336056ae3fa43f5df573faaa6e35867048d53a9",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:releases/report-engine-artifacts.json"
+    },
+    {
+      "path": "snapshot/releases/report-engine/andinyx42069-report-engine-0.1.13.tgz",
+      "bytes": 111528,
+      "sha256": "01ba0902b1f6fcc7234db126ec57befdb741d80ad11f1ddf0c44d4a0b56f812d",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:releases/report-engine/andinyx42069-report-engine-0.1.13.tgz"
+    },
+    {
+      "path": "snapshot/releases/report-engine/andinyx42069-report-engine-0.1.14.tgz",
+      "bytes": 123466,
+      "sha256": "6b68190b1ca6f787dc99b362022e12b5328d4d0c337c97a0bea93a652a5d666d",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:releases/report-engine/andinyx42069-report-engine-0.1.14.tgz"
+    },
+    {
+      "path": "snapshot/releases/report-engine/andinyx42069-report-engine-0.1.15.tgz",
+      "bytes": 130412,
+      "sha256": "f7f08b396048a404f444b1328da4c3e0b6f71f63d2ac389e4ee14ca1e94f8c5f",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:releases/report-engine/andinyx42069-report-engine-0.1.15.tgz"
+    },
+    {
+      "path": "snapshot/releases/report-engine/andinyx42069-report-engine-0.1.16.tgz",
+      "bytes": 139114,
+      "sha256": "39c53b892f8d02a6d0f310863b49eab6180130d40f81ffcad15c10d825e1a6de",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:releases/report-engine/andinyx42069-report-engine-0.1.16.tgz"
+    },
+    {
+      "path": "snapshot/releases/report-engine/andinyx42069-report-engine-0.1.17.tgz",
+      "bytes": 139822,
+      "sha256": "75ec71d228ed6182d50bb2e5544df2d3d94614132221445e2e145af6e544913a",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:releases/report-engine/andinyx42069-report-engine-0.1.17.tgz"
+    },
+    {
+      "path": "snapshot/releases/report-engine/andinyx42069-report-engine-0.1.18.tgz",
+      "bytes": 140131,
+      "sha256": "3071abd5a22f1f43537d660f1752b487a14e39b8b64b4b7ce18f976d3526a385",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:releases/report-engine/andinyx42069-report-engine-0.1.18.tgz"
+    },
+    {
+      "path": "snapshot/scripts/check-engine-boundary.mjs",
+      "bytes": 1056,
+      "sha256": "2765ca7a1c8ba794434a04b557af4c3a194f151ab2bd0a59962b35de1c63ab2e",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:scripts/check-engine-boundary.mjs"
+    },
+    {
+      "path": "snapshot/scripts/check-private-artifacts.mjs",
+      "bytes": 1470,
+      "sha256": "a995781f5beb265ca79236a4287814078806d07848176102f7aeb011853d6ddc",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:scripts/check-private-artifacts.mjs"
+    },
+    {
+      "path": "snapshot/scripts/check-public-scope.mjs",
+      "bytes": 1021,
+      "sha256": "1dd50872bb6d01eb34ec9f7b78b125b8cfaf6fec20c27bfbc21cee871f4fc4de",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:scripts/check-public-scope.mjs"
+    },
+    {
+      "path": "snapshot/scripts/compare-engine-artifact.mjs",
+      "bytes": 1379,
+      "sha256": "b8c778c12f7faddfc0e9b2f538b7808143ca7648820cd8a7cbf78410c878a38e",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:scripts/compare-engine-artifact.mjs"
+    },
+    {
+      "path": "snapshot/scripts/privacy-policy.mjs",
+      "bytes": 1051,
+      "sha256": "a262162171700c4553f2923d6a756441cb76e78f0a5938eb57b9f00f19bad31f",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:scripts/privacy-policy.mjs"
+    },
+    {
+      "path": "snapshot/scripts/recovery-artifacts.mjs",
+      "bytes": 2935,
+      "sha256": "e78398cf9e9189856857d9d99d9366405cb1088339720e4662a49bec3ed01e93",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:scripts/recovery-artifacts.mjs"
+    },
+    {
+      "path": "snapshot/scripts/run-discovered-tests.mjs",
+      "bytes": 1277,
+      "sha256": "aeab5f1619c74a315e92e74228ba3d44dfdb6767ea0bea27c37622e717c2704b",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:scripts/run-discovered-tests.mjs"
+    },
+    {
+      "path": "snapshot/scripts/run-engine-tests.mjs",
+      "bytes": 691,
+      "sha256": "efd5fc05f3d3e04412043048f3b122ff43ddb18386bf42d91548a1ec9a1b3957",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:scripts/run-engine-tests.mjs"
+    },
+    {
+      "path": "snapshot/scripts/run-verification.mjs",
+      "bytes": 988,
+      "sha256": "68a8131d0b0df8ac6602c7d5f48b10ca8b2f40e4594a6ce04e026f6bdf0fa63d",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:scripts/run-verification.mjs"
+    },
+    {
+      "path": "snapshot/scripts/source-files.mjs",
+      "bytes": 853,
+      "sha256": "dbb8694f82ac87d29da3f6f1a67da714acfc1ce79094c776e07e75b1d282618e",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:scripts/source-files.mjs"
+    },
+    {
+      "path": "snapshot/scripts/verify-engine-package.mjs",
+      "bytes": 2535,
+      "sha256": "f18e261b484c5c3e759dfe7e46b0c6c08901a3bc04e326f71501d2febc7c35d4",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:scripts/verify-engine-package.mjs"
+    },
+    {
+      "path": "snapshot/scripts/verify-source-manifest.mjs",
+      "bytes": 1120,
+      "sha256": "b24380563dad8cf8ec994a02747467cda10d7e3a9252bde7a526ef74350057bf",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:scripts/verify-source-manifest.mjs"
+    },
+    {
+      "path": "snapshot/scripts/write-source-manifest.mjs",
+      "bytes": 789,
+      "sha256": "e8b030071512aa85a107df034ab436f7a0dcd469dd8d305b5e5f76d83f01163f",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:scripts/write-source-manifest.mjs"
+    },
+    {
+      "path": "snapshot/source-policy.json",
+      "bytes": 694,
+      "sha256": "c5f28b95d509197dca9a937151797da7e8aa8bedb25de2cc4e76ff699bfa72bd",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:source-policy.json"
+    },
+    {
+      "path": "snapshot/test/run-source-policy.mjs",
+      "bytes": 816,
+      "sha256": "2feb03086cddd8d198b8c0fb38e0a7555978b2a6ee065d87a7d73d93c7135be3",
+      "origin": "git:015273820340d23d133c76ce67773a89c384076f:test/run-source-policy.mjs"
+    }
+  ],
+  "license": "See snapshot/docs/LICENSE-STATUS.md; no undeclared engine license grant is inferred.",
+  "publicationStatus": "Source/tag/registry publication state is tracked separately in release records.",
+  "preserved013ArchiveSha256": "01ba0902b1f6fcc7234db126ec57befdb741d80ad11f1ddf0c44d4a0b56f812d",
+  "vendorReaderPreservation": {
+    "baselineAppVersion": "1.0.8",
+    "baselinePdfReaderVersion": "0.1.0",
+    "pdfReaderVersion": "0.1.1",
+    "allRawBytesUnchangedFromApp108": false,
+    "intentionalExistingChanges": [
+      "dist/index.d.ts",
+      "dist/index.js",
+      "package.json",
+      "src/index.ts"
+    ],
+    "addedFiles": [
+      "dist/orderDrawingText.d.ts",
+      "dist/orderDrawingText.js",
+      "dist/orderFontDependency.d.ts",
+      "dist/orderFontDependency.js",
+      "src/orderDrawingText.ts",
+      "src/orderFontDependency.ts"
+    ],
+    "unchangedVendorFilesRawExact": true,
+    "unchangedCompiledModulesMatchFrozenEngineBuild": true,
+    "unchangedVendorSourceConfigEolPreserved": true,
+    "vendorVsPreferredSourceEolDifferences": [
+      "src/browser.ts",
+      "src/pdfjsDistLegacy.d.ts",
+      "src/standalone.ts",
+      "tsconfig.json"
+    ],
+    "scope": "Additive Orders-only drawing-evidence API; existing vendor browser/standalone modules and unchanged source/config bytes are retained.",
+    "fontDependencyRefresh": {
+      "baselineCommit": "83c0b3301e0d67404a9c4b311a370a43204d6947",
+      "newCommit": "eeca28b7999d1d7bc0009caf9d84ec1cc516cfcf",
+      "intentionalExistingChanges": [
+        "dist/index.js",
+        "src/index.ts"
+      ],
+      "addedFiles": [
+        "dist/orderFontDependency.d.ts",
+        "dist/orderFontDependency.js",
+        "src/orderFontDependency.ts"
+      ],
+      "otherExistingVendorReaderFilesRawExact": true,
+      "pureOrderDrawingTextRawExact": true,
+      "unchangedCompiledModulesMatchFrozenEngineBuild": true,
+      "scope": "Orders-only asynchronous font dependency wait with cancellation; pure parser/drawing logic is unchanged."
+    },
+    "engine016Refresh": {
+      "baselineAppVersion": "1.0.9",
+      "allExistingReaderRawBytesExact": true,
+      "readerVersion": "0.1.1"
+    }
+  },
+  "pdfReaderVersion": "0.1.1"
+}
