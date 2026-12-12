@@ -541,16 +541,14 @@
     {
       "application": "Behavior Management System",
       "version": "1.0.11",
-      "lane": "public",
+      "lane": "previous",
       "sourceDirectory": "behaviors/1.0.11/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.11/",
       "plainFiles": 276,
       "sourceTreeSha256": "72877b85d37f9300f91b49ecd6c525e77f69716ba3826dbc9e29f682cf42d31d",
       "sourceArchivePublished": false,
-      "publicationStatus": "Published on public live; hosted verified",
-      "audiences": [
-        "public"
-      ],
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": [],
       "publication": {
         "snapshotSourceCommit": "e6805f1ee659ee1a2264f57aace4952336aa783a",
         "verifiedDate": "2026-12-11",
@@ -560,14 +558,21 @@
     {
       "application": "Behavior Management System",
       "version": "1.0.12",
-      "lane": "source",
+      "lane": "public",
       "sourceDirectory": "behaviors/1.0.12/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.12/",
       "plainFiles": 283,
       "sourceTreeSha256": "51ed63e8361f522f88fa9d8bdbbf9f2de05661e9e9b999c672930a0087cef7ef",
       "sourceArchivePublished": false,
-      "publicationStatus": "Corresponding source published; public app acceptance pending",
-      "audiences": []
+      "publicationStatus": "Published on public live; hosted verified",
+      "audiences": [
+        "public"
+      ],
+      "publication": {
+        "snapshotSourceCommit": "9439164a06941094dd2f7e64756e628db522d75c",
+        "verifiedDate": "2026-12-11",
+        "url": "https://behaviors.lodestoneclinicalsystems.com"
+      }
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
