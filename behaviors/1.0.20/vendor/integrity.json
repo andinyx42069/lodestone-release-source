@@ -1,0 +1,66 @@
+{
+  "BROTLI-MIT.txt": {
+    "bytes": 1083,
+    "sha256": "2a57418d6b10947fe0dfbec3a600269e2745136c125cbf15b256e5ae18af23cb"
+  },
+  "COREJS-MIT.txt": {
+    "bytes": 1134,
+    "sha256": "b87653fff2d44426ab5cd4723cee3b1364dc8d35a0acdf098c54689543123bf8"
+  },
+  "CORMORANT-GARAMOND-OFL.txt": {
+    "bytes": 4387,
+    "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956"
+  },
+  "fonts.css": {
+    "bytes": 249992,
+    "sha256": "b7f4407050877067ab65b80a38c922f532fb7d48e8afedb2125f4bc3e91a5d32"
+  },
+  "IBM-PLEX-SANS-OFL.txt": {
+    "bytes": 4363,
+    "sha256": "37784b44044a4ffd9256702b7c0982c37e5c8887ba90c6dca0479aea93dc898d"
+  },
+  "pdf.mjs": {
+    "bytes": 537769,
+    "sha256": "522ad2c83bc8a0010e7f0cc60d0892b77c8d2bf2c9702dc12288311d94270f42"
+  },
+  "pdf.worker.mjs": {
+    "bytes": 1327591,
+    "sha256": "b4c8353ded0d88d2e2009574a29eb4e0c3ff7e942ecdf51ef5f71566a9667f31"
+  },
+  "PDFJS-JBIG2-APACHE.txt": {
+    "bytes": 10923,
+    "sha256": "13e939400c5d14047da14288d6d4c2da0d77aef1d38528a09ac6ededc7c4506c"
+  },
+  "PDFJS-LICENSE.txt": {
+    "bytes": 10174,
+    "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+  },
+  "PDFJS-OPENJPEG-BSD.txt": {
+    "bytes": 1401,
+    "sha256": "c0be201c8abdf544e2a903cf385b1e42518b2c5399b8dc1248f331f4f08ed1ca"
+  },
+  "PDFJS-QCMS-MIT.txt": {
+    "bytes": 11384,
+    "sha256": "a1e1dfce8114e5cc6b61e055b3a315449dd274e86ef14f011d9ad0e957a9aa3f"
+  },
+  "xlsx.mjs": {
+    "bytes": 1008308,
+    "sha256": "1a0fb062ee9781b13f6687371b202aaefc53b6ce55b530c027e01f9c087b77db"
+  },
+  "SHEETJS-LICENSE.txt": {
+    "bytes": 11355,
+    "sha256": "4d2a38ac35cda06a555c84074a819d413339cd3691b822cae50f8f322fe01f64"
+  },
+  "frame.mjs": {
+    "bytes": 533708,
+    "sha256": "f0775b031f8d7d9bb7afde1e03a0572e9a27386b8e7b22de5850fbfc1682349e"
+  },
+  "frame.provenance.json": {
+    "bytes": 4937,
+    "sha256": "045a002b0513c102235e941c720ef4567b49ed26b874bb06ae9f2c8a67204878"
+  },
+  "frame.NOTICE.txt": {
+    "bytes": 942,
+    "sha256": "b65eb8533985a1c3e778b9382145bc753ab2cb75dfe1afa5882d00d08228af97"
+  }
+}
