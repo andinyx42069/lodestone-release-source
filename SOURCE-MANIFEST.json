@@ -436,17 +436,14 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-08-video-refresh",
-      "lane": "shared",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-12-08-video-refresh/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-08-video-refresh/",
       "plainFiles": 194,
       "sourceTreeSha256": "d11ca0fee22279e6428a09e1361ebe318bc61282079dc4b8288afae6e3495b94",
       "sourceArchivePublished": false,
-      "publicationStatus": "Published on public live and owner-private dev",
-      "audiences": [
-        "public",
-        "owner-private"
-      ],
+      "publicationStatus": "Previous source snapshot, not the active release",
+      "audiences": [],
       "publication": {
         "snapshotSourceCommit": "cc3a0e95e868c070661e4ce8737d4fa661bdf3a8",
         "verifiedDate": "2026-12-08",
@@ -810,20 +807,45 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-19-comparisons",
-      "lane": "source",
+      "lane": "shared",
       "sourceDirectory": "falls/2026-12-19-comparisons/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-19-comparisons/",
       "plainFiles": 194,
       "sourceTreeSha256": "c425f08e152dfc489c85ea8aac6666c56c586333960afc9bb2ba1aac80e2863a",
       "sourceArchivePublished": false,
-      "publicationStatus": "Corresponding source published; paired app acceptance pending",
-      "audiences": []
+      "publicationStatus": "Published on public live and owner-private dev",
+      "audiences": [
+        "public",
+        "owner-private"
+      ],
+      "publication": {
+        "snapshotSourceCommit": "0d982ec1f43ce457538dfe0c5f4c67bf26b276ef",
+        "verifiedDate": "2026-12-19",
+        "releaseSha256": "b90a6520327bceb2d71db0c4c18ea337404835e1de6dd12df5ae357bc1c97539",
+        "masterSha256": "30eb1ed3384357006616209ca22058ede42e0369ea9426943ff016344d7a37d8",
+        "live": {
+          "audience": "public",
+          "siteVersion": 51,
+          "nativeSourceCommit": "40b2219fe7a23b80181bb040fdcc3d39910d9abc",
+          "deploymentId": "appgdep_6b2649a2f60c8191a334909b263cf27a",
+          "status": "succeeded",
+          "url": "https://falls.lodestoneclinicalsystems.com"
+        },
+        "dev": {
+          "audience": "owner-private",
+          "siteVersion": 102,
+          "nativeSourceCommit": "abc86c1e4f0ded89c8ba8357d4807d8df4c2c381",
+          "deploymentId": "appgdep_6b26498fce4c819188fe9bc522339955",
+          "status": "succeeded",
+          "url": "https://dev.falls.lodestoneclinicalsystems.com"
+        }
+      }
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
   "license": "AGPL-3.0-or-later; bundled components retain their licenses",
   "historicalSourceZipFilesOnMain": false,
-  "lastPromotionDate": "2026-12-08",
+  "lastPromotionDate": "2026-12-19",
   "preferredThirdPartySource": {
     "directory": "falls/third-party-source/",
     "manifest": "falls/third-party-source/SOURCE-MANIFEST.json",
@@ -856,5 +878,5 @@
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
   "lastSourceMaintenanceDate": "2026-12-19",
-  "sourceMaintenanceScope": "Falls thin arrows and shift comparison rows corresponding source. Existing published app pointers remain unchanged until paired hosted acceptance."
+  "sourceMaintenanceScope": "Falls thin ink arrows, short accessible comparison hovers, removed duplicate unit bar, and Settings-ordered shift comparison rows are published and hosted-verified on public live and owner-private dev. Existing domains, access policies, Worker delivery and matching customer RELEASE/download are preserved."
 }
