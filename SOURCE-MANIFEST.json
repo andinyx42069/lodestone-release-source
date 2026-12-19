@@ -806,6 +806,18 @@
         "verifiedDate": "2026-12-18",
         "url": "https://behaviors.lodestoneclinicalsystems.com"
       }
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-19-comparisons",
+      "lane": "source",
+      "sourceDirectory": "falls/2026-12-19-comparisons/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-19-comparisons/",
+      "plainFiles": 194,
+      "sourceTreeSha256": "c425f08e152dfc489c85ea8aac6666c56c586333960afc9bb2ba1aac80e2863a",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Corresponding source published; paired app acceptance pending",
+      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
@@ -843,6 +855,6 @@
     ]
   },
   "sourceTreeHashAlgorithm": "SHA256 of JSON.stringify(path-sorted [{path,bytes,sha256}])",
-  "lastSourceMaintenanceDate": "2026-12-08",
-  "sourceMaintenanceScope": "The exact user-approved Adding Interventions MP4 and matching content-hash URL are published and hosted-verified on public live Site50 and owner-private dev Site101. The unchanged captions remain aligned. All other media, player and caption capabilities, layout, saved data, clinical behavior, parser and tests are preserved."
+  "lastSourceMaintenanceDate": "2026-12-19",
+  "sourceMaintenanceScope": "Falls thin arrows and shift comparison rows corresponding source. Existing published app pointers remain unchanged until paired hosted acceptance."
 }
