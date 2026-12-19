@@ -1,0 +1,896 @@
+{
+  "clock": "2026-11-14T17:00:00Z",
+  "viewport": {
+    "width": 1333,
+    "height": 745
+  },
+  "sourceReleaseSha256": "a1881174fc3da9e5451170a588360d8a79036cc1e6fc018228fd09056bc4256a",
+  "originalFixture": {
+    "path": "four-page-layout-baseline.json",
+    "bytes": 382112,
+    "sha256": "5d4afcca8416a5cd79df76482d27cf37d554f1a9c4f902c4e193fefe43b3e6b6"
+  },
+  "scope": "Presentation-only expectations derived by reviewed exact transforms; original workbook fixture is retained separately",
+  "ui": {
+    "followupProgress": "1 of 29 falls since Aug 17 finished",
+    "followupTiles": [
+      "26Falls with overdue items",
+      "4Due today",
+      "28Falls still open"
+    ],
+    "atGlance": {
+      "text": "At a glanceFallsAll incidents Timeframe7 days30 days90 daysAll datesMonth…November 2026October 2026September 2026August 2026July 2026June 2026May 2026April 2026March 2026February 2026January 2026December 2025November 2025October 2025September 2025August 2025 Staff on duty Oct 16 to Nov 14, 2026 · compared with Sep 16 to Oct 1512Was 8Total falls1Was 0With major injury1Was 1Sent to hospital6In progress in PCC · all datesWitnessed 2*Unwitnessed 10012Falls with major injury8.3% of fallsNo goal set",
+      "attributes": [
+        {
+          "text": "FallsAll incidents",
+          "title": null,
+          "ariaLabel": "Analytics incident scope",
+          "describedByText": ""
+        },
+        {
+          "text": "7 days30 days90 daysAll dates",
+          "title": "Oct 16 to Nov 14, 2026 · compared with Sep 16 to Oct 15",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Month…November 2026October 2026September 2026August 2026July 2026June 2026May 2026April 2026March 2026February 2026January 2026December 2025November 2025October 2025September 2025August 2025",
+          "title": "Pick a calendar month",
+          "ariaLabel": "Month",
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": null,
+          "ariaLabel": "Filter residents by unit",
+          "describedByText": ""
+        },
+        {
+          "text": "Oct 16 to Nov 14, 2026 · compared with Sep 16 to Oct 15",
+          "title": "",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Was 8",
+          "title": null,
+          "ariaLabel": "Up from 8 in Sep 16 to Oct 15",
+          "describedByText": ""
+        },
+        {
+          "text": "Total falls",
+          "title": "Counts include only the data in the reports you’ve added, so zero doesn’t mean there were no falls. Comparisons to earlier periods appear only when your reports cover those periods. Rates assume every certified bed was full.",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Was 0",
+          "title": null,
+          "ariaLabel": "Up from 0 in Sep 16 to Oct 15",
+          "describedByText": ""
+        },
+        {
+          "text": "With major injury",
+          "title": "Major injury: a selected report injury finding or an individual facility decision. Injury settings and individual marks control this app flag, not narrative keywords. This does not establish a diagnosis or complete CMS MDS coding.",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Was 1",
+          "title": null,
+          "ariaLabel": "Same as in Sep 16 to Oct 15",
+          "describedByText": ""
+        },
+        {
+          "text": "In progress in PCC · all dates",
+          "title": "Falls: incident reports still In Progress in PCC, from the latest Incident Analysis Excel. This report-status count covers all dates. 1 are more than 14 days past the incident.",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Witnessed 2*",
+          "title": "Witnessed: 2 of 12, 17%. Includes 1 fall during staff assist",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "*",
+          "title": "Includes 1 fall during staff assist",
+          "ariaLabel": "Includes 1 fall during staff assist",
+          "describedByText": ""
+        },
+        {
+          "text": "Unwitnessed 10",
+          "title": "Unwitnessed: 10 of 12, 83%",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Witnessed: 2 of 12, 17%. Includes 1 fall during staff assist",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Unwitnessed: 10 of 12, 83%",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Falls with major injury8.3% of fallsNo goal set",
+          "title": "Fall rate 3.3 per 1,000 certified-bed-days (estimate), 12-month baseline 2.7, estimated from 120 beds × days, not census. 4 residents with a fall flagged as major injury by facility settings or an individual decision in the last 12 months. This app flag does not reproduce the CMS measure, which counts MDS-coded long-stay residents over four quarters and is published about two quarters behind. Click to change the goal.",
+          "ariaLabel": null,
+          "describedByText": ""
+        }
+      ]
+    },
+    "documentation": {
+      "text": "Documentation discrepanciesOct 16 to Nov 14, 20261Open more than 2 weeksTest, Resident 16›Date / timeResidentIncidentUnit · RoomOct 30, 8:10 AMTest, Resident 16UnwitnessedLong Term · 222-A1Injury not answeredTest, Resident 33›Date / timeResidentIncidentUnit · RoomNov 13, 4:30 PMTest, Resident 33UnwitnessedLong Term · 203-BReview patterns3Didn't match contributing factorsTest, Resident 29; Test, Resident 78; Test, Resident 14›Date / timeResidentIncidentUnit · RoomOct 27, 5:55 PMTest, Resident 14UnwitnessedMemory Care · 304-AOct 25, 3:05 AMTest, Resident 78UnwitnessedRehab · 112-BOct 22, 8:15 PMTest, Resident 29Staff assistLong Term · 225-AView incident log →",
+      "attributes": [
+        {
+          "text": "Open more than 2 weeks",
+          "title": "Incident reports still In Progress in PCC more than 14 days after the fall. Close them in PCC.",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Injury not answered",
+          "title": "The injury question was left on Select One. Answer it in PCC if needed.",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Didn't match contributing factors",
+          "title": "3 reviews or saved plans with this reason",
+          "ariaLabel": null,
+          "describedByText": ""
+        }
+      ]
+    },
+    "needsReview": {
+      "text": "ResidentsReviewed residents leave this list. Find them in the Flagged residents box on this page, and choose Reopen to bring one back.4 to reviewResidentFlagReviewedLatest fallFalls sinceOpenTest, Resident 14Repeat fallRepeat circumstancesReviewed -Latest fall Nov 10, 6:50 PM · Unwitnessed · Hallway-›Test, Resident 79New admissionReviewed -Latest fall Nov 9, 1:15 PM · Witnessed · Resident's Room-›Test, Resident 01Repeat circumstancesReviewed Oct 15Latest fall Nov 7, 2:20 AM · Unwitnessed · Resident's RoomFalls since 1›Test, Resident 78Major injuryNew admissionReviewed -Latest fall Oct 25, 3:05 AM · Unwitnessed · Bathroom-›",
+      "attributes": [
+        {
+          "text": "›",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 14",
+          "describedByText": ""
+        },
+        {
+          "text": "›",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 79",
+          "describedByText": ""
+        },
+        {
+          "text": "›",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 01",
+          "describedByText": ""
+        },
+        {
+          "text": "›",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 78",
+          "describedByText": ""
+        }
+      ]
+    },
+    "flagged": {
+      "text": "Flagged residentsOct 16 to Nov 14, 202630 days90 days 1Repeat falls2New admissions (30 days)4Need review› View 4 residents",
+      "attributes": [
+        {
+          "text": "Flagged residents",
+          "title": "2 or more falls in 7 days, or 3 or more in 30 days.",
+          "ariaLabel": "Flagged residents",
+          "describedByText": ""
+        },
+        {
+          "text": "30 days90 days",
+          "title": null,
+          "ariaLabel": "Repeat fallers window",
+          "describedByText": ""
+        },
+        {
+          "text": "1Repeat falls",
+          "title": "2 or more falls in 7 days, or 3 or more in 30 days.",
+          "ariaLabel": null,
+          "describedByText": ""
+        }
+      ]
+    },
+    "patterns": {
+      "text": "Patterns Oct 16 to Nov 14, 2026 Repeat circumstances2 residents · same circumstances (≤30 days)ResidentFallsSame each timeLatest recorded interventionTest, Resident 01Oct 14 · Nov 724 days apartNight2 of 2 fallsCheck overall shift staffing against resident acuity (short, agency, call-offs)Run the Point of Care Audit Report to check that aides are rounding and documenting in real timeConsider staggering staff breaks around high-fall hoursAmbulating without assist2 of 2 fallsAmbulating without assist: find out where they were going and meet that need: scheduled toileting, personal items within reachBedside commode at night.Change confirmed at that review · Oct 14Test, Resident 14Oct 13 · Oct 27 · Nov 10Evening (3 of 3)3 of 3 fallsCheck overall shift staffing against resident acuity (short, agency, call-offs)Run the Point of Care Audit Report to check that aides are rounding and documenting in real timeConsider staggering staff breaks around high-fall hoursAmbulating without assist (3 of 3)3 of 3 fallsAmbulating without assist: find out where they were going and meet that need: scheduled toileting, personal items within reachHallway (2 of 3)Room move closer to the nurses station.Change confirmed at that review · Nov 11SuggestionsCheck overall shift staffing against resident acuity (short, agency, call-offs)Run the Point of Care Audit Report to check that aides are rounding and documenting in real timeConsider staggering staff breaks around high-fall hoursAmbulating without assist: find out where they were going and meet that need: scheduled toileting, personal items within reach+ Add building action itemFalls with major injury1 fall with major injuryResidents1 other, 1 eachIncidents (1) ›ResidentDate / timeIncidentLocationTest, Resident 78Oct 25, 3:05 AMUnwitnessed · Fracture · HospitalBathroomSuggestionsWeakness or deconditioning: PT/OT evaluate and treat for strength and transfers; dietitian referral; update assist level in the Kardex; restorative walking or exercise program after PT/OT discharge, on the KardexAmbulating without assist: find out where they were going and meet that need: scheduled toileting, personal items within reachAdmission med reconciliation: sedatives, blood pressure meds and diuretics started or doubled in the hospital.Ask the family how the resident fell at home or in the hospital, and care plan for that.Vitamin D supplement reviewed with the provider.Review medications changed in the last 30 days with pharmacy; consider psychotropic dose reductionRule out acute change: infection, pain, dehydration, delirium and orthostatic blood pressureReview osteoporosis treatment with the providerReview protein and calcium with the dietitian+ Add building action itemThe share of falls on Evening shift increased6 of 12 falls (50%)ResidentsTest, Resident 14 (2) · 4 others, 1 eachIncidents (6) ›ResidentDate / timeIncidentLocationTest, Resident 33Nov 13, 4:30 PMUnwitnessedHallwayTest, Resident 36Nov 12, 9:40 PMUnwitnessed · Skin TearBathroomTest, Resident 14Nov 10, 6:50 PMUnwitnessed · No injuryHallwayTest, Resident 34Nov 2, 10:35 PMUnwitnessed · No injuryResident's RoomTest, Resident 14Oct 27, 5:55 PMUnwitnessed · AbrasionHallwayTest, Resident 29Oct 22, 8:15 PMStaff assist · Skin TearResident's RoomSuggestionsCheck overall shift staffing against resident acuity (short, agency, call-offs)Run the Point of Care Audit Report to check that aides are rounding and documenting in real timeConsider staggering staff breaks around high-fall hours+ Add building action item",
+      "attributes": [
+        {
+          "text": "6 of 12 falls (50%)",
+          "title": "Up from 25% in the 30 days before",
+          "ariaLabel": null,
+          "describedByText": ""
+        }
+      ]
+    },
+    "building": {
+      "text": "Building action items1 open, 0 overdueAction itemPatternOwnerDue dateStatusActionsMotion-sensor night lights in Long Term bathroomsAdded Oct 15RemoveBathroom falls · Sep 16 to Oct 15Test UserNov 20OpenDoneDone (2)Action itemPatternOwnerDue dateStatusActionsEvening walking group in Memory Care, 4:30 to 6 PMAdded Oct 28RemoveRepeat circumstances · Sep 29 to Oct 28Test UserNov 6Done Nov 5Night toileting rounds at 0200 and 0430 on Long TermAdded Oct 15RemoveNight shift · Sep 16 to Oct 15Test UserOct 31Done Oct 30",
+      "attributes": []
+    },
+    "trend": {
+      "text": "012Oct 16Oct 19Oct 22Oct 25Oct 28Oct 31Nov 3Nov 6Nov 9Nov 12",
+      "attributes": [
+        {
+          "text": "012Oct 16Oct 19Oct 22Oct 25Oct 28Oct 31Nov 3Nov 6Nov 9Nov 12",
+          "title": null,
+          "ariaLabel": "Falls over time: 12 falls",
+          "describedByText": ""
+        }
+      ]
+    },
+    "shift": {
+      "text": "ShiftLast 30 daysSep 16 to Oct 15% of fallsChangeDay3025%+3Evening6250%+4Night3625%-3Last 30 daysSep 16 to Oct 15",
+      "attributes": [
+        {
+          "text": "Last 30 days",
+          "title": "Oct 16, 2026 - Nov 14, 2026",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Sep 16 to Oct 15",
+          "title": "Sep 16, 2026 - Oct 15, 2026",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Day",
+          "title": "7:00 AM to 3:00 PM",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Last 30 days: 3",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Sep 16 to Oct 15: 0",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Evening",
+          "title": "3:00 PM to 11:00 PM",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Last 30 days: 6",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Sep 16 to Oct 15: 2",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Night",
+          "title": "11:00 PM to 7:00 AM",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Last 30 days: 3",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Sep 16 to Oct 15: 6",
+          "ariaLabel": null,
+          "describedByText": ""
+        }
+      ]
+    },
+    "breakdown": {
+      "text": "Incident typeLast 30 daysSep 16 to Oct 15% of fallsChangeUnwitnessed Fall10783%+3Fall During Staff Assist108%+1Witnessed Fall118%SameLast 30 daysSep 16 to Oct 15",
+      "attributes": [
+        {
+          "text": "Last 30 days",
+          "title": "Oct 16, 2026 - Nov 14, 2026",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Sep 16 to Oct 15",
+          "title": "Sep 16, 2026 - Oct 15, 2026",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Unwitnessed Fall",
+          "title": "Unwitnessed Fall",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Last 30 days: 10",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Sep 16 to Oct 15: 7",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Fall During Staff Assist",
+          "title": "Fall During Staff Assist",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Last 30 days: 1",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Sep 16 to Oct 15: 0",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Witnessed Fall",
+          "title": "Witnessed Fall",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Last 30 days: 1",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Sep 16 to Oct 15: 1",
+          "ariaLabel": null,
+          "describedByText": ""
+        }
+      ]
+    },
+    "trendCard": {
+      "text": "Falls over time Oct 16, 2026 to Nov 14, 2026 7 days30 days90 daysAll datesMonth…November 2026October 2026September 2026August 2026July 2026June 2026May 2026April 2026March 2026February 2026January 2026December 2025November 2025October 2025September 2025August 2025 Oct 16 to Nov 14, 2026 012Oct 16Oct 19Oct 22Oct 25Oct 28Oct 31Nov 3Nov 6Nov 9Nov 12",
+      "attributes": [
+        {
+          "text": "Falls over time",
+          "title": "Oct 16, 2026 to Nov 14, 2026",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Month…November 2026October 2026September 2026August 2026July 2026June 2026May 2026April 2026March 2026February 2026January 2026December 2025November 2025October 2025September 2025August 2025",
+          "title": null,
+          "ariaLabel": "Month",
+          "describedByText": ""
+        },
+        {
+          "text": "Oct 16 to Nov 14, 2026",
+          "title": "",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "012Oct 16Oct 19Oct 22Oct 25Oct 28Oct 31Nov 3Nov 6Nov 9Nov 12",
+          "title": null,
+          "ariaLabel": "Falls over time: 12 falls",
+          "describedByText": ""
+        }
+      ]
+    },
+    "shiftCard": {
+      "text": "Falls by shift 7 days30 days90 daysAll datesMonth…November 2026October 2026September 2026August 2026July 2026June 2026May 2026April 2026March 2026February 2026January 2026December 2025November 2025October 2025September 2025August 2025 Oct 16 to Nov 14, 2026 · compared with Sep 16 to Oct 15 ShiftLast 30 daysSep 16 to Oct 15% of fallsChangeDay3025%+3Evening6250%+4Night3625%-3Last 30 daysSep 16 to Oct 15",
+      "attributes": [
+        {
+          "text": "Month…November 2026October 2026September 2026August 2026July 2026June 2026May 2026April 2026March 2026February 2026January 2026December 2025November 2025October 2025September 2025August 2025",
+          "title": null,
+          "ariaLabel": "Month",
+          "describedByText": ""
+        },
+        {
+          "text": "Oct 16 to Nov 14, 2026 · compared with Sep 16 to Oct 15",
+          "title": "",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Last 30 days",
+          "title": "Oct 16, 2026 - Nov 14, 2026",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Sep 16 to Oct 15",
+          "title": "Sep 16, 2026 - Oct 15, 2026",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Day",
+          "title": "7:00 AM to 3:00 PM",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Last 30 days: 3",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Sep 16 to Oct 15: 0",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Evening",
+          "title": "3:00 PM to 11:00 PM",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Last 30 days: 6",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Sep 16 to Oct 15: 2",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Night",
+          "title": "11:00 PM to 7:00 AM",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Last 30 days: 3",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Sep 16 to Oct 15: 6",
+          "ariaLabel": null,
+          "describedByText": ""
+        }
+      ]
+    },
+    "breakdownCard": {
+      "text": "Incidents byincident typelocationunitshiftstaff on dutyagency on dutytime of dayday of weekinjury notedseveritysent to hospitalwitnessedreport statusresident (2 or more)environmental factorsphysiological factorssituational factors 12 falls, the last 30 days FallsAll incidents7 days30 days90 daysAll datesMonth…November 2026October 2026September 2026August 2026July 2026June 2026May 2026April 2026March 2026February 2026January 2026December 2025November 2025October 2025September 2025August 2025 Oct 16 to Nov 14, 2026 · compared with Sep 16 to Oct 15 Incident typeLast 30 daysSep 16 to Oct 15% of fallsChangeUnwitnessed Fall10783%+3Fall During Staff Assist108%+1Witnessed Fall118%SameLast 30 daysSep 16 to Oct 15",
+      "attributes": [
+        {
+          "text": "Incidents by",
+          "title": "12 falls, the last 30 days",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "incident typelocationunitshiftstaff on dutyagency on dutytime of dayday of weekinjury notedseveritysent to hospitalwitnessedreport statusresident (2 or more)environmental factorsphysiological factorssituational factors",
+          "title": null,
+          "ariaLabel": "Group incidents by",
+          "describedByText": ""
+        },
+        {
+          "text": "Month…November 2026October 2026September 2026August 2026July 2026June 2026May 2026April 2026March 2026February 2026January 2026December 2025November 2025October 2025September 2025August 2025",
+          "title": null,
+          "ariaLabel": "Month",
+          "describedByText": ""
+        },
+        {
+          "text": "Oct 16 to Nov 14, 2026 · compared with Sep 16 to Oct 15",
+          "title": "",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Last 30 days",
+          "title": "Oct 16, 2026 - Nov 14, 2026",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Sep 16 to Oct 15",
+          "title": "Sep 16, 2026 - Oct 15, 2026",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Unwitnessed Fall",
+          "title": "Unwitnessed Fall",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Last 30 days: 10",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Sep 16 to Oct 15: 7",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Fall During Staff Assist",
+          "title": "Fall During Staff Assist",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Last 30 days: 1",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Sep 16 to Oct 15: 0",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Witnessed Fall",
+          "title": "Witnessed Fall",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Last 30 days: 1",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "",
+          "title": "Sep 16 to Oct 15: 1",
+          "ariaLabel": null,
+          "describedByText": ""
+        }
+      ]
+    },
+    "incidents": {
+      "text": "Sat, Nov 145:45 AMTest, Resident 24 TESTRES24UnwitnessedLong Term · 229-AResident's Room4/12▸Fri, Nov 134:30 PMTest, Resident 33 TESTRES33UnwitnessedLong Term · 203-BHallway6/12▸Thu, Nov 129:40 PMTest, Resident 36 TESTRES36UnwitnessedMemory Care · 302-ABathroom7/12▸Tue, Nov 106:50 PMTest, Resident 14 TESTRES14UnwitnessedMemory Care · 304-AHallway10/12▸Mon, Nov 91:15 PMTest, Resident 79 TESTRES79WitnessedRehab · 121-AResident's Room9/11▸Sat, Nov 72:20 AMTest, Resident 01 TESTRES01UnwitnessedLong Term · 214-BResident's Room10/12▸Mon, Nov 210:35 PMTest, Resident 34 TESTRES34UnwitnessedLong Term · 210-AResident's Room11/12▸Fri, Oct 308:10 AMTest, Resident 16 TESTRES16UnwitnessedLong Term · 222-AResident's Room10/12▸Tue, Oct 275:55 PMTest, Resident 14 TESTRES14UnwitnessedMemory Care · 304-AHallway11/12▸Sun, Oct 253:05 AMTest, Resident 78 TESTRES78UnwitnessedMajor injuryRehab · 112-BBathroom18/18▸Thu, Oct 228:15 PMTest, Resident 29 TESTRES29Staff assistLong Term · 225-AResident's Room9/11▸Mon, Oct 1910:05 AMTest, Resident 35 TESTRES35UnwitnessedMemory Care · 311-BResident's Room11/12▸",
+      "attributes": [
+        {
+          "text": "4/12",
+          "title": "4 verified, 0 not required, 8 open, 0 overdue",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Incident details for Test, Resident 24",
+          "describedByText": ""
+        },
+        {
+          "text": "6/12",
+          "title": "6 verified, 0 not required, 6 open, 0 overdue",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Incident details for Test, Resident 33",
+          "describedByText": ""
+        },
+        {
+          "text": "7/12",
+          "title": "7 verified, 0 not required, 5 open, 2 overdue",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Incident details for Test, Resident 36",
+          "describedByText": ""
+        },
+        {
+          "text": "10/12",
+          "title": "10 verified, 0 not required, 2 open, 1 overdue",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Incident details for Test, Resident 14",
+          "describedByText": ""
+        },
+        {
+          "text": "9/11",
+          "title": "8 verified, 1 not required, 2 open, 1 overdue",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Incident details for Test, Resident 79",
+          "describedByText": ""
+        },
+        {
+          "text": "10/12",
+          "title": "10 verified, 0 not required, 2 open, 1 overdue",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Incident details for Test, Resident 01",
+          "describedByText": ""
+        },
+        {
+          "text": "11/12",
+          "title": "11 verified, 0 not required, 1 open, 1 overdue",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Incident details for Test, Resident 34",
+          "describedByText": ""
+        },
+        {
+          "text": "10/12",
+          "title": "10 verified, 0 not required, 2 open, 2 overdue",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Incident details for Test, Resident 16",
+          "describedByText": ""
+        },
+        {
+          "text": "11/12",
+          "title": "11 verified, 0 not required, 1 open, 1 overdue",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Incident details for Test, Resident 14",
+          "describedByText": ""
+        },
+        {
+          "text": "Major injury",
+          "title": "Major injury: a selected report injury finding or an individual facility decision. Injury settings and individual marks control this app flag, not narrative keywords. This does not establish a diagnosis or complete CMS MDS coding.",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "18/18",
+          "title": "18 verified, 0 not required, 0 open, 0 overdue",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Incident details for Test, Resident 78",
+          "describedByText": ""
+        },
+        {
+          "text": "9/11",
+          "title": "9 verified, 0 not required, 2 open, 1 overdue",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Incident details for Test, Resident 29",
+          "describedByText": ""
+        },
+        {
+          "text": "11/12",
+          "title": "11 verified, 0 not required, 1 open, 1 overdue",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Incident details for Test, Resident 35",
+          "describedByText": ""
+        }
+      ]
+    },
+    "allResidents": {
+      "text": "Test, Resident 01 TESTRES01Long Term1▸Test, Resident 14 TESTRES14Memory Care2▸Test, Resident 16 TESTRES16Long Term1▸Test, Resident 24 TESTRES24Long Term1▸Test, Resident 29 TESTRES29Long Term1▸Test, Resident 33 TESTRES33Long Term1▸Test, Resident 34 TESTRES34Long Term1▸Test, Resident 35 TESTRES35Memory Care1▸Test, Resident 36 TESTRES36Memory Care1▸Test, Resident 78 TESTRES78Rehab1▸Test, Resident 79 TESTRES79Rehab1▸",
+      "attributes": [
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 01",
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 14",
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 16",
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 24",
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 29",
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 33",
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 34",
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 35",
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 36",
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 78",
+          "describedByText": ""
+        },
+        {
+          "text": "▸",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 79",
+          "describedByText": ""
+        }
+      ]
+    },
+    "repeatFallers": {
+      "text": "ResidentRule metReviewedLatest fallFalls sinceOpenTest, Resident 143 in 30 days3 in 30 days: Oct 13 to Nov 10Reviewed -Latest fall Nov 10, 6:50 PM · Unwitnessed · Hallway-›",
+      "attributes": [
+        {
+          "text": "›",
+          "title": null,
+          "ariaLabel": "Resident history for Test, Resident 14",
+          "describedByText": ""
+        }
+      ]
+    }
+  },
+  "qapi": {
+    "text": "QAPI · Falls summaryConfidential · prepared for QAPI committee reviewLodestone CommonsLast 30 days · Oct 16 to Nov 14, 2026compared with Sep 16 to Oct 15120 certified beds · Analytics selection: Falls. 12 incidents in the selected dates. This QAPI summary covers falls. · PointClickCare data: PDF run Nov 14, 10:00 AM, Excel run Nov 14, 10:02 AM · Prepared Nov 14, 12:00 PM12Falls+4 vs prior 30 days3.3Estimated falls per 1,000 certified-bed-days12-month baseline 2.71With major injury8% of falls1Repeat fallersof 11 who fellGoalNo goal set. Set one from At a glance on the dashboard.01Key measuresMeasureThis periodPrior 30 daysChange12-mo baselineReferenceFalls128+4 (+50%)9.8Estimated fall rate per 1,000 certified-bed-days3.32.2+1.12.7Certified beds × days, not censusFalls with major injury1 (8%)0 (0%)+12.5%Falls with any injury6 (50%)4 (50%)+2 (+50%)44.9%Major or minorSent to hospital1 (8%)1 (13%)no change8.5%Unwitnessed falls10 (83%)7 (88%)+3 (+43%)76.3%Residents who fell115+6 (+120%)8.6Repeat fallers12-1 (-50%)0.82 of 12 falls (17%)Falls with PCC flags2 (17%)0 (0%)+2-Flagged on the dashboardReports In Progress in PCC over 14 days1---Today, from the latest ExcelPCC review suggestionsAdvisory only: verification in this tracker, not clinical completion.Review and document according to facility policy in PCC02Follow-up on timeOn-time target: 90%Follow-up itemLong TermMemory CareRehabAllBed-hold notice--100%100%Care plan reviewed and updated100%100%100%100%Incident report updated with the transfer--100%100%Interventions appropriate?100%75%100%90%Kardex reviewed and updated75%100%100%90%Neuro checks100%100%100%100%Post-fall assessments98%94%100%97%Provider note on the transfer--100%100%Resident added to the Ombudsman list--100%100%Root cause analysis0%0%33%8%Transfer information sent with the resident--100%100%Transfer notice to resident and representative--100%100%03Root cause analysis1 of 12 falls doneOct 25Root cause: No backup staffing for weekend night call-offs, and no scheduled night toileting for new admissions with weakness.Action: On-call float CNA for weekend nights. Toileting every 2 hours overnight for the first 7 days after admission when weakness is noted. · Test User · by Nov 1504Six-month trendMonthFallsRate /1,000Major injuryHospitalUnwitnessedResidentsRepeat fallersJun 202682.211770Jul 2026102.7017100Aug 202692.401690Sep 202671.900461Oct 2026113.012982Nov 2026 to date74.200671Calendar months ending with Nov 2026. The last month is to date. Rate uses each month’s own days.05Where and whenShiftFallsSharePriorEvening650%2Day325%0Night325%6Time of dayFallsSharePrior6:00 PM to 12:00 AM433%312:00 AM to 6:00 AM325%412:00 PM to 6:00 PM325%06:00 AM to 12:00 PM217%1LocationFallsSharePriorResident's Room758%3Hallway325%0Bathroom217%4UnitFallsSharePriorLong Term650%5Memory Care433%1Rehab217%2Day of weekFallsSharePriorMonday325%0Friday217%1Saturday217%0Environmental factors notedFallsSharePriorClutter250%1Floor Wet125%0Furniture125%1Physiological factors notedFallsSharePriorWeakness/Fainted542%3Confused433%1Gait Imbalance325%5Situational factors notedFallsSharePriorAmbulating without assist867%6Reaching217%2During Transfer18%006ObservationsFalls increased from 8 to 12 compared with Sep 16 to Oct 15 (+50%).No goal is set for this community.The fall rate was 3.3 per 1,000 certified-bed-days (estimate), above the 12-month baseline of 2.7.1 fall with major injury (8% of falls), compared with 0 before.1 resident met the repeat-faller rule, accounting for 2 of 12 falls (17%).Evening shift had 6 of 12 falls (50%).58% of falls were in Resident's Room.10 of 12 falls (83%) were unwitnessed.1 fall led to a hospital transfer.90% of follow-up action items were done on time, meeting the 90% target.Data notesInjury not documented: 1 of 1207Committee reviewAnalysis and contributing causesActions: what, who, by whenReviewed byDateBring back onFall rate is falls ÷ (certified beds × days in the period) × 1,000, an estimate from bed count, not census. Major injury follows the facility’s selected report injury findings and individual mark or unmark decisions. Narrative wording does not set this flag. These are facility review classifications, not completed CMS MDS coding. Care Compare is the CMS long-stay measure, residents with one or more falls with major injury over four quarters; it counts residents, not falls, so it does not match the counts above. Repeat falls means 2 or more falls in 7 days, or 3 or more in 30 days. 12-month baseline is the same measure over the 12 months before the period, in periods of the same length (calendar months when a month is picked). Goals are set by each community on its dashboard. There is no state or national fall rate; CMS does not publish one. Counts and saved review notes are printed. Resident detail is in Download Excel.",
+    "html": "<div class=\"qa\"><div class=\"qtop\"><span>QAPI · Falls summary</span><span class=\"qconf\">Confidential · prepared for QAPI committee review</span></div><h1 class=\"qtitle\">Lodestone Commons</h1><div class=\"qperiod\">Last 30 days <span>· Oct 16 to Nov 14, 2026</span><span class=\"qvs\">compared with Sep 16 to Oct 15</span></div><div class=\"qmeta\">120 certified beds · Analytics selection: Falls. 12 incidents in the selected dates. This QAPI summary covers falls. · PointClickCare data: PDF run Nov 14, 10:00 AM, Excel run Nov 14, 10:02 AM · Prepared Nov 14, 12:00 PM</div><div class=\"qhead\"><div class=\"qfig\"><div class=\"v\">12</div><div class=\"l\">Falls</div><div class=\"d\"><span class=\"up\">+4 vs</span> prior 30 days</div></div><div class=\"qfig\"><div class=\"v\">3.3</div><div class=\"l\">Estimated falls per 1,000 certified-bed-days</div><div class=\"d\">12-month baseline 2.7</div></div><div class=\"qfig\"><div class=\"v\">1</div><div class=\"l\">With major injury</div><div class=\"d\">8% of falls</div></div><div class=\"qfig\"><div class=\"v\">1</div><div class=\"l\">Repeat fallers</div><div class=\"d\">of 11 who fell</div></div></div><div class=\"qgoal none\"><span class=\"lab\">Goal</span><span>No goal set. Set one from At a glance on the dashboard.</span></div><h2><span class=\"qn\">01</span>Key measures</h2><table class=\"qt qmeas\"><thead><tr><th>Measure</th><th>This period</th><th>Prior 30 days</th><th>Change</th><th>12-mo baseline</th><th class=\"ref\">Reference</th></tr></thead><tbody><tr><td>Falls</td><td>12</td><td>8</td><td class=\"qc up\">+4 <span class=\"qs\">(+50%)</span></td><td>9.8</td><td class=\"ref\"></td></tr><tr><td>Estimated fall rate per 1,000 certified-bed-days</td><td>3.3</td><td>2.2</td><td class=\"qc up\">+1.1</td><td>2.7</td><td class=\"ref\">Certified beds × days, not census</td></tr><tr><td>Falls with major injury</td><td>1 <span class=\"qs\">(8%)</span></td><td>0 <span class=\"qs\">(0%)</span></td><td class=\"qc up\">+1</td><td>2.5%</td><td class=\"ref\"></td></tr><tr><td>Falls with any injury</td><td>6 <span class=\"qs\">(50%)</span></td><td>4 <span class=\"qs\">(50%)</span></td><td class=\"qc up\">+2 <span class=\"qs\">(+50%)</span></td><td>44.9%</td><td class=\"ref\">Major or minor</td></tr><tr><td>Sent to hospital</td><td>1 <span class=\"qs\">(8%)</span></td><td>1 <span class=\"qs\">(13%)</span></td><td class=\"qc \">no change</td><td>8.5%</td><td class=\"ref\"></td></tr><tr><td>Unwitnessed falls</td><td>10 <span class=\"qs\">(83%)</span></td><td>7 <span class=\"qs\">(88%)</span></td><td class=\"qc up\">+3 <span class=\"qs\">(+43%)</span></td><td>76.3%</td><td class=\"ref\"></td></tr><tr><td>Residents who fell</td><td>11</td><td>5</td><td class=\"qc up\">+6 <span class=\"qs\">(+120%)</span></td><td>8.6</td><td class=\"ref\"></td></tr><tr><td>Repeat fallers</td><td>1</td><td>2</td><td class=\"qc dn\">-1 <span class=\"qs\">(-50%)</span></td><td>0.8</td><td class=\"ref\">2 of 12 falls (17%)</td></tr><tr><td>Falls with PCC flags</td><td>2 <span class=\"qs\">(17%)</span></td><td>0 <span class=\"qs\">(0%)</span></td><td class=\"qc up\">+2</td><td>-</td><td class=\"ref\">Flagged on the dashboard</td></tr><tr><td>Reports In Progress in PCC over 14 days</td><td>1</td><td>-</td><td class=\"qc\">-</td><td>-</td><td class=\"ref\">Today, from the latest Excel</td></tr><tr class=\"off\"><td>PCC review suggestions</td><td colspan=\"4\" style=\"text-align:left;\">Advisory only: verification in this tracker, not clinical completion.</td><td class=\"ref\">Review and document according to facility policy in PCC</td></tr></tbody></table><h2><span class=\"qn\">02</span>Follow-up on time</h2><p>On-time target: 90%</p><div class=\"pat-table-scroll\"><table class=\"qt ontime-table\"><thead><tr><th>Follow-up item</th><th>Long Term</th><th>Memory Care</th><th>Rehab</th><th>All</th></tr></thead><tbody><tr><td>Bed-hold notice</td><td title=\"None due\">-</td><td title=\"None due\">-</td><td title=\"1 of 1 done on or before the due date\">100%</td><td title=\"1 of 1 done on or before the due date\">100%</td></tr><tr><td>Care plan reviewed and updated</td><td title=\"4 of 4 done on or before the due date\">100%</td><td title=\"4 of 4 done on or before the due date\">100%</td><td title=\"2 of 2 done on or before the due date\">100%</td><td title=\"10 of 10 done on or before the due date\">100%</td></tr><tr><td>Incident report updated with the transfer</td><td title=\"None due\">-</td><td title=\"None due\">-</td><td title=\"1 of 1 done on or before the due date\">100%</td><td title=\"1 of 1 done on or before the due date\">100%</td></tr><tr><td>Interventions appropriate?</td><td title=\"4 of 4 done on or before the due date\">100%</td><td class=\"ontime-below\" title=\"3 of 4 done on or before the due date\">75%</td><td title=\"2 of 2 done on or before the due date\">100%</td><td title=\"9 of 10 done on or before the due date\">90%</td></tr><tr><td>Kardex reviewed and updated</td><td class=\"ontime-below\" title=\"3 of 4 done on or before the due date\">75%</td><td title=\"3 of 3 done on or before the due date\">100%</td><td title=\"3 of 3 done on or before the due date\">100%</td><td title=\"9 of 10 done on or before the due date\">90%</td></tr><tr><td>Neuro checks</td><td title=\"4 of 4 done on or before the due date\">100%</td><td title=\"3 of 3 done on or before the due date\">100%</td><td title=\"2 of 2 done on or before the due date\">100%</td><td title=\"9 of 9 done on or before the due date\">100%</td></tr><tr><td>Post-fall assessments</td><td title=\"39 of 40 done on or before the due date\">98%</td><td title=\"31 of 33 done on or before the due date\">94%</td><td title=\"24 of 24 done on or before the due date\">100%</td><td title=\"94 of 97 done on or before the due date\">97%</td></tr><tr><td>Provider note on the transfer</td><td title=\"None due\">-</td><td title=\"None due\">-</td><td title=\"1 of 1 done on or before the due date\">100%</td><td title=\"1 of 1 done on or before the due date\">100%</td></tr><tr><td>Resident added to the Ombudsman list</td><td title=\"None due\">-</td><td title=\"None due\">-</td><td title=\"1 of 1 done on or before the due date\">100%</td><td title=\"1 of 1 done on or before the due date\">100%</td></tr><tr><td>Root cause analysis</td><td class=\"ontime-below\" title=\"0 of 5 done on or before the due date\">0%</td><td class=\"ontime-below\" title=\"0 of 4 done on or before the due date\">0%</td><td class=\"ontime-below\" title=\"1 of 3 done on or before the due date\">33%</td><td class=\"ontime-below\" title=\"1 of 12 done on or before the due date\">8%</td></tr><tr><td>Transfer information sent with the resident</td><td title=\"None due\">-</td><td title=\"None due\">-</td><td title=\"1 of 1 done on or before the due date\">100%</td><td title=\"1 of 1 done on or before the due date\">100%</td></tr><tr><td>Transfer notice to resident and representative</td><td title=\"None due\">-</td><td title=\"None due\">-</td><td title=\"1 of 1 done on or before the due date\">100%</td><td title=\"1 of 1 done on or before the due date\">100%</td></tr></tbody></table></div><h2><span class=\"qn\">03</span>Root cause analysis</h2><p>1 of 12 falls done</p><div class=\"qkeep\"><b>Oct 25</b><p>Root cause: No backup staffing for weekend night call-offs, and no scheduled night toileting for new admissions with weakness.</p><p>Action: On-call float CNA for weekend nights. Toileting every 2 hours overnight for the first 7 days after admission when weakness is noted. · Test User · by Nov 15</p></div><h2><span class=\"qn\">04</span>Six-month trend</h2><table class=\"qt qtrend\"><thead><tr><th>Month</th><th class=\"qbarh\"></th><th>Falls</th><th>Rate /1,000</th><th>Major injury</th><th>Hospital</th><th>Unwitnessed</th><th>Residents</th><th>Repeat fallers</th></tr></thead><tbody><tr><td>Jun 2026</td><td class=\"qbarc\"><span class=\"qbar\" style=\"width:73%\"></span></td><td>8</td><td>2.2</td><td>1</td><td>1</td><td>7</td><td>7</td><td>0</td></tr><tr><td>Jul 2026</td><td class=\"qbarc\"><span class=\"qbar\" style=\"width:91%\"></span></td><td>10</td><td>2.7</td><td>0</td><td>1</td><td>7</td><td>10</td><td>0</td></tr><tr><td>Aug 2026</td><td class=\"qbarc\"><span class=\"qbar\" style=\"width:82%\"></span></td><td>9</td><td>2.4</td><td>0</td><td>1</td><td>6</td><td>9</td><td>0</td></tr><tr><td>Sep 2026</td><td class=\"qbarc\"><span class=\"qbar\" style=\"width:64%\"></span></td><td>7</td><td>1.9</td><td>0</td><td>0</td><td>4</td><td>6</td><td>1</td></tr><tr><td>Oct 2026</td><td class=\"qbarc\"><span class=\"qbar\" style=\"width:100%\"></span></td><td>11</td><td>3.0</td><td>1</td><td>2</td><td>9</td><td>8</td><td>2</td></tr><tr><td>Nov 2026 <span class=\"qs\">to date</span></td><td class=\"qbarc\"><span class=\"qbar\" style=\"width:64%\"></span></td><td>7</td><td>4.2</td><td>0</td><td>0</td><td>6</td><td>7</td><td>1</td></tr></tbody></table><div class=\"qcap\">Calendar months ending with Nov 2026. The last month is to date. Rate uses each month’s own days.</div><h2><span class=\"qn\">05</span>Where and when</h2><div class=\"qgrid\"><div class=\"qpat\"><div class=\"qph\">Shift</div><table class=\"qt\"><thead><tr><th></th><th>Falls</th><th>Share</th><th>Prior</th></tr></thead><tbody><tr><td>Evening</td><td>6</td><td>50%</td><td>2</td></tr><tr><td>Day</td><td>3</td><td>25%</td><td>0</td></tr><tr><td>Night</td><td>3</td><td>25%</td><td>6</td></tr></tbody></table></div><div class=\"qpat\"><div class=\"qph\">Time of day</div><table class=\"qt\"><thead><tr><th></th><th>Falls</th><th>Share</th><th>Prior</th></tr></thead><tbody><tr><td>6:00 PM to 12:00 AM</td><td>4</td><td>33%</td><td>3</td></tr><tr><td>12:00 AM to 6:00 AM</td><td>3</td><td>25%</td><td>4</td></tr><tr><td>12:00 PM to 6:00 PM</td><td>3</td><td>25%</td><td>0</td></tr><tr><td>6:00 AM to 12:00 PM</td><td>2</td><td>17%</td><td>1</td></tr></tbody></table></div><div class=\"qpat\"><div class=\"qph\">Location</div><table class=\"qt\"><thead><tr><th></th><th>Falls</th><th>Share</th><th>Prior</th></tr></thead><tbody><tr><td>Resident's Room</td><td>7</td><td>58%</td><td>3</td></tr><tr><td>Hallway</td><td>3</td><td>25%</td><td>0</td></tr><tr><td>Bathroom</td><td>2</td><td>17%</td><td>4</td></tr></tbody></table></div><div class=\"qpat\"><div class=\"qph\">Unit</div><table class=\"qt\"><thead><tr><th></th><th>Falls</th><th>Share</th><th>Prior</th></tr></thead><tbody><tr><td>Long Term</td><td>6</td><td>50%</td><td>5</td></tr><tr><td>Memory Care</td><td>4</td><td>33%</td><td>1</td></tr><tr><td>Rehab</td><td>2</td><td>17%</td><td>2</td></tr></tbody></table></div><div class=\"qpat\"><div class=\"qph\">Day of week</div><table class=\"qt\"><thead><tr><th></th><th>Falls</th><th>Share</th><th>Prior</th></tr></thead><tbody><tr><td>Monday</td><td>3</td><td>25%</td><td>0</td></tr><tr><td>Friday</td><td>2</td><td>17%</td><td>1</td></tr><tr><td>Saturday</td><td>2</td><td>17%</td><td>0</td></tr></tbody></table></div><div class=\"qpat\"><div class=\"qph\">Environmental factors noted</div><table class=\"qt\"><thead><tr><th></th><th>Falls</th><th>Share</th><th>Prior</th></tr></thead><tbody><tr><td>Clutter</td><td>2</td><td>50%</td><td>1</td></tr><tr><td>Floor Wet</td><td>1</td><td>25%</td><td>0</td></tr><tr><td>Furniture</td><td>1</td><td>25%</td><td>1</td></tr></tbody></table></div><div class=\"qpat\"><div class=\"qph\">Physiological factors noted</div><table class=\"qt\"><thead><tr><th></th><th>Falls</th><th>Share</th><th>Prior</th></tr></thead><tbody><tr><td>Weakness/Fainted</td><td>5</td><td>42%</td><td>3</td></tr><tr><td>Confused</td><td>4</td><td>33%</td><td>1</td></tr><tr><td>Gait Imbalance</td><td>3</td><td>25%</td><td>5</td></tr></tbody></table></div><div class=\"qpat\"><div class=\"qph\">Situational factors noted</div><table class=\"qt\"><thead><tr><th></th><th>Falls</th><th>Share</th><th>Prior</th></tr></thead><tbody><tr><td>Ambulating without assist</td><td>8</td><td>67%</td><td>6</td></tr><tr><td>Reaching</td><td>2</td><td>17%</td><td>2</td></tr><tr><td>During Transfer</td><td>1</td><td>8%</td><td>0</td></tr></tbody></table></div></div><h2><span class=\"qn\">06</span>Observations</h2><ul class=\"qobs\"><li>Falls increased from 8 to 12 compared with Sep 16 to Oct 15 (+50%).</li><li>No goal is set for this community.</li><li>The fall rate was 3.3 per 1,000 certified-bed-days (estimate), above the 12-month baseline of 2.7.</li><li>1 fall with major injury (8% of falls), compared with 0 before.</li><li>1 resident met the repeat-faller rule, accounting for 2 of 12 falls (17%).</li><li>Evening shift had 6 of 12 falls (50%).</li><li>58% of falls were in Resident's Room.</li><li>10 of 12 falls (83%) were unwitnessed.</li><li>1 fall led to a hospital transfer.</li><li>90% of follow-up action items were done on time, meeting the 90% target.</li></ul><div class=\"qkeep\"><div class=\"qsub\">Data notes</div><ul class=\"qnotes\"><li>Injury not documented: 1 of 12</li></ul></div><div class=\"qrev\"><h2><span class=\"qn\">07</span>Committee review</h2><div class=\"qbox\"><div class=\"lab\">Analysis and contributing causes</div><div class=\"ln\"></div><div class=\"ln\"></div></div><div class=\"qbox\"><div class=\"lab\">Actions: what, who, by when</div><div class=\"ln\"></div><div class=\"ln\"></div><div class=\"ln\"></div></div><div class=\"qbox qsplit\"><div><div class=\"lab\">Reviewed by</div><div class=\"ln\"></div></div><div><div class=\"lab\">Date</div><div class=\"ln\"></div></div><div><div class=\"lab\">Bring back on</div><div class=\"ln\"></div></div></div></div><div class=\"qfoot\"><b>Fall rate</b> is falls ÷ (certified beds × days in the period) × 1,000, an estimate from bed count, not census. <b>Major injury</b> follows the facility’s selected report injury findings and individual mark or unmark decisions. Narrative wording does not set this flag. These are facility review classifications, not completed CMS MDS coding. <b>Care Compare</b> is the CMS long-stay measure, residents with one or more falls with major injury over four quarters; it counts residents, not falls, so it does not match the counts above. <b>Repeat falls</b> means 2 or more falls in 7 days, or 3 or more in 30 days. <b>12-month baseline</b> is the same measure over the 12 months before the period, in periods of the same length (calendar months when a month is picked). <b>Goals</b> are set by each community on its dashboard. There is no state or national fall rate; CMS does not publish one. Counts and saved review notes are printed. Resident detail is in Download Excel.</div></div>"
+  },
+  "mobileUi": {
+    "trend": {
+      "text": "012Oct 16Oct 26Nov 5",
+      "attributes": [
+        {
+          "text": "012Oct 16Oct 26Nov 5",
+          "title": null,
+          "ariaLabel": "Falls over time: 12 falls",
+          "describedByText": ""
+        }
+      ]
+    },
+    "trendCard": {
+      "text": "Falls over time Oct 16, 2026 to Nov 14, 2026 7 days30 days90 daysAll datesMonth…November 2026October 2026September 2026August 2026July 2026June 2026May 2026April 2026March 2026February 2026January 2026December 2025November 2025October 2025September 2025August 2025 Oct 16 to Nov 14, 2026 012Oct 16Oct 26Nov 5",
+      "attributes": [
+        {
+          "text": "Falls over time",
+          "title": "Oct 16, 2026 to Nov 14, 2026",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "Month…November 2026October 2026September 2026August 2026July 2026June 2026May 2026April 2026March 2026February 2026January 2026December 2025November 2025October 2025September 2025August 2025",
+          "title": null,
+          "ariaLabel": "Month",
+          "describedByText": ""
+        },
+        {
+          "text": "Oct 16 to Nov 14, 2026",
+          "title": "",
+          "ariaLabel": null,
+          "describedByText": ""
+        },
+        {
+          "text": "012Oct 16Oct 26Nov 5",
+          "title": null,
+          "ariaLabel": "Falls over time: 12 falls",
+          "describedByText": ""
+        }
+      ]
+    }
+  },
+  "responsiveTrendChange": {
+    "scope": "Phone-only month-axis label subset; all desktop presentation, QAPI and original workbook expectations remain exact",
+    "physicalLabelMinimum": 11,
+    "phoneViewport": {
+      "width": 390,
+      "height": 844
+    },
+    "reviewedDeltas": [
+      {
+        "path": "mobileUi.trend.text",
+        "before": "012Oct 16Oct 19Oct 22Oct 25Oct 28Oct 31Nov 3Nov 6Nov 9Nov 12",
+        "after": "012Oct 16Oct 26Nov 5",
+        "reason": "Phone390px uses fewer month-axis labels at physical11px, with bucket counts/order, scale0/1/2 and median unchanged"
+      },
+      {
+        "path": "mobileUi.trend.attributes.0.text",
+        "before": "012Oct 16Oct 19Oct 22Oct 25Oct 28Oct 31Nov 3Nov 6Nov 9Nov 12",
+        "after": "012Oct 16Oct 26Nov 5",
+        "reason": "Phone390px uses fewer month-axis labels at physical11px, with bucket counts/order, scale0/1/2 and median unchanged"
+      },
+      {
+        "path": "mobileUi.trendCard.text",
+        "before": "012Oct 16Oct 19Oct 22Oct 25Oct 28Oct 31Nov 3Nov 6Nov 9Nov 12",
+        "after": "012Oct 16Oct 26Nov 5",
+        "reason": "Phone390px uses fewer month-axis labels at physical11px, with bucket counts/order, scale0/1/2 and median unchanged"
+      },
+      {
+        "path": "mobileUi.trendCard.attributes.3.text",
+        "before": "012Oct 16Oct 19Oct 22Oct 25Oct 28Oct 31Nov 3Nov 6Nov 9Nov 12",
+        "after": "012Oct 16Oct 26Nov 5",
+        "reason": "Phone390px uses fewer month-axis labels at physical11px, with bucket counts/order, scale0/1/2 and median unchanged"
+      }
+    ]
+  }
+}
