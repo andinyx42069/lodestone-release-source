@@ -1,0 +1,8 @@
+Lodestone illustrated frame
+
+Reused from the Falls Management System source snapshot falls/2026-12-06-verification-name at the user's request. The Falls application source is labelled AGPL-3.0-or-later; the full application license is included in this package.
+
+Source: https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-06-verification-name/src/Falls_Master.html
+Source file SHA256: 9ac1ef7f6ef3be603def6ad3864151621513fb438f55cc1de2cbd19e1112b715
+
+The twelve header image placements, their exact embedded image bytes, both orbit SVGs, and the side-strip image bytes are copied from that source. Behaviors uses its own title and accessible phone menu, with a white square title panel. Exact asset fingerprints and adaptations are in vendor/frame.provenance.json. No separate upstream image license or attribution was specified in the inspected source HTML or its THIRD-PARTY-NOTICES.txt; none is invented here.
