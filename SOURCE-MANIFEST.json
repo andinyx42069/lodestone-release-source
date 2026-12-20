@@ -869,6 +869,18 @@
       "sourceArchivePublished": false,
       "publicationStatus": "Corresponding source published; paired app acceptance pending",
       "audiences": []
+    },
+    {
+      "application": "Behavior Management System",
+      "version": "1.0.27",
+      "lane": "source",
+      "sourceDirectory": "behaviors/1.0.27/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.27/",
+      "plainFiles": 336,
+      "sourceTreeSha256": "3df714f11d5feade03d964ad428e89c23040eec4c4e8fc79e2b79610347bce40",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Corresponding source published; public app acceptance pending",
+      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
