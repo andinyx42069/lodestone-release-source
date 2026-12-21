@@ -63,6 +63,7 @@ Editable corresponding source is published in one folder per app version, with b
 | Behavior Management System | 1.0.26 | Previous source snapshot, not the active release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.26/) |
 | Falls Management System | 2026-12-19-final-audit | Published on public live and owner-private dev | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-19-final-audit/) |
 | Behavior Management System | 1.0.27 | Published on public live; hosted verified | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.27/) |
+| Behavior Management System | 1.0.29 | Corresponding source published; public app acceptance pending | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.29/) |
 
 The current source folders reproduce both public live and owner-private dev delivery using the documented audience flags. Both public live apps and their owner-private dev copies are published and hosted-verified. Source ZIP files are absent from main. Offline app downloads remain available. Earlier clean source snapshots remain reachable. The exact preferred third-party archives and checksums are published on main under `falls/third-party-source/`.
 
