@@ -1,0 +1,43 @@
+'use strict';
+const assert=require('node:assert/strict'),{chromium}=require('playwright'),{pathToFileURL}=require('node:url'),build=require('./build-source.cjs');
+(async()=>{
+ const browser=await chromium.launch();
+ try{
+  const context=await browser.newContext({timezoneId:'America/New_York'});await context.setOffline(true);
+  const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await require('./initial-save-prompt.cjs')(page);await page.clock.setFixedTime(new Date('2026-11-14T18:00:00-05:00'));
+  await page.goto(pathToFileURL(build.file).href+'?b=community');
+  const fixture={format:'lodestone.falls',version:1,building:'community',tracking:'off',falls:[1,2].map(n=>({recordId:'test-keyboard-'+n,resident:'Test, Resident 0'+n,residentId:'TESTRES0'+n,dateTime:'2026-10-2'+(9-n)+'T12:00:00',section:'Witnessed Fall',typeCode:'witnessed_fall',injuryNoted:['Bruise'],narrative:{desc:'Authored Test keyboard fixture.'},tasks:[]})),audit:[],excelData:{}};
+  await page.locator('#fileinput').setInputFiles({name:'Lodestone-Commons-Test-Keyboard.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(fixture))});
+  await page.waitForFunction(()=>document.querySelector('#dftext').textContent.includes('Test-Keyboard'));
+  await require('./layout-navigation.cjs').page(page,'incident-log');await page.locator('#rangeseg [data-r=all]').click();
+  const row=page.locator('#logbody>.lrow').first(),toggle=row.locator('button[data-incident-toggle]'),panel=page.locator('#logbody>.fall-drop');
+  assert.equal(await row.getAttribute('role'),null);assert.equal(await row.getAttribute('tabindex'),null);assert.equal(await row.getAttribute('aria-expanded'),null);
+  assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+  assert.equal(await row.locator('button a,button button,[role=button] a').count(),0,'Row controls have independent semantic parents');
+  const link=row.locator('[data-resident-history]');await link.focus();await page.keyboard.press('Tab');
+  assert(await toggle.evaluate(el=>el===document.activeElement),'Tab moves from resident link to real row disclosure button');
+  await page.keyboard.press('Enter');assert.equal(await toggle.getAttribute('aria-expanded'),'true');assert.equal(await panel.count(),1);assert(await toggle.evaluate(el=>el===document.activeElement));
+  await page.keyboard.press('Tab');assert(await panel.evaluate(el=>el.contains(document.activeElement)),'Tab enters the open incident controls');
+  await toggle.focus();await page.keyboard.press('Space');assert.equal(await toggle.getAttribute('aria-expanded'),'false');assert.equal(await panel.count(),0);
+  await page.keyboard.press('Tab');assert(await page.locator('#logbody>.lrow').nth(1).locator('[data-resident-history]').evaluate(el=>el===document.activeElement),'Collapsed-row Tab reaches the next resident link');
+  await toggle.focus();await page.keyboard.down('Enter');assert.equal(await panel.count(),1);await page.keyboard.down('Enter');await page.keyboard.up('Enter');
+  assert.equal(await panel.count(),1,'Holding Enter does not repeatedly toggle the incident');
+  await page.keyboard.press('Space');assert.equal(await panel.count(),0);
+  await row.evaluate(el=>{const button=document.createElement('button');button.type='button';button.dataset.fixtureControl='';button.textContent='Test control';button.onclick=()=>window.__testControlClicks=(window.__testControlClicks||0)+1;el.append(button);});
+  await row.locator('[data-fixture-control]').focus();await page.keyboard.press('Space');
+  assert.equal(await panel.count(),0,'Independent row controls do not toggle the incident');assert.equal(await page.evaluate(()=>__testControlClicks),1);
+  await row.locator('.time').click();assert.equal(await panel.count(),1,'Mouse click on noncontrol row content still opens the incident');
+  await row.locator('.time').click();assert.equal(await panel.count(),0,'Mouse click on row content still closes the incident');
+  await link.click();assert.equal(await page.locator('body').getAttribute('data-fms-view'),'residents','Resident link retains its history destination');
+  const resident=page.locator('#resbody>.resrow').first(),residentToggle=resident.locator('[data-resident-toggle]');
+  assert.equal(await resident.getAttribute('role'),null);assert.equal(await resident.getAttribute('tabindex'),null);
+  if(await residentToggle.getAttribute('aria-expanded')==='true')await residentToggle.click();
+  await page.locator('#resbody>.resrow').first().locator('[data-resident-toggle]').focus();await page.keyboard.press('Enter');
+  assert.equal(await page.locator('#resbody>.resrow').first().locator('[data-resident-toggle]').getAttribute('aria-expanded'),'true');
+  assert(await page.locator('#resbody>.resrow').first().locator('[data-resident-toggle]').evaluate(el=>el===document.activeElement),'Resident rebuild restores the same real control focus');
+  await page.keyboard.press('Space');assert.equal(await page.locator('#resbody>.resrow').first().locator('[data-resident-toggle]').getAttribute('aria-expanded'),'false');
+  assert.deepEqual(errors,[]);
+  console.log('PASS: independent incident/resident buttons, native Enter/Space, exact ARIA and focus, Tab order, key-repeat guard, mouse row clicks and nested-control isolation.');
+ }finally{await browser.close();}
+})().catch(error=>{console.error(error.stack);process.exitCode=1;});

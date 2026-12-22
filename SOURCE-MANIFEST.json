@@ -929,6 +929,30 @@
         "nativeSourceCommit": "97b5d31fb77fc78a36c386e637d79352cfb07265",
         "deploymentId": "appgdep_6b29b7a843d48191afa58ed4092bb592"
       }
+    },
+    {
+      "application": "Behavior Management System",
+      "version": "1.0.31",
+      "lane": "source",
+      "sourceDirectory": "behaviors/1.0.31/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.31/",
+      "plainFiles": 366,
+      "sourceTreeSha256": "e46965a83f4604cb3f8f6a34cff4592f4a5dab3d5250a9b2fef083405007550b",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Corresponding source published; public app acceptance pending",
+      "audiences": []
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-20-upgrade-safety",
+      "lane": "source",
+      "sourceDirectory": "falls/2026-12-20-upgrade-safety/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-20-upgrade-safety/",
+      "plainFiles": 204,
+      "sourceTreeSha256": "cea7f25a7b1ae57133997c66ef7dedb5e4fdd88a2aa9530019190242b4430470",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Corresponding source published; public app acceptance pending",
+      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
