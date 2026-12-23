@@ -984,6 +984,30 @@
           "status": "succeeded"
         }
       }
+    },
+    {
+      "application": "Behavior Management System",
+      "version": "1.0.32",
+      "lane": "source",
+      "sourceDirectory": "behaviors/1.0.32/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.32/",
+      "plainFiles": 366,
+      "sourceTreeSha256": "d49f004f05dd4a87f09e2c113f0b57217a7f2544000e49846ae6f94184fae734",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Corresponding source published, public verification pending",
+      "audiences": []
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-22-older-file-notice",
+      "lane": "source",
+      "sourceDirectory": "falls/2026-12-22-older-file-notice/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-22-older-file-notice/",
+      "plainFiles": 204,
+      "sourceTreeSha256": "0da045c82c1eb6607bd5ef5cd258c5fc49405e19312743e7884b5b2550d68145",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Corresponding source published, public verification pending",
+      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
