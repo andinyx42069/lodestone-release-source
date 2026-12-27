@@ -72,10 +72,10 @@ Editable corresponding source is published in one folder per app version, with b
 | Falls Management System | 2026-12-27-resident-identity | Previous source snapshot | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-27-resident-identity/) |
 | Behavior Management System | 1.0.34 | Previous source snapshot | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.34/) |
 | Falls Management System | 2026-12-27-name-history | Previous source snapshot | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-27-name-history/) |
-| Behavior Management System | 1.0.35 | Verified public release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.35/) |
-| Falls Management System | 2026-12-27-unreadable-files | Verified public release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-27-unreadable-files/) |
-| Behavior Management System | 1.0.36 | Corresponding source published, public verification pending | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.36/) |
-| Falls Management System | 2026-12-27-clinical-follow-up | Corresponding source published, public verification pending | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-27-clinical-follow-up/) |
+| Behavior Management System | 1.0.35 | Previous source snapshot | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.35/) |
+| Falls Management System | 2026-12-27-unreadable-files | Previous source snapshot | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-27-unreadable-files/) |
+| Behavior Management System | 1.0.36 | Verified public release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.36/) |
+| Falls Management System | 2026-12-27-clinical-follow-up | Verified public release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-27-clinical-follow-up/) |
 
 The current source folders reproduce both public live and owner-private dev delivery using the documented audience flags. Both public live apps and their owner-private dev copies are published and hosted-verified. Source ZIP files are absent from main. Offline app downloads remain available. Earlier clean source snapshots remain reachable. The exact preferred third-party archives and checksums are published on main under `falls/third-party-source/`.
 
