@@ -1,0 +1,25 @@
+{
+  "normalization": "lowercase then collapse whitespace",
+  "restrictedSignatures": [
+    {
+      "length": 5,
+      "sha256": "a7d324a4b53ea3878089c268660a04874f40e805f6f74b28bb448073625ea6f0"
+    },
+    {
+      "length": 6,
+      "sha256": "f7535d7b6a6b5e9d2b237ae0f1a56e2c3e8e8b5ebe99ef1684f92c117629f626"
+    },
+    {
+      "length": 9,
+      "sha256": "5097cd135fd5da7f53cde9863a32f132a868ce0e078114c362c1ede56d465736"
+    },
+    {
+      "length": 10,
+      "sha256": "8c8ece93b50400ac0caf864295077476efb697e588f7449e3225bce437832b8c"
+    },
+    {
+      "length": 14,
+      "sha256": "5408983130b487ee20bbf97acd13c36d3dc927456db620fedb9bd7ce28c6ec2e"
+    }
+  ]
+}
