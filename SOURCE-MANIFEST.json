@@ -1071,6 +1071,30 @@
         "releaseSha256": "571a32324fabb4541d0c0e9f36233dd72c158a15777ca73abfac695e8ed942e1",
         "masterSha256": "f3ae931e31a28448c89be14a6629c2a7ec336e18d27292f1ad720fde9082a50b"
       }
+    },
+    {
+      "application": "Behavior Management System",
+      "version": "1.0.34",
+      "lane": "source",
+      "sourceDirectory": "behaviors/1.0.34/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.34/",
+      "plainFiles": 372,
+      "sourceTreeSha256": "a84254cd18074d9556157975488a2da5c67896c8003c537bf2729f566b2bc203",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Corresponding source published, public verification pending",
+      "audiences": []
+    },
+    {
+      "application": "Falls Management System",
+      "version": "2026-12-27-name-history",
+      "lane": "source",
+      "sourceDirectory": "falls/2026-12-27-name-history/",
+      "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-27-name-history/",
+      "plainFiles": 204,
+      "sourceTreeSha256": "7e6d93b328f065d66643c3f53341e406b1ca827d749a1b7e0551d37bcddd8ecb",
+      "sourceArchivePublished": false,
+      "publicationStatus": "Corresponding source published, public verification pending",
+      "audiences": []
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",

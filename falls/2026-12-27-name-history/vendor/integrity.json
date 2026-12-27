@@ -1,0 +1,14 @@
+{
+  "PDFJS_B64": {
+    "sha256": "bccc24ea711db8e44503629519904a5292d73b9daaa214bbe7cdcc282b0f4259",
+    "bytes": 523774
+  },
+  "WORKER_B64": {
+    "sha256": "145d2dd3ab0c86151011dba95acfa2d5336e2accd59388ea43dbee0efddaaec6",
+    "bytes": 1321307
+  },
+  "SHEETJS_B64": {
+    "sha256": "cc015130aa8521e7f088f88898eba949ccdcbfb38df0bd129b44b7273c3a6f41",
+    "bytes": 951904
+  }
+}

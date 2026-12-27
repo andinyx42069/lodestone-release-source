@@ -1,0 +1,45 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import {spawnSync} from 'node:child_process';
+
+test('New York review dates around UTC midnight stay local while audit attributes and PCC dates retain their source values',()=>{
+  const ui=new URL('../src/ui.mjs',import.meta.url).href,model=new URL('../src/model.mjs',import.meta.url).href;
+  const script=`
+    import assert from 'node:assert/strict';
+    import {mountApp} from ${JSON.stringify(ui)};
+    import {createStore,residentKey,appendReview} from ${JSON.stringify(model)};
+    assert.equal(new Date('2026-12-07T00:30:00.000Z').getDate(),6,'the isolated process uses the user’s New York calendar');
+    const dateYear=new Date().getFullYear()===2026?'':', 2026';
+    const store=createStore({facility:{id:'COMMONS',name:'Lodestone Commons'}}),key=residentKey('COMMONS','TESTRES01');
+    store.residents[key]={key,pccId:'TESTRES01',name:'Test, Resident 01',unit:'Unit 1',room:'101',longStay:false};
+    store.coverage.behaviors=[{from:'2026-11-01',to:'2026-12-07'}];
+    store.behaviors=[{key:'entry-1',residentKey:key,date:'2026-12-07',time:'00:30',behaviors:['Hitting Others'],interventions:[{name:'Provide Comfort',outcome:'Better'}],documentedAt:'2026-12-07T01:15',documentedBy:'Test User',unit:'Unit 1',room:'101'}];
+    appendReview(store,{residentKey:key,savedAt:'2026-12-07T00:30:00.000Z',author:'Test User',context:'',note:'Reviewed in PCC.',investigated:{},carePlanKardex:false});
+    const listeners=new Map(),element={innerHTML:'',contains:()=>true,addEventListener(type,handler){listeners.set(type,handler);},removeEventListener(){}};
+    globalThis.window={addEventListener(){},removeEventListener(){}};globalThis.document={getElementById:()=>element};globalThis.requestAnimationFrame=()=>{};
+    globalThis.location={hash:'#dashboard'};
+    const app=mountApp({store,element,status:{savedAt:'2026-12-07T00:30:00.000Z',message:''}});
+    assert.ok(element.innerHTML.includes('Reviewed Dec 6'+dateYear));
+    assert.match(element.innerHTML,/Saved 7:30 PM/);
+    assert.match(element.innerHTML,/Behaviors through Dec 7/,'printed report dates do not change with the local audit date');
+    const residentButton={dataset:{resident:key,surface:'dashboard'},disabled:false};
+    await listeners.get('click')({target:{closest:()=>residentButton}});
+    assert.match(element.innerHTML,/Since Dec 6:/);
+    assert.ok(element.innerHTML.includes('<time datetime="2026-12-07T00:30:00.000Z">Dec 6'+dateYear),'the machine-readable audit timestamp stays UTC');
+    assert.ok(element.innerHTML.includes('Dec 7'+dateYear+', 12:30 AM'),'literal PCC charting stays on its printed day and time');
+    app.destroy();
+    globalThis.location={hash:'#behavior-log'};
+    const log=mountApp({store,element});
+    assert.ok(element.innerHTML.includes('<span class="small">Mon, Dec 7'+dateYear+'</span>'),'the log weekday belongs to the printed PCC date');
+    const expand={dataset:{entryToggle:'entry-1'},disabled:false};
+    await listeners.get('click')({target:{closest:()=>expand}});
+    assert.ok(element.innerHTML.includes('Documented Dec 7'+dateYear+' 1:15 AM'),'plain PCC timestamps are not treated as UTC audit timestamps');
+    log.destroy();
+    globalThis.location={hash:'#dashboard'};
+    const offset=mountApp({store,element,status:{savedAt:'2026-12-07T02:30:00+02:00',message:''}});
+    assert.match(element.innerHTML,/Saved 7:30 PM/,'an explicit offset represents the same local audit instant');
+    offset.destroy();
+  `;
+  const result=spawnSync(process.execPath,['--input-type=module','-e',script],{env:{...process.env,TZ:'America/New_York'},encoding:'utf8'});
+  assert.equal(result.status,0,result.stderr||result.stdout);
+});
