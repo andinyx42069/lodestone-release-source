@@ -68,10 +68,10 @@ Editable corresponding source is published in one folder per app version, with b
 | Falls Management System | 2026-12-20-upgrade-safety | Previous source snapshot | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-20-upgrade-safety/) |
 | Behavior Management System | 1.0.32 | Previous source snapshot | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.32/) |
 | Falls Management System | 2026-12-22-older-file-notice | Previous source snapshot | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-22-older-file-notice/) |
-| Behavior Management System | 1.0.33 | Verified public release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.33/) |
-| Falls Management System | 2026-12-27-resident-identity | Verified public release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-27-resident-identity/) |
-| Behavior Management System | 1.0.34 | Corresponding source published, public verification pending | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.34/) |
-| Falls Management System | 2026-12-27-name-history | Corresponding source published, public verification pending | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-27-name-history/) |
+| Behavior Management System | 1.0.33 | Previous source snapshot | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.33/) |
+| Falls Management System | 2026-12-27-resident-identity | Previous source snapshot | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-27-resident-identity/) |
+| Behavior Management System | 1.0.34 | Verified public release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.34/) |
+| Falls Management System | 2026-12-27-name-history | Verified public release | [Open folder](https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-27-name-history/) |
 
 The current source folders reproduce both public live and owner-private dev delivery using the documented audience flags. Both public live apps and their owner-private dev copies are published and hosted-verified. Source ZIP files are absent from main. Offline app downloads remain available. Earlier clean source snapshots remain reachable. The exact preferred third-party archives and checksums are published on main under `falls/third-party-source/`.
 

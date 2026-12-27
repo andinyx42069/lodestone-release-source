@@ -1027,16 +1027,14 @@
     {
       "application": "Behavior Management System",
       "version": "1.0.33",
-      "lane": "public",
+      "lane": "previous",
       "sourceDirectory": "behaviors/1.0.33/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.33/",
       "plainFiles": 371,
       "sourceTreeSha256": "ed75c9ff33c959649228187c69518db1b372b60065cbac2990f0ef3fdd1cb057",
       "sourceArchivePublished": false,
-      "publicationStatus": "Verified public release",
-      "audiences": [
-        "public"
-      ],
+      "publicationStatus": "Previous source snapshot",
+      "audiences": [],
       "publication": {
         "snapshotSourceCommit": "e375f0fec2e549dcbfcb993c850ece035dd93b78",
         "verifiedDate": "2026-12-27",
@@ -1050,16 +1048,14 @@
     {
       "application": "Falls Management System",
       "version": "2026-12-27-resident-identity",
-      "lane": "public",
+      "lane": "previous",
       "sourceDirectory": "falls/2026-12-27-resident-identity/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-27-resident-identity/",
       "plainFiles": 204,
       "sourceTreeSha256": "beaa7e40745d35ccff6d30682a45797b1f872f45eff725abbc07938d514295e5",
       "sourceArchivePublished": false,
-      "publicationStatus": "Verified public release",
-      "audiences": [
-        "public"
-      ],
+      "publicationStatus": "Previous source snapshot",
+      "audiences": [],
       "publication": {
         "snapshotSourceCommit": "e375f0fec2e549dcbfcb993c850ece035dd93b78",
         "verifiedDate": "2026-12-27",
@@ -1075,26 +1071,50 @@
     {
       "application": "Behavior Management System",
       "version": "1.0.34",
-      "lane": "source",
+      "lane": "public",
       "sourceDirectory": "behaviors/1.0.34/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/behaviors/1.0.34/",
       "plainFiles": 372,
       "sourceTreeSha256": "a84254cd18074d9556157975488a2da5c67896c8003c537bf2729f566b2bc203",
       "sourceArchivePublished": false,
-      "publicationStatus": "Corresponding source published, public verification pending",
-      "audiences": []
+      "publicationStatus": "Verified public release",
+      "audiences": [
+        "public"
+      ],
+      "publication": {
+        "snapshotSourceCommit": "f0ed3ea3ac6c5a227b767db1ef5e15a0bdedec67",
+        "verifiedDate": "2026-12-27",
+        "url": "https://behaviors.lodestoneclinicalsystems.com",
+        "project_id": "appgprj_6b19bf26d5388191bda5f7cfccc7f07f",
+        "siteVersion": 27,
+        "nativeSourceCommit": "6fa69322b95051739936d80cf2cda905ec008a1e",
+        "deploymentId": "appgdep_6b30a5756ce4819189398f23f207ae53"
+      }
     },
     {
       "application": "Falls Management System",
       "version": "2026-12-27-name-history",
-      "lane": "source",
+      "lane": "public",
       "sourceDirectory": "falls/2026-12-27-name-history/",
       "sourceUrl": "https://github.com/andinyx42069/lodestone-release-source/tree/main/falls/2026-12-27-name-history/",
       "plainFiles": 204,
       "sourceTreeSha256": "7e6d93b328f065d66643c3f53341e406b1ca827d749a1b7e0551d37bcddd8ecb",
       "sourceArchivePublished": false,
-      "publicationStatus": "Corresponding source published, public verification pending",
-      "audiences": []
+      "publicationStatus": "Verified public release",
+      "audiences": [
+        "public"
+      ],
+      "publication": {
+        "snapshotSourceCommit": "f0ed3ea3ac6c5a227b767db1ef5e15a0bdedec67",
+        "verifiedDate": "2026-12-27",
+        "url": "https://falls.lodestoneclinicalsystems.com",
+        "project_id": "appgprj_6afa5b6116cc81918f7348b24a7d9a96",
+        "siteVersion": 56,
+        "nativeSourceCommit": "aa89c79112c2a3701c8ffbdd64b0f0a8a1022df0",
+        "deploymentId": "appgdep_6b30a571056c8191954f58d4a2b0b031",
+        "releaseSha256": "62223eedfb2e970b7bcaf7b4c174d6fac2fa9dcca12b01749fa2ef02b32ab0e9",
+        "masterSha256": "3e41c6cdbb7fba3ff0795a993b3a0389c267b9990546af94a99d7adfdd74e2c9"
+      }
     }
   ],
   "sampleIdentities": "Numbered Test residents and contacts, Test User, Lodestone Commons",
